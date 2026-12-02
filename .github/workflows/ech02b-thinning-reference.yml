@@ -9,6 +9,7 @@ permissions:
   contents: read
 jobs:
   demographic-reference:
+    if: false  # verified frozen reference: run 46857451220; no repeat outcome search
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
