@@ -9,6 +9,8 @@ permissions:
   contents: read
 jobs:
   exact-factorial:
+    # Frozen result: run 46896220635. Reproduction remains manually dispatchable.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
