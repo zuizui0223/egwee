@@ -3,12 +3,14 @@ on:
   pull_request:
     paths:
       - 'research/molecular_conservation/run_ech02a_stage_transfer.py'
+      - 'research/molecular_conservation/audit_ech02_site_label_components.py'
       - '.github/workflows/ech02a-stage-transfer.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   stage-transfer:
+    if: false  # preserve source-only site-count stop at run 46842474766
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
@@ -52,4 +54,27 @@ jobs:
         with:
           name: ech02a-aggregate-stage-transfer
           path: source_receipt/ech02a.json
+          retention-days: 90
+
+  source-site-reconciliation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect source-defined site label equivalence only
+        run: |
+          mkdir -p source_receipt
+          python research/molecular_conservation/audit_ech02_site_label_components.py | tee source_receipt/ech02_site_labels.json
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02_site_labels.json'))
+          assert d['raw_labels_exported'] is False and d['outcomes_read'] is False and d['model_fitted'] is False
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ech02-site-label-audit
+          path: source_receipt/ech02_site_labels.json
           retention-days: 90
