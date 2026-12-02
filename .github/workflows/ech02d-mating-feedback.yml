@@ -9,6 +9,8 @@ permissions:
   contents: read
 jobs:
   exact-finite-chain:
+    # Frozen result: run 46894684872. Reproduction remains manually dispatchable.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     env:
