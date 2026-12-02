@@ -89,7 +89,7 @@ def prepare(m,s,code,doc,receipt):
     receipt.update(source_circles=len(m),source_seedling_rows=len(s),canonical_site_count=len(sites),
         literal_mating_site_count=len(site_map),literal_site_labels_mapping_to_multiple_canonical=sum(len(v)>1 for v in site_map.values()),
         source_year_count=len(years),source_mating_years=sorted(years),orphan_seedling_circles=len(orphan),
-        orphan_seedling_rows=orphrows,linked_seedlings=ns,age8_alive=alive,
+        orphan_seedling_rows=orphrows,linked_seedlings=ns,source_age8_alive=alive,
         zero_found_circles=sum(integer(r["slingCt"])==0 for r in m),source_missing_fields=dict(miss),
         excluded_circles=len(m)-len(rec),excluded_source_zero_circles=zero_dropped,
         common_complete_circles=len(rec),complete_site_count=len({r[0] for r in rec}),
