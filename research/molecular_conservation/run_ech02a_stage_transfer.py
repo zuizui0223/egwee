@@ -9,6 +9,7 @@ from audit_ech02_focal_circle_join import HASHES,c,integer,missing
 from run_camp01_fixed_site_holdout import solve
 ROOT=Path(__file__).resolve().parents[2]
 LOCK="1447eeb1c86bd29ee625f6b7740b6a4cfd14a074"
+SITE_AMENDMENT="d7d1e16e1c7d25a901fc59c8211c92283b45cc1c"
 class Stop(Exception):pass
 def number(v,field):
     if missing(v):return None
@@ -16,12 +17,38 @@ def number(v,field):
     except ValueError:raise Stop("NONNUMERIC_"+field)
     if not math.isfinite(x) or x<0:raise Stop("INVALID_"+field)
     return x
+def canonical_sites(m,code,receipt):
+    # Parse, never execute, the three exact source R site-name substitutions.
+    from audit_ech02_site_label_components import components
+    pat=r"""(?m)^\s*sling\.merged\$site\s*\[\s*sling\.merged\$site\s*%in%\s*(["'])([^"']+)\1\s*\]\s*(?:=|<-)\s*(["'])([^"']+)\3\s*(?:\#.*)?$"""
+    substitutions=[(a,b) for _,a,__,b in re.findall(pat,code)]
+    if len(substitutions)!=3:raise Stop("AUTHOR_SITE_SUBSTITUTIONS_NOT_EXACTLY_THREE")
+    graph,info=components(m)
+    author={}
+    for r in m:
+        prefix=c(r["focalCd"]).split("-")[0]
+        label=prefix
+        for old,new in substitutions:
+            if label==old:label=new
+        author[prefix]=label
+    a2g=defaultdict(set);g2a=defaultdict(set)
+    for prefix,label in author.items():
+        a2g[label].add(graph[prefix]);g2a[graph[prefix]].add(label)
+    receipt.update(author_site_substitutions=len(substitutions),author_recoded_site_count=len(set(author.values())),
+        source_label_graph_components=info["connected_components"],
+        author_sites_spanning_graph_components=sum(len(v)>1 for v in a2g.values()),
+        graph_components_spanning_author_sites=sum(len(v)>1 for v in g2a.values()))
+    if len(a2g)!=14 or len(g2a)!=14 or any(len(v)!=1 for v in a2g.values()) or any(len(v)!=1 for v in g2a.values()):
+        raise Stop("AUTHOR_RECODE_GRAPH_DISAGREEMENT")
+    return author
+
 def prepare(m,s,code,doc,receipt):
     if len(m)!=1278 or len(s)!=11321:raise Stop("ORIGINAL_COUNT_CHANGED")
     if not re.search(r"sling\.merged\$site\s*<-.*strsplit\(sling\.merged\$focalCd\s*,\s*split\s*=\s*['\"]-['\"]",code):
         raise Stop("AUTHOR_CANONICAL_SITE_RULE_NOT_FOUND")
     if "by = 'focalCd'" not in code or "year prior to the seedling search year" not in doc:
         raise Stop("AUTHOR_JOIN_SEMANTICS_NOT_FOUND")
+    site_codes=canonical_sites(m,code,receipt)
     mp={c(r["focalCd"]):r for r in m}
     if len(mp)!=1278 or any(missing(k) for k in mp):raise Stop("MATING_KEY_INVALID")
     allseed=defaultdict(dict);id_keys={};orphan=set();orphrows=0
@@ -45,7 +72,7 @@ def prepare(m,s,code,doc,receipt):
         cy=int(tokens[1])
         if cy<100:cy+=2000
         if cy!=yr+1:raise Stop("FOCAL_COHORT_YEAR_CONFLICT")
-        site=tokens[0];sites.add(site);years.add(yr);site_map[c(r["site"])].add(site)
+        site=site_codes[tokens[0]];sites.add(site);years.add(yr);site_map[c(r["site"])].add(site)
         seedlings=allseed.get(k,{})
         early=integer(r["slingCt"])
         if early is None or early<0 or early!=len(seedlings):raise Stop("EMERGENCE_DENOMINATOR_MISMATCH")
@@ -131,9 +158,10 @@ def evaluate(rs,years):
     except Stop as e:o["conditional_surviving_fraction"]=dict(status="SUPPORT_STOP",reason=str(e),n_circles=len(sub),sites=len({r[0] for r in sub}))
     return o
 def run():
-    d={"protocol":LOCK,"status":"PENDING","raw_records_exported":False,"author_code_executed":False,"molecular_GxIxF_validated":False,"causal_effect_claimed":False,"missing_followup_imputed":False}
+    d={"protocol":LOCK,"source_site_amendment":SITE_AMENDMENT,"status":"PENDING","raw_records_exported":False,"author_code_executed":False,"molecular_GxIxF_validated":False,"causal_effect_claimed":False,"missing_followup_imputed":False}
     try:
         subprocess.run(["git","merge-base","--is-ancestor",LOCK,"HEAD"],cwd=ROOT,check=True)
+        subprocess.run(["git","merge-base","--is-ancestor",SITE_AMENDMENT,"HEAD"],cwd=ROOT,check=True)
         f=official_drum(HANDLES["ECH02"]);raw={k:pinned(f,k,v) for k,v in HASHES.items()}
         d["source_sha256"]=HASHES
         rs,years=prepare(rows(raw["mating_potential.csv"]),rows(raw["seedling_demography.csv"]),raw["aster_analysis.R"].decode("utf-8-sig"),raw["readme.txt"].decode("utf-8-sig"),d)
