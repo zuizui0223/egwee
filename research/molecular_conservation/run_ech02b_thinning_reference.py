@@ -70,9 +70,9 @@ def diagnose(records,years,draws=DRAWS,verify=True):
     obs=float(obs[0]);early=float(early[0])
     out={"source_circles":len(records),"source_seedlings":int(initial.sum()),
          "source_age8_alive":int(late.sum()),"source_site_year_strata":len(strat),
-         "strata_with_initial_seedlings":sum(initial[g].sum()>0 for g in strat),
-         "strata_with_survivors":sum(late[g].sum()>0 for g in strat),
-         "strata_with_nontrivial_randomization":sum(0<late[g].sum()<initial[g].sum() and np.count_nonzero(initial[g])>1 for g in strat),
+         "strata_with_initial_seedlings":int(sum(initial[g].sum()>0 for g in strat)),
+         "strata_with_survivors":int(sum(late[g].sum()>0 for g in strat)),
+         "strata_with_nontrivial_randomization":int(sum(0<late[g].sum()<initial[g].sum() and np.count_nonzero(initial[g])>1 for g in strat)),
          "original_scores_reproduced":verify,"original_MSE":list(vals),
          "observed_early_relative_gain":early,"observed_late_relative_gain":obs,
          "observed_early_minus_late":early-obs,
