@@ -1,0 +1,55 @@
+name: Echinacea matched early and late stage site transfer
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02a_stage_transfer.py'
+      - '.github/workflows/ech02a-stage-transfer.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage-transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test model grain and deterministic folds
+        run: |
+          git merge-base --is-ancestor 1447eeb1c86bd29ee625f6b7740b6a4cfd14a074 HEAD
+          PYTHONPATH=research/molecular_conservation python - <<'PY'
+          from run_ech02a_stage_transfer import evaluate
+          r=[(str(i//100),2006+i%7,float(i%4),float(i%3),float(i%5),i%6,int(i%6>2)) for i in range(1400)]
+          o=evaluate(r,list(range(2006,2013)))
+          assert len(o['initial_found']['folds'])==14
+          assert sum(f['n'] for f in o['age8_alive']['folds'])==1400
+          assert o['conditional_surviving_fraction']['status']=='COMPLETE'
+          assert o['paired_bootstrap_valid_draws']==1000
+          PY
+      - name: Run locked same-circle early and late prediction
+        run: |
+          mkdir -p source_receipt
+          python research/molecular_conservation/run_ech02a_stage_transfer.py | tee source_receipt/ech02a.json
+      - name: Check original source and scope restrictions
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02a.json'))
+          assert d['protocol']=='1447eeb1c86bd29ee625f6b7740b6a4cfd14a074'
+          for k in ('raw_records_exported','author_code_executed','molecular_GxIxF_validated','causal_effect_claimed','missing_followup_imputed'):
+              assert d[k] is False
+          assert d['status'] in ('ECH02A_COMPLETE','ECH02A_SOURCE_OR_SUPPORT_STOP')
+          if d['status']=='ECH02A_COMPLETE':
+              assert d['source_circles']==1278 and d['linked_seedlings']==914 and d['age8_alive']==98
+              assert sum(f['n'] for f in d['initial_found']['folds'])==d['common_complete_circles']
+              assert sum(f['n'] for f in d['age8_alive']['folds'])==d['common_complete_circles']
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ech02a-aggregate-stage-transfer
+          path: source_receipt/ech02a.json
+          retention-days: 90
