@@ -10,6 +10,7 @@ permissions:
   contents: read
 jobs:
   stage-transfer:
+    if: false  # frozen verified result: run 46843013760; preserve the original signed comparison
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
