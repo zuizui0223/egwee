@@ -45,11 +45,25 @@ jobs:
               assert d[k] is False
           assert d['status'] in ('ECH02A_COMPLETE','ECH02A_SOURCE_OR_SUPPORT_STOP')
           if d['status']=='ECH02A_COMPLETE':
-              assert d['source_circles']==1278 and d['linked_seedlings']==914 and d['age8_alive']==98
+              assert d['source_circles']==1278 and d['linked_seedlings']==914 and d['source_age8_alive']==98
+              assert d['author_recoded_site_count']==14 and d['source_label_graph_components']==14
+              assert d['author_sites_spanning_graph_components']==0 and d['graph_components_spanning_author_sites']==0
+              assert d['excluded_circles']==0
+              # Exact frozen first-fit reproduction after output-key repair only.
+              for endpoint, m0, m1, wins in (
+                  ('initial_found',0.32535998378551295,0.3215491527198387,8),
+                  ('age8_alive',0.04292642802942376,0.04299867082825558,10),
+              ):
+                  q=d[endpoint]
+                  assert abs(q['M0_MSE']-m0)<1e-12 and abs(q['M1_MSE']-m1)<1e-12
+                  assert q['positive_site_folds']==wins and q['decision']=='NO_SUPPORTED_INCREMENT'
+              assert abs(d['relative_gain_early_minus_late']-0.013395605175499353)<1e-12
+              assert d['conditional_surviving_fraction']['status']=='SUPPORT_STOP'
               assert sum(f['n'] for f in d['initial_found']['folds'])==d['common_complete_circles']
               assert sum(f['n'] for f in d['age8_alive']['folds'])==d['common_complete_circles']
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: ech02a-aggregate-stage-transfer
           path: source_receipt/ech02a.json
