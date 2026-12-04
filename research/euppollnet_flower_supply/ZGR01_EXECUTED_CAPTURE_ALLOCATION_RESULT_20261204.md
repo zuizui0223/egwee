@@ -1,0 +1,20 @@
+# ZGR01 executed standardized phytometer capture-allocation result (2026-12-04)
+
+Frozen executable 0c8a15ec315b3dce820372e59e1d1b1eb8565d6b, [run 47302098986](https://github.com/zuizui0223/egwee/actions/runs/47302098986), jobs 144935915574 (Zurich), 144935915052 (EU working metadata). Source ZIP digest verified by script, synthetic tests passed, aggregate job logs inspected; uploaded artifacts not independently downloaded/hashed. Frozen protocol: ZGR01_CAPTURE_ALLOCATION_FREEZE_20261204.md. Source Reji Chacko et al. 2025, https://doi.org/10.1016/j.dib.2025.112013; data https://doi.org/10.16904/envidat.676. One programme, source independence from EuPPollNet not fully certified. No seed outcomes inspected or redistributed. The 27 captures outside the raw observation roster and six captures without positive-flower support were reported as in GR02C; only roster-supported captures enter eligible plant counts (excluded plants can contribute to the coverage denominator).
+
+## Z1 positive: observed capture allocation partition
+92 garden-date keys with at least one full eligible hour (windows 1–9); 26 fail minimum six full hours, 13 fail flower support, 16 fail focal capture coverage; 37 eligible dates in 21 gardens. All calculations use observed recorded captures, not complete visitation rates. Equal garden weighting after averaging dates within each garden; 199 conditional fixed-margin randomizations per date and 2,000 garden bootstraps. 
+
+| Measure | Garden mean (nats) | Garden bootstrap 95% interval | Positive gardens |
+|---|---:|---|---:|
+| Observed JSD | 0.07916374858665201 | [0.05530468060549721, 0.11200132584949461] | 21 |
+| Finite-sample null JSD | 0.026521932871237892 | [0.023712446656399475, 0.029886986620321517] | 21 |
+| Excess JSD | 0.05264181571541414 | [0.028901402920030874, 0.08565608398052486] | 18 |
+
+Frozen support criteria pass: >=12 gardens, lower percentile bound >0, 18/21 (85.7%) positive garden means. No outcome-based cohort changes. This is an exploratory follow-up to the prior European network findings in a standardized four-taxon experimental plant array. Plant availability and phenological timing still vary. No causal preference, competition, effective pollen, per-plant rate or seed-set claim. No formal quantitative comparison of effect sizes across different observational supports. Independent biological programmes = one.
+
+## Z2 temporal attenuation: coverage stop
+60 adjacent date comparisons screened, 36 fail matched effort windows, six fail shared plant support, nine fail capture coverage, nine disjoint comparisons before share-shift selection, six of nine below the frozen 0.15 shift. Only three disjoint pairs in three gardens remain (minimum 12 pairs and 12 gardens). No attenuation effect calculated; neither support nor refutation of buffering. Do not change thresholds or fit those three pairs. Code uses adjacency among garden-date keys with at least one full valid window; this is the implemented candidate universe. GR01 (8 pairs/3 programmes) unchanged.
+
+## EU original working metadata audit
+54 source study labels. Nonmissing textual fields: Sampling_sites 54, Sampling_rounds 38, Sampling_time_details 31, Sampling_time_species_round_min 12, Sampling_time_total_min 29, Sampling_area_details 37, Sampling_area_species_m2 3, Sampling_area_total_m2 28. Field presence is not verified effort equivalence or independence; zero complete survey rosters verified. These counts complement (not necessarily intersect with) 27 GR02C raw files with candidate site/plant/date/frequency/effort. Next macro step: audit exact programme-level survey rosters and denominators, prioritize documented per-species per-round methods and explicitly observed zero units before predefining a new temporal panel. Zurich seed outcomes have garden and plant identifiers, no hourly exposure joins; any seed analysis needs a garden-by-species aggregate and verified endpoint definitions, exclusion rules, exposure mismatch and holdout by garden. No main or theoretical egwe edits.
