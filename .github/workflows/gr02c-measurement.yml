@@ -1,0 +1,30 @@
+name: GR02C exact observation and effort reconciliation
+on:
+  push:
+    branches: [analysis/euppollnet-guild-replacement-bound-20261202]
+    paths:
+      - research/euppollnet_flower_supply/audit_gr02c_measurement.py
+      - .github/workflows/gr02c-measurement.yml
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [EU, ZURICH]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python research/euppollnet_flower_supply/audit_gr02c_measurement.py ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gr02c-${{ matrix.source }}-aggregate
+          path: gr02c_*.json
+          retention-days: 14
