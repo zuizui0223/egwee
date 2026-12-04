@@ -1,0 +1,46 @@
+name: ZGR01 phytometer capture allocation and EU metadata
+on:
+  push:
+    branches: [analysis/euppollnet-guild-replacement-bound-20261202]
+    paths:
+      - research/euppollnet_flower_supply/run_zgr01_capture_allocation.py
+      - research/euppollnet_flower_supply/audit_eu_working_metadata.py
+      - .github/workflows/zgr01-case-study.yml
+  workflow_dispatch:
+jobs:
+  zurich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5 numpy==2.3.5
+      - run: python research/euppollnet_flower_supply/run_zgr01_capture_allocation.py --self-test
+      - run: python research/euppollnet_flower_supply/run_zgr01_capture_allocation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zgr01-aggregate-only
+          path: zgr01_aggregate.json
+          retention-days: 14
+  eu-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python research/euppollnet_flower_supply/audit_eu_working_metadata.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eu-working-metadata-aggregate
+          path: eu_working_metadata_aggregate.json
+          retention-days: 14
