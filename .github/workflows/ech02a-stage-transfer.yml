@@ -1,0 +1,95 @@
+name: Echinacea matched early and late stage site transfer
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02a_stage_transfer.py'
+      - 'research/molecular_conservation/audit_ech02_site_label_components.py'
+      - '.github/workflows/ech02a-stage-transfer.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage-transfer:
+    if: false  # frozen verified result: run 46843013760; preserve the original signed comparison
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test model grain and deterministic folds
+        run: |
+          git merge-base --is-ancestor 1447eeb1c86bd29ee625f6b7740b6a4cfd14a074 HEAD
+          PYTHONPATH=research/molecular_conservation python - <<'PY'
+          from run_ech02a_stage_transfer import evaluate
+          r=[(str(i//100),2006+i%7,float(i%4),float(i%3),float(i%5),i%6,int(i%6>2)) for i in range(1400)]
+          o=evaluate(r,list(range(2006,2013)))
+          assert len(o['initial_found']['folds'])==14
+          assert sum(f['n'] for f in o['age8_alive']['folds'])==1400
+          assert o['conditional_surviving_fraction']['status']=='COMPLETE'
+          assert o['paired_bootstrap_valid_draws']==1000
+          PY
+      - name: Run locked same-circle early and late prediction
+        run: |
+          mkdir -p source_receipt
+          python research/molecular_conservation/run_ech02a_stage_transfer.py | tee source_receipt/ech02a.json
+      - name: Check original source and scope restrictions
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02a.json'))
+          assert d['protocol']=='1447eeb1c86bd29ee625f6b7740b6a4cfd14a074'
+          for k in ('raw_records_exported','author_code_executed','molecular_GxIxF_validated','causal_effect_claimed','missing_followup_imputed'):
+              assert d[k] is False
+          assert d['status'] in ('ECH02A_COMPLETE','ECH02A_SOURCE_OR_SUPPORT_STOP')
+          if d['status']=='ECH02A_COMPLETE':
+              assert d['source_circles']==1278 and d['linked_seedlings']==914 and d['source_age8_alive']==98
+              assert d['author_recoded_site_count']==14 and d['source_label_graph_components']==14
+              assert d['author_sites_spanning_graph_components']==0 and d['graph_components_spanning_author_sites']==0
+              assert d['excluded_circles']==0
+              # Exact frozen first-fit reproduction after output-key repair only.
+              for endpoint, m0, m1, wins in (
+                  ('initial_found',0.32535998378551295,0.3215491527198387,8),
+                  ('age8_alive',0.04292642802942376,0.04299867082825558,10),
+              ):
+                  q=d[endpoint]
+                  assert abs(q['M0_MSE']-m0)<1e-12 and abs(q['M1_MSE']-m1)<1e-12
+                  assert q['positive_site_folds']==wins and q['decision']=='NO_SUPPORTED_INCREMENT'
+              assert abs(d['relative_gain_early_minus_late']-0.013395605175499353)<1e-12
+              assert d['conditional_surviving_fraction']['status']=='SUPPORT_STOP'
+              assert sum(f['n'] for f in d['initial_found']['folds'])==d['common_complete_circles']
+              assert sum(f['n'] for f in d['age8_alive']['folds'])==d['common_complete_circles']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02a-aggregate-stage-transfer
+          path: source_receipt/ech02a.json
+          retention-days: 90
+
+  source-site-reconciliation:
+    if: false  # source-only diagnostic frozen at run 46842679429
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect source-defined site label equivalence only
+        run: |
+          mkdir -p source_receipt
+          python research/molecular_conservation/audit_ech02_site_label_components.py | tee source_receipt/ech02_site_labels.json
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02_site_labels.json'))
+          assert d['raw_labels_exported'] is False and d['outcomes_read'] is False and d['model_fitted'] is False
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ech02-site-label-audit
+          path: source_receipt/ech02_site_labels.json
+          retention-days: 90

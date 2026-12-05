@@ -1,0 +1,175 @@
+{
+  "protocol": "367eda11ac8728d1b6b7c511c4de9f8c4d703cd2",
+  "status": "ECH02C_EXACT_SCENARIOS_COMPLETE",
+  "posthoc_scenario": true,
+  "raw_records_exported": false,
+  "causal_effect_identified": false,
+  "molecular_validation": false,
+  "rho_estimated": false,
+  "prior_ech02a_conditional_support_stop_preserved": true,
+  "circle_count": 1278,
+  "positive_initial_circles": 306,
+  "site_year_strata": 91,
+  "initial_seedlings": 914,
+  "total_age8_survivors": 98,
+  "observed_positive_circles": 56,
+  "observed_within_circle_pairs": 81,
+  "observed_inverse_simpson_effective_circles": 36.93846153846154,
+  "conditional_scenarios": [
+    {
+      "expected_positive_circles": 70.85348078922338,
+      "positive_circles_q025_median_q975": [
+        65,
+        71,
+        77
+      ],
+      "prob_positive_circles_le_observed": 0.000001792962645546863,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 1.0000000000000004,
+      "rho_scenario": 0,
+      "expected_within_circle_survivor_pairs": 37.38998928213926,
+      "total_survivors_conditioned": 98
+    },
+    {
+      "expected_positive_circles": 69.38009649981949,
+      "positive_circles_q025_median_q975": [
+        63,
+        69,
+        76
+      ],
+      "prob_positive_circles_le_observed": 0.000036614052531193844,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 0.9999999999999994,
+      "rho_scenario": 0.05,
+      "expected_within_circle_survivor_pairs": 41.55253161307344,
+      "total_survivors_conditioned": 98
+    },
+    {
+      "expected_positive_circles": 67.86441304824325,
+      "positive_circles_q025_median_q975": [
+        61,
+        68,
+        74
+      ],
+      "prob_positive_circles_le_observed": 0.0003247214938914471,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 1.0000000000000002,
+      "rho_scenario": 0.1,
+      "expected_within_circle_survivor_pairs": 45.76876802605241,
+      "total_survivors_conditioned": 98
+    },
+    {
+      "expected_positive_circles": 64.93656291448053,
+      "positive_circles_q025_median_q975": [
+        58,
+        65,
+        72
+      ],
+      "prob_positive_circles_le_observed": 0.006849885819634893,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 1.0000000000000002,
+      "rho_scenario": 0.2,
+      "expected_within_circle_survivor_pairs": 54.227236713087805,
+      "total_survivors_conditioned": 98
+    },
+    {
+      "expected_positive_circles": 59.571842964335126,
+      "positive_circles_q025_median_q975": [
+        53,
+        60,
+        66
+      ],
+      "prob_positive_circles_le_observed": 0.18682656486703836,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 1.0000000000000002,
+      "rho_scenario": 0.4,
+      "expected_within_circle_survivor_pairs": 71.10213446681986,
+      "total_survivors_conditioned": 98
+    },
+    {
+      "expected_positive_circles": 54.77693477783037,
+      "positive_circles_q025_median_q975": [
+        48,
+        55,
+        61
+      ],
+      "prob_positive_circles_le_observed": 0.700557981933892,
+      "positive_circle_support": [
+        33,
+        90
+      ],
+      "probability_mass_sum": 1,
+      "rho_scenario": 0.6,
+      "expected_within_circle_survivor_pairs": 87.81853557712448,
+      "total_survivors_conditioned": 98
+    }
+  ],
+  "unconditional_hypothetical": [
+    {
+      "rho_scenario": 0,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 6.783084670850972,
+      "prob_at_least_seven_occupied": 0.5910321571059902,
+      "variance_total_survivors": 9.572466231583583
+    },
+    {
+      "rho_scenario": 0.05,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 6.023141821000849,
+      "prob_at_least_seven_occupied": 0.38810173345251864,
+      "variance_total_survivors": 13.880076035796195
+    },
+    {
+      "rho_scenario": 0.1,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 5.422046809305504,
+      "prob_at_least_seven_occupied": 0.24979689235922026,
+      "variance_total_survivors": 18.187685840008808
+    },
+    {
+      "rho_scenario": 0.2,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 4.500689703927372,
+      "prob_at_least_seven_occupied": 0.1020750069678234,
+      "variance_total_survivors": 26.802905448434032
+    },
+    {
+      "rho_scenario": 0.4,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 3.2387038123190512,
+      "prob_at_least_seven_occupied": 0.016631420075950008,
+      "variance_total_survivors": 44.03334466528448
+    },
+    {
+      "rho_scenario": 0.6,
+      "expected_total_survivors": 10.722100656455142,
+      "expected_occupied_units": 2.351621257223905,
+      "prob_at_least_seven_occupied": 0.0023988509683579525,
+      "variance_total_survivors": 61.26378388213492
+    }
+  ],
+  "source_sha256": {
+    "mating_potential.csv": "495635aa8c822ab8a251f9f6375e9f8d847ef9dc9b017b64d3becebda9a12193",
+    "seedling_demography.csv": "5d305c5742e894b03d9f88a77f0c5095f066a8a1d3612124a6a0e80410a062c6",
+    "readme.txt": "df234c2369cd669a5d1314a9c433f00893dcb040334fee848366cce8a5c0db3b",
+    "aster_analysis.R": "a705ea419a08e37bee863a16b7bf901f877fe87e4251c414a001f34bd738b143"
+  },
+  "verified_run": 46893443141,
+  "artifact_id": 15610106499,
+  "artifact_digest": "sha256:f6ce54843eff5c693b268dfe68bd5fe36010fd48f283da823e8c76a6d3912397"
+}

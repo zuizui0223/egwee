@@ -1,0 +1,57 @@
+name: Temporal environmental memory and functional transitions
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02i_temporal_environment.py'
+      - '.github/workflows/ech02i-temporal-environment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-temporal-environment:
+    # Verified run 47471334316. Manual reproduction remains available.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute frozen augmented Markov chain
+        run: python research/molecular_conservation/run_ech02i_temporal_environment.py
+      - name: Validate fixed design and competing-event probabilities
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02i.json'))
+          assert d['protocol']=='c0d032a99f567f4ea4395302e8cbfcf65a25bce2'
+          assert d['status']=='ECH02I_TEMPORAL_ENVIRONMENT_COMPLETE'
+          assert d['sorted_states']==210 and d['augmented_states']==420
+          assert d['cell_count']==len(d['cells'])==24
+          assert d['contrast_count']==len(d['contrasts'])==16
+          assert d['iid_recursion_checks']==32 and d['constant_environment_checks']==96
+          assert d['archived_D_values_reproduced']==56
+          assert d['hypothetical_not_fitted'] and d['finite_horizon_only']
+          assert not d['molecular_validation'] and not d['independent_field_validation']
+          for c in d['cells']:
+              for v in c['trace'].values():
+                  h,l=v['high_start'],v['low_start']
+                  for e in ('stationary','initial_low','initial_high'):
+                      assert abs(sum(l[k][e] for k in ('recovery_first_hit','zero_before_recovery','recovery_unresolved'))-1)<1e-10
+                      assert all(-1e-10<=v<=1+1e-10 for v in (h['loss_first_hit'][e],l['recovery_first_hit'][e],l['zero_before_recovery'][e],l['recovery_unresolved'][e]))
+          assert sum(d['classification_counts_at20']['0.9'].values())==8
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02i-temporal-environment
+          path: source_receipt/ech02i.json
+          retention-days: 90

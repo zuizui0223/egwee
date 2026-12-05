@@ -1,0 +1,49 @@
+name: Concentration transfer certificate audit
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02f_concentration_certificate.py'
+      - '.github/workflows/ech02f-concentration-certificate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-certificate:
+    # Verified run 47309374673. Manual reproduction remains available.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute locked certificate audit and upstream checks
+        run: python research/molecular_conservation/run_ech02f_concentration_certificate.py
+      - name: Verify certificate and fixed diagnostic grid
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02f.json'))
+          assert d['protocol']=='70722987696810daffb72e65353cd424389364af'
+          assert d['status']=='ECH02F_EXACT_CERTIFICATE_AUDIT_COMPLETE'
+          assert d['upstream_D_values_reproduced']==504 and d['upstream_E_factorial_rows_reproduced']==96
+          assert d['carryover_comparisons']==144
+          assert d['edge_kernel_comparisons']==36*sum(d['unique_edges_by_K'].values())
+          assert sum(d['certificate_counts'].values())==d['edge_kernel_comparisons']
+          assert d['largest_certificate_violation']<1e-10
+          assert d['hypothetical_not_fitted'] is True and d['molecular_validation'] is False
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02f-exact-certificate-audit
+          path: source_receipt/ech02f.json
+          retention-days: 90
