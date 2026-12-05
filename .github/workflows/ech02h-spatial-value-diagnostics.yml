@@ -1,0 +1,55 @@
+name: Spatial local value diagnostic transfer
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02h_spatial_value_diagnostics.py'
+      - '.github/workflows/ech02h-spatial-value-diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-local-value:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Evaluate fixed local-value proxies on old and new landscapes
+        run: python research/molecular_conservation/run_ech02h_spatial_value_diagnostics.py
+      - name: Verify preread grid, original scores and fixed decision
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02h.json'))
+          assert d['protocol']=='17038b57868ed2bb25db1880fa9fc0d2af246fdb'
+          assert d['status']=='ECH02H_FIXED_SPATIAL_VALUE_COMPLETE'
+          assert d['total_kernels']==len(d['per_kernel'])==144
+          assert d['upstream_G_baselines_reproduced'] is True
+          assert d['largest_certificate_violation']<1e-10
+          assert d['hypothetical_not_fitted'] is True and d['independent_field_validation'] is False
+          assert d['temporal_shock_autocorrelation_tested'] is False
+          for r in d['domains'].values():
+              assert (r['kernel_count'],r['edge_comparisons'],r['carry_comparisons'])==(72,79488,288)
+              for k in ('edges','carry'):
+                  for subset in ('all','appreciable'):
+                      q=r[k][subset]
+                      for v in q['rules'].values():
+                          assert v['correct']+v['wrong']+v['abstain']==q['eligible']
+                          assert v['correct']-q['rules']['next_adults']['correct']==v['baseline_mistakes_corrected']-v['new_mistakes_introduced']
+          assert d['primary_gate_passed']==all(v['fewer_errors'] for v in d['primary_new_domain_criteria'].values())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02h-fixed-spatial-value
+          path: source_receipt/ech02h.json
+          retention-days: 90
