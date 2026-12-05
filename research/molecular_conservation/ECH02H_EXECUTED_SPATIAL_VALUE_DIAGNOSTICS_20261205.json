@@ -1,0 +1,1163 @@
+{
+  "protocol": "17038b57868ed2bb25db1880fa9fc0d2af246fdb",
+  "status": "ECH02H_FIXED_SPATIAL_VALUE_COMPLETE",
+  "hypothetical_not_fitted": true,
+  "independent_field_validation": false,
+  "temporal_shock_autocorrelation_tested": false,
+  "upstream_G_baselines_reproduced": true,
+  "total_kernels": 144,
+  "certificate_proxy_checks": 321624,
+  "largest_certificate_violation": 0,
+  "original_G_failure_diagnostics": {
+    "carry": {
+      "graph": "bottleneck",
+      "quality": "blocked",
+      "c": 0.5,
+      "d": 0.75,
+      "rho_future": 0,
+      "survival_means": [
+        0.45,
+        0.45,
+        0.85,
+        0.85
+      ],
+      "K": 8,
+      "rho_initial": 0.5,
+      "P20_before": 0.7817900834245122,
+      "P20_after": 0.7119384072702264,
+      "delta_P20": -0.06985167615428575,
+      "proxy_scores": {
+        "next_adults": {
+          "before": 7.373297775518795,
+          "after": 7.542989045029605,
+          "delta": 0.16969126951081037
+        },
+        "next_nonextinct": {
+          "before": 0.9995422440334011,
+          "after": 0.9991866686874836,
+          "delta": -0.0003555753459174582
+        },
+        "weighted_next_adults": {
+          "before": 9.3960773997096,
+          "after": 9.611393287066466,
+          "delta": 0.2153158873568657
+        },
+        "local_value_union": {
+          "before": 0.8021890234822975,
+          "after": 0.742555845277796,
+          "delta": -0.059633178204501536
+        },
+        "six_generation_nonextinct": {
+          "before": 0.8082668536658749,
+          "after": 0.7467979152287667,
+          "delta": -0.06146893843710821
+        }
+      },
+      "local_pair_value": [
+        0.03215589128603409,
+        0.0319691142184494,
+        0.5528830466091056,
+        0.56903704408178
+      ],
+      "normalized_weights": [
+        0.10844744905293979,
+        0.10781753348502811,
+        1.8646274020529587,
+        1.9191076154090736
+      ],
+      "expected_next_counts_before": [
+        1.2702904328774485,
+        1.282004950955981,
+        2.421564907361295,
+        2.399437484324068
+      ],
+      "expected_next_counts_after": [
+        1.290560029751514,
+        1.320474639681811,
+        2.4942298749545313,
+        2.437724500641748
+      ]
+    },
+    "edge": {
+      "graph": "bottleneck",
+      "quality": "alternating",
+      "c": 0.5,
+      "d": 0.25,
+      "rho_future": 0,
+      "survival_means": [
+        0.45,
+        0.85,
+        0.45,
+        0.85
+      ],
+      "K": 8,
+      "before": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "after": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "P20_before": 0.585362459628717,
+      "P20_after": 0.7493321273966562,
+      "delta_P20": 0.1639696677679392,
+      "proxy_scores": {
+        "next_adults": {
+          "before": 6.1823948299903355,
+          "after": 6.10149928846487,
+          "delta": -0.0808955415254653
+        },
+        "next_nonextinct": {
+          "before": 0.9995109402143764,
+          "after": 0.9998882043098797,
+          "delta": 0.00037726409550331574
+        },
+        "weighted_next_adults": {
+          "before": 5.836086749527354,
+          "after": 7.701856404717306,
+          "delta": 1.8657696551899523
+        },
+        "local_value_union": {
+          "before": 0.7124666897874603,
+          "after": 0.9086107137914617,
+          "delta": 0.19614402400400144
+        },
+        "six_generation_nonextinct": {
+          "before": 0.7225829389474997,
+          "after": 0.9130304120595044,
+          "delta": 0.19044747311200472
+        }
+      },
+      "local_pair_value": [
+        0.0616508342262206,
+        0.6126297980883929,
+        0.061102624730808394,
+        0.6181861140180459
+      ],
+      "normalized_weights": [
+        0.1821874387650571,
+        1.810412709345112,
+        0.1805673976880889,
+        1.8268324542017422
+      ],
+      "expected_next_counts_before": [
+        1.2547941429987264,
+        0.2537807102952063,
+        2.0593614679358594,
+        2.6144585087605425
+      ],
+      "expected_next_counts_after": [
+        0,
+        0.04758907764622908,
+        2.091874027575633,
+        3.962036183243008
+      ],
+      "pressure_delta": [
+        -3.75,
+        -0.25,
+        0.3125,
+        4.6875
+      ],
+      "certificate": "undecided"
+    }
+  },
+  "primary_new_domain_criteria": {
+    "edges": {
+      "baseline_errors": 984,
+      "primary_proxy_errors": 265,
+      "fewer_errors": true
+    },
+    "carry": {
+      "baseline_errors": 2,
+      "primary_proxy_errors": 1,
+      "fewer_errors": true
+    }
+  },
+  "primary_gate_passed": true,
+  "domains": {
+    "seen_G": {
+      "edges": {
+        "all": {
+          "eligible": 77079,
+          "rules": {
+            "next_adults": {
+              "correct": 67673,
+              "wrong": 9406,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 63539,
+              "wrong": 7747,
+              "abstain": 5793,
+              "baseline_mistakes_corrected": 2256,
+              "new_mistakes_introduced": 6390
+            },
+            "weighted_next_adults": {
+              "correct": 72475,
+              "wrong": 4604,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 6039,
+              "new_mistakes_introduced": 1237
+            },
+            "local_value_union": {
+              "correct": 74087,
+              "wrong": 2992,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 7742,
+              "new_mistakes_introduced": 1328
+            },
+            "six_generation_nonextinct": {
+              "correct": 74587,
+              "wrong": 2492,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 7597,
+              "new_mistakes_introduced": 683
+            }
+          }
+        },
+        "appreciable": {
+          "eligible": 18754,
+          "rules": {
+            "next_adults": {
+              "correct": 18118,
+              "wrong": 636,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 18314,
+              "wrong": 438,
+              "abstain": 2,
+              "baseline_mistakes_corrected": 318,
+              "new_mistakes_introduced": 122
+            },
+            "weighted_next_adults": {
+              "correct": 18666,
+              "wrong": 88,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 583,
+              "new_mistakes_introduced": 35
+            },
+            "local_value_union": {
+              "correct": 18625,
+              "wrong": 129,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 617,
+              "new_mistakes_introduced": 110
+            },
+            "six_generation_nonextinct": {
+              "correct": 18675,
+              "wrong": 79,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 624,
+              "new_mistakes_introduced": 67
+            }
+          }
+        }
+      },
+      "carry": {
+        "all": {
+          "eligible": 282,
+          "rules": {
+            "next_adults": {
+              "correct": 242,
+              "wrong": 40,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 237,
+              "wrong": 45,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 13,
+              "new_mistakes_introduced": 18
+            },
+            "weighted_next_adults": {
+              "correct": 241,
+              "wrong": 41,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 1
+            },
+            "local_value_union": {
+              "correct": 274,
+              "wrong": 8,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 35,
+              "new_mistakes_introduced": 3
+            },
+            "six_generation_nonextinct": {
+              "correct": 279,
+              "wrong": 3,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 39,
+              "new_mistakes_introduced": 2
+            }
+          }
+        },
+        "appreciable": {
+          "eligible": 99,
+          "rules": {
+            "next_adults": {
+              "correct": 94,
+              "wrong": 5,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 98,
+              "wrong": 1,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 5,
+              "new_mistakes_introduced": 1
+            },
+            "weighted_next_adults": {
+              "correct": 94,
+              "wrong": 5,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "local_value_union": {
+              "correct": 98,
+              "wrong": 1,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 4,
+              "new_mistakes_introduced": 0
+            },
+            "six_generation_nonextinct": {
+              "correct": 99,
+              "wrong": 0,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 5,
+              "new_mistakes_introduced": 0
+            }
+          }
+        }
+      },
+      "largest_failures": {
+        "edge": {
+          "weighted_next_adults": {
+            "graph": "path",
+            "quality": "blocked",
+            "c": 1,
+            "d": 0.25,
+            "rho_future": 0,
+            "survival_means": [
+              0.45,
+              0.45,
+              0.85,
+              0.85
+            ],
+            "K": 8,
+            "before": [
+              2,
+              4,
+              1,
+              1
+            ],
+            "after": [
+              1,
+              5,
+              1,
+              1
+            ],
+            "P20_before": 0.34617496219513383,
+            "P20_after": 0.3955448253105261,
+            "delta_P20": 0.049369863115392265,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 5.287246304536614,
+                "after": 4.02078933122343,
+                "delta": -1.2664569733131845
+              },
+              "next_nonextinct": {
+                "before": 0.9985028780010283,
+                "after": 0.9925736170887469,
+                "delta": -0.005929260912281409
+              },
+              "weighted_next_adults": {
+                "before": 3.150819390485754,
+                "after": 2.9264065889593907,
+                "delta": -0.22441280152636356
+              },
+              "local_value_union": {
+                "before": 0.5059487046814141,
+                "after": 0.47649449902261254,
+                "delta": -0.029454205658801524
+              },
+              "six_generation_nonextinct": {
+                "before": 0.5078346448402767,
+                "after": 0.4777401242118524,
+                "delta": -0.030094520628424326
+              }
+            },
+            "local_pair_value": [
+              0.21299350433028078,
+              0.2913446844716557,
+              0.9389803608888548,
+              0.9525404704019247
+            ],
+            "normalized_weights": [
+              0.3556027337903017,
+              0.48641373641489327,
+              1.567672142666421,
+              1.5903113871283845
+            ],
+            "expected_next_counts_before": [
+              2.045193098483749,
+              2.459110002994998,
+              0.7829432030578682,
+              0
+            ],
+            "expected_next_counts_after": [
+              0.5077718653932857,
+              2.553892831198382,
+              0.9591246346317617,
+              0
+            ],
+            "pressure_delta": [
+              -7.25,
+              3,
+              0.25,
+              0
+            ],
+            "certificate": "undecided"
+          },
+          "local_value_union": {
+            "graph": "path",
+            "quality": "alternating",
+            "c": 0.5,
+            "d": 0.25,
+            "rho_future": 0,
+            "survival_means": [
+              0.45,
+              0.85,
+              0.45,
+              0.85
+            ],
+            "K": 8,
+            "before": [
+              1,
+              2,
+              3,
+              2
+            ],
+            "after": [
+              1,
+              3,
+              3,
+              1
+            ],
+            "P20_before": 0.7824672132266892,
+            "P20_after": 0.6981136604230619,
+            "delta_P20": -0.08435355280362733,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 7.2647615790142215,
+                "after": 6.586546975120631,
+                "delta": -0.6782146038935908
+              },
+              "next_nonextinct": {
+                "before": 0.9999061392461812,
+                "after": 0.9999147708638174,
+                "delta": 0.000008631617636201128
+              },
+              "weighted_next_adults": {
+                "before": 9.686561665849366,
+                "after": 7.937605297460798,
+                "delta": -1.7489563683885683
+              },
+              "local_value_union": {
+                "before": 0.8859556947417476,
+                "after": 0.8866873970042833,
+                "delta": 0.0007317022625357161
+              },
+              "six_generation_nonextinct": {
+                "before": 0.8931529337505091,
+                "after": 0.8924010983011578,
+                "delta": -0.0007518354493513124
+              }
+            },
+            "local_pair_value": [
+              0.060406404624024634,
+              0.5606073418623474,
+              0.07273855672245415,
+              0.6182075214280104
+            ],
+            "normalized_weights": [
+              0.1841715073576913,
+              1.709221064044485,
+              0.22177068338990916,
+              1.8848367452079149
+            ],
+            "expected_next_counts_before": [
+              0.11018846580532687,
+              2.5087064105869876,
+              2.0314081938613633,
+              2.6144585087605425
+            ],
+            "expected_next_counts_after": [
+              0.24162202427390786,
+              3.8501912498478177,
+              2.03833654403708,
+              0.456397156961826
+            ],
+            "pressure_delta": [
+              0.3125,
+              4.375,
+              0.0625,
+              -3.75
+            ],
+            "certificate": "undecided"
+          }
+        },
+        "carry": {
+          "weighted_next_adults": {
+            "graph": "bottleneck",
+            "quality": "blocked",
+            "c": 0.5,
+            "d": 0.75,
+            "rho_future": 0,
+            "survival_means": [
+              0.45,
+              0.45,
+              0.85,
+              0.85
+            ],
+            "K": 8,
+            "rho_initial": 0.5,
+            "P20_before": 0.7817900834245122,
+            "P20_after": 0.7119384072702264,
+            "delta_P20": -0.06985167615428575,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 7.373297775518795,
+                "after": 7.542989045029605,
+                "delta": 0.16969126951081037
+              },
+              "next_nonextinct": {
+                "before": 0.9995422440334011,
+                "after": 0.9991866686874836,
+                "delta": -0.0003555753459174582
+              },
+              "weighted_next_adults": {
+                "before": 9.3960773997096,
+                "after": 9.611393287066466,
+                "delta": 0.2153158873568657
+              },
+              "local_value_union": {
+                "before": 0.8021890234822975,
+                "after": 0.742555845277796,
+                "delta": -0.059633178204501536
+              },
+              "six_generation_nonextinct": {
+                "before": 0.8082668536658749,
+                "after": 0.7467979152287667,
+                "delta": -0.06146893843710821
+              }
+            },
+            "local_pair_value": [
+              0.03215589128603409,
+              0.0319691142184494,
+              0.5528830466091056,
+              0.56903704408178
+            ],
+            "normalized_weights": [
+              0.10844744905293979,
+              0.10781753348502811,
+              1.8646274020529587,
+              1.9191076154090736
+            ],
+            "expected_next_counts_before": [
+              1.2702904328774485,
+              1.282004950955981,
+              2.421564907361295,
+              2.399437484324068
+            ],
+            "expected_next_counts_after": [
+              1.290560029751514,
+              1.320474639681811,
+              2.4942298749545313,
+              2.437724500641748
+            ]
+          },
+          "local_value_union": {
+            "graph": "bottleneck",
+            "quality": "alternating",
+            "c": 0.5,
+            "d": 0.75,
+            "rho_future": 0.5,
+            "survival_means": [
+              0.45,
+              0.85,
+              0.45,
+              0.85
+            ],
+            "K": 8,
+            "rho_initial": 0.5,
+            "P20_before": 0.2949530460494267,
+            "P20_after": 0.28398659078966765,
+            "delta_P20": -0.010966455259759016,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 7.373297775518795,
+                "after": 7.542989045029604,
+                "delta": 0.16969126951080948
+              },
+              "next_nonextinct": {
+                "before": 0.9961520149223705,
+                "after": 0.9937806390215238,
+                "delta": -0.002371375900846684
+              },
+              "weighted_next_adults": {
+                "before": 8.38072219579785,
+                "after": 8.572823239146224,
+                "delta": 0.19210104334837474
+              },
+              "local_value_union": {
+                "before": 0.7552231104927813,
+                "after": 0.7599905084971316,
+                "delta": 0.004767398004350221
+              },
+              "six_generation_nonextinct": {
+                "before": 0.741765716530732,
+                "after": 0.7383331795690493,
+                "delta": -0.003432536961682664
+              }
+            },
+            "local_pair_value": [
+              0.16538455935376895,
+              0.4226165877058038,
+              0.16500099668383522,
+              0.43602433750229125
+            ],
+            "normalized_weights": [
+              0.5563696417610536,
+              1.421723046110946,
+              0.5550792998688129,
+              1.4668280122591875
+            ],
+            "expected_next_counts_before": [
+              1.2702904328774485,
+              2.4215649073612973,
+              1.2820049509559805,
+              2.399437484324068
+            ],
+            "expected_next_counts_after": [
+              1.290560029751514,
+              2.4942298749545326,
+              1.3204746396818112,
+              2.437724500641748
+            ]
+          }
+        }
+      },
+      "kernel_count": 72,
+      "certified_edges": 26784,
+      "edge_comparisons": 79488,
+      "carry_comparisons": 288
+    },
+    "new_directed": {
+      "edges": {
+        "all": {
+          "eligible": 78480,
+          "rules": {
+            "next_adults": {
+              "correct": 66900,
+              "wrong": 11580,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 61988,
+              "wrong": 9142,
+              "abstain": 7350,
+              "baseline_mistakes_corrected": 2987,
+              "new_mistakes_introduced": 7899
+            },
+            "weighted_next_adults": {
+              "correct": 71069,
+              "wrong": 7411,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 6422,
+              "new_mistakes_introduced": 2253
+            },
+            "local_value_union": {
+              "correct": 73169,
+              "wrong": 5311,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 8394,
+              "new_mistakes_introduced": 2125
+            },
+            "six_generation_nonextinct": {
+              "correct": 74484,
+              "wrong": 3995,
+              "abstain": 1,
+              "baseline_mistakes_corrected": 8768,
+              "new_mistakes_introduced": 1184
+            }
+          }
+        },
+        "appreciable": {
+          "eligible": 17395,
+          "rules": {
+            "next_adults": {
+              "correct": 16411,
+              "wrong": 984,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 16708,
+              "wrong": 682,
+              "abstain": 5,
+              "baseline_mistakes_corrected": 443,
+              "new_mistakes_introduced": 146
+            },
+            "weighted_next_adults": {
+              "correct": 17036,
+              "wrong": 359,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 676,
+              "new_mistakes_introduced": 51
+            },
+            "local_value_union": {
+              "correct": 17130,
+              "wrong": 265,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 834,
+              "new_mistakes_introduced": 115
+            },
+            "six_generation_nonextinct": {
+              "correct": 17193,
+              "wrong": 202,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 859,
+              "new_mistakes_introduced": 77
+            }
+          }
+        }
+      },
+      "carry": {
+        "all": {
+          "eligible": 286,
+          "rules": {
+            "next_adults": {
+              "correct": 250,
+              "wrong": 36,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 234,
+              "wrong": 47,
+              "abstain": 5,
+              "baseline_mistakes_corrected": 13,
+              "new_mistakes_introduced": 29
+            },
+            "weighted_next_adults": {
+              "correct": 246,
+              "wrong": 40,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 4,
+              "new_mistakes_introduced": 8
+            },
+            "local_value_union": {
+              "correct": 278,
+              "wrong": 8,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 30,
+              "new_mistakes_introduced": 2
+            },
+            "six_generation_nonextinct": {
+              "correct": 281,
+              "wrong": 5,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 32,
+              "new_mistakes_introduced": 1
+            }
+          }
+        },
+        "appreciable": {
+          "eligible": 106,
+          "rules": {
+            "next_adults": {
+              "correct": 104,
+              "wrong": 2,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "next_nonextinct": {
+              "correct": 105,
+              "wrong": 1,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 2,
+              "new_mistakes_introduced": 1
+            },
+            "weighted_next_adults": {
+              "correct": 104,
+              "wrong": 2,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 0,
+              "new_mistakes_introduced": 0
+            },
+            "local_value_union": {
+              "correct": 105,
+              "wrong": 1,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 1,
+              "new_mistakes_introduced": 0
+            },
+            "six_generation_nonextinct": {
+              "correct": 106,
+              "wrong": 0,
+              "abstain": 0,
+              "baseline_mistakes_corrected": 2,
+              "new_mistakes_introduced": 0
+            }
+          }
+        }
+      },
+      "largest_failures": {
+        "edge": {
+          "local_value_union": {
+            "graph": "directed_chain",
+            "quality": "first_low",
+            "c": 0.5,
+            "d": 0.25,
+            "rho_future": 0,
+            "survival_means": [
+              0.35,
+              0.75,
+              0.75,
+              0.75
+            ],
+            "K": 8,
+            "before": [
+              3,
+              2,
+              1,
+              2
+            ],
+            "after": [
+              3,
+              1,
+              1,
+              3
+            ],
+            "P20_before": 0.49338455374858853,
+            "P20_after": 0.38011186261150026,
+            "delta_P20": -0.11327269113708827,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 6.458758784457432,
+                "after": 5.804550283281194,
+                "delta": -0.654208501176238
+              },
+              "next_nonextinct": {
+                "before": 0.9996246055614865,
+                "after": 0.999594960795548,
+                "delta": -0.00002964476593847465
+              },
+              "weighted_next_adults": {
+                "before": 6.626336461030887,
+                "after": 6.072029657185231,
+                "delta": -0.5543068038456553
+              },
+              "local_value_union": {
+                "before": 0.7386810146322738,
+                "after": 0.7551195309588664,
+                "delta": 0.016438516326592656
+              },
+              "six_generation_nonextinct": {
+                "before": 0.7453902341682481,
+                "after": 0.7563536477431546,
+                "delta": 0.010963413574906489
+              }
+            },
+            "local_pair_value": [
+              0.03720646036082878,
+              0.42357310712792395,
+              0.42652262593270374,
+              0.48895134414677216
+            ],
+            "normalized_weights": [
+              0.10813838975214042,
+              1.2310903349287123,
+              1.2396629379390312,
+              1.4211083373801163
+            ],
+            "expected_next_counts_before": [
+              1.5498949332823941,
+              2.378774339344537,
+              0.35980013416804535,
+              2.1702893776624546
+            ],
+            "expected_next_counts_after": [
+              1.5452915703540135,
+              0.6987597434775744,
+              0.08358890513500308,
+              3.476910064314603
+            ],
+            "pressure_delta": [
+              -0.04999999999999982,
+              -3.5,
+              -0.3875,
+              4.937500000000001
+            ],
+            "certificate": "undecided"
+          },
+          "weighted_next_adults": {
+            "graph": "hub",
+            "quality": "gradient",
+            "c": 0.5,
+            "d": 0.75,
+            "rho_future": 0,
+            "survival_means": [
+              0.35,
+              0.55,
+              0.75,
+              0.95
+            ],
+            "K": 8,
+            "before": [
+              3,
+              2,
+              2,
+              1
+            ],
+            "after": [
+              4,
+              2,
+              1,
+              1
+            ],
+            "P20_before": 0.23638939117911956,
+            "P20_after": 0.3015515054982923,
+            "delta_P20": 0.06516211431917274,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 6.132220452908745,
+                "after": 5.796836638669814,
+                "delta": -0.3353838142389316
+              },
+              "next_nonextinct": {
+                "before": 0.9992499585182364,
+                "after": 0.9987478273177016,
+                "delta": -0.0005021312005347722
+              },
+              "weighted_next_adults": {
+                "before": 5.277347200194093,
+                "after": 5.1945902398086865,
+                "delta": -0.08275696038540659
+              },
+              "local_value_union": {
+                "before": 0.4546369938054301,
+                "after": 0.41562921075726883,
+                "delta": -0.03900778304816127
+              },
+              "six_generation_nonextinct": {
+                "before": 0.4754862650616417,
+                "after": 0.43749780752859907,
+                "delta": -0.03798845753304264
+              }
+            },
+            "local_pair_value": [
+              0.0676251578081511,
+              0.05894370903101308,
+              0.24048870653149806,
+              0.5133560112737573
+            ],
+            "normalized_weights": [
+              0.30724268224672374,
+              0.26780008877222944,
+              1.092616973322266,
+              2.3323402556587807
+            ],
+            "expected_next_counts_before": [
+              1.5788996551378103,
+              1.5519413980651058,
+              2.116283724634235,
+              0.8850956750715943
+            ],
+            "expected_next_counts_after": [
+              1.733551024590451,
+              1.7083745306387823,
+              1.0389313603414325,
+              1.315979723099148
+            ],
+            "pressure_delta": [
+              2.1125000000000007,
+              0.5625,
+              -2.2375000000000003,
+              0.5624999999999998
+            ],
+            "certificate": "undecided"
+          }
+        },
+        "carry": {
+          "local_value_union": {
+            "graph": "directed_chain",
+            "quality": "first_high",
+            "c": 0.5,
+            "d": 0.75,
+            "rho_future": 0,
+            "survival_means": [
+              0.95,
+              0.55,
+              0.55,
+              0.55
+            ],
+            "K": 8,
+            "rho_initial": 0.5,
+            "P20_before": 0.38718002151227837,
+            "P20_after": 0.3592117504975955,
+            "delta_P20": -0.027968271014682855,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 7.153641456398797,
+                "after": 7.415667942381788,
+                "delta": 0.2620264859829904
+              },
+              "next_nonextinct": {
+                "before": 0.9996813398875376,
+                "after": 0.9995689010975969,
+                "delta": -0.00011243878994071643
+              },
+              "weighted_next_adults": {
+                "before": 7.6607432151746115,
+                "after": 7.802981770877608,
+                "delta": 0.14223855570299637
+              },
+              "local_value_union": {
+                "before": 0.6248093916366231,
+                "after": 0.628359739819289,
+                "delta": 0.0035503481826659744
+              },
+              "six_generation_nonextinct": {
+                "before": 0.632683833937643,
+                "after": 0.6312718278976988,
+                "delta": -0.0014120060399442913
+              }
+            },
+            "local_pair_value": [
+              0.49190994691839257,
+              0.09173231734381507,
+              0.0930117159024734,
+              0.12952618996911092
+            ],
+            "normalized_weights": [
+              2.440694847836588,
+              0.4551454910065147,
+              0.4614934445089979,
+              0.642666216647899
+            ],
+            "expected_next_counts_before": [
+              2.0395082840868777,
+              1.637551968869507,
+              1.6375519688695066,
+              1.8390292345729056
+            ],
+            "expected_next_counts_after": [
+              2.051000774684969,
+              1.764543201766632,
+              1.764543201766632,
+              1.835580764163552
+            ]
+          },
+          "weighted_next_adults": {
+            "graph": "directed_chain",
+            "quality": "first_high",
+            "c": 0.5,
+            "d": 0.75,
+            "rho_future": 0,
+            "survival_means": [
+              0.95,
+              0.55,
+              0.55,
+              0.55
+            ],
+            "K": 8,
+            "rho_initial": 0.5,
+            "P20_before": 0.38718002151227837,
+            "P20_after": 0.3592117504975955,
+            "delta_P20": -0.027968271014682855,
+            "proxy_scores": {
+              "next_adults": {
+                "before": 7.153641456398797,
+                "after": 7.415667942381788,
+                "delta": 0.2620264859829904
+              },
+              "next_nonextinct": {
+                "before": 0.9996813398875376,
+                "after": 0.9995689010975969,
+                "delta": -0.00011243878994071643
+              },
+              "weighted_next_adults": {
+                "before": 7.6607432151746115,
+                "after": 7.802981770877608,
+                "delta": 0.14223855570299637
+              },
+              "local_value_union": {
+                "before": 0.6248093916366231,
+                "after": 0.628359739819289,
+                "delta": 0.0035503481826659744
+              },
+              "six_generation_nonextinct": {
+                "before": 0.632683833937643,
+                "after": 0.6312718278976988,
+                "delta": -0.0014120060399442913
+              }
+            },
+            "local_pair_value": [
+              0.49190994691839257,
+              0.09173231734381507,
+              0.0930117159024734,
+              0.12952618996911092
+            ],
+            "normalized_weights": [
+              2.440694847836588,
+              0.4551454910065147,
+              0.4614934445089979,
+              0.642666216647899
+            ],
+            "expected_next_counts_before": [
+              2.0395082840868777,
+              1.637551968869507,
+              1.6375519688695066,
+              1.8390292345729056
+            ],
+            "expected_next_counts_after": [
+              2.051000774684969,
+              1.764543201766632,
+              1.764543201766632,
+              1.835580764163552
+            ]
+          }
+        }
+      },
+      "kernel_count": 72,
+      "certified_edges": 26820,
+      "edge_comparisons": 79488,
+      "carry_comparisons": 288
+    }
+  },
+  "verified_run": 47470279765,
+  "artifact_id": 15911820966,
+  "artifact_digest": "sha256:e6e96d53a71cbfba33602ada346d5c5a33627808791b1d1c656310e32a9e94bf"
+}
