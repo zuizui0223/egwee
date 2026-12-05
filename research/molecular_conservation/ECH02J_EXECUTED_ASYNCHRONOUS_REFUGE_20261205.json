@@ -1,0 +1,1415 @@
+{
+  "protocol": "16831335f10b78a5f2fd5a23c7480206fbb14003",
+  "status": "ECH02J_ASYNCHRONOUS_REFUGE_COMPLETE",
+  "hypothetical_not_fitted": true,
+  "independent_field_validation": false,
+  "molecular_validation": false,
+  "finite_horizon_only": true,
+  "demographic_states": 784,
+  "augmented_states": 3136,
+  "cells_count": 144,
+  "synchrony_contrasts_count": 96,
+  "persistence_contrasts_count": 96,
+  "archived_I_value_checks": 480,
+  "one_step_source_low_order_checks": 48,
+  "primary_recovery_summary": {
+    "initial_low": {
+      "sign_counts": {
+        "negative": 4,
+        "positive": 12
+      },
+      "min": -0.01078244516714202,
+      "max": 0.49123136836669246,
+      "mean": 0.21355929863107392
+    },
+    "initial_high": {
+      "sign_counts": {
+        "negative": 16
+      },
+      "min": -0.2553401240265947,
+      "max": -0.0035902245449422887,
+      "mean": -0.1160045751851285
+    },
+    "stationary": {
+      "sign_counts": {
+        "negative": 8,
+        "positive": 8
+      },
+      "min": -0.10651398499352799,
+      "max": 0.24015564839165626,
+      "mean": 0.048777361722972735
+    }
+  },
+  "crossblock_difference_in_differences": [
+    {
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0,
+      "weak_crossblock_effect": -0.005356346114281242,
+      "unrestricted_effect": 0.2922451705434584,
+      "difference_in_differences": 0.29760151665773965,
+      "weak_anti_recovery": 0.010358835583420104,
+      "unrestricted_anti_recovery": 0.3833565939478253,
+      "weak_sync_recovery": 0.015715181697701346,
+      "unrestricted_sync_recovery": 0.09111142340436688
+    },
+    {
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0.5,
+      "weak_crossblock_effect": -0.0017174078308513762,
+      "unrestricted_effect": 0.2663730665997417,
+      "difference_in_differences": 0.2680904744305931,
+      "weak_anti_recovery": 0.01202665078278882,
+      "unrestricted_anti_recovery": 0.3797558988056743,
+      "weak_sync_recovery": 0.013744058613640196,
+      "unrestricted_sync_recovery": 0.11338283220593258
+    },
+    {
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0,
+      "weak_crossblock_effect": 0.04231215403953874,
+      "unrestricted_effect": 0.49123136836669246,
+      "difference_in_differences": 0.4489192143271537,
+      "weak_anti_recovery": 0.12581977162630079,
+      "unrestricted_anti_recovery": 0.8877053261462029,
+      "weak_sync_recovery": 0.08350761758676205,
+      "unrestricted_sync_recovery": 0.39647395777951044
+    },
+    {
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0.5,
+      "weak_crossblock_effect": 0.05642870562375586,
+      "unrestricted_effect": 0.44445132672837073,
+      "difference_in_differences": 0.3880226211046149,
+      "weak_anti_recovery": 0.15462868097784124,
+      "unrestricted_anti_recovery": 0.8735514885821118,
+      "weak_sync_recovery": 0.09819997535408538,
+      "unrestricted_sync_recovery": 0.4291001618537411
+    },
+    {
+      "c": 1,
+      "d": 0.25,
+      "rho": 0,
+      "weak_crossblock_effect": -0.01078244516714202,
+      "unrestricted_effect": 0.4844920911931434,
+      "difference_in_differences": 0.4952745363602854,
+      "weak_anti_recovery": 0.029080904614741377,
+      "unrestricted_anti_recovery": 0.6803680970170523,
+      "weak_sync_recovery": 0.0398633497818834,
+      "unrestricted_sync_recovery": 0.19587600582390882
+    },
+    {
+      "c": 1,
+      "d": 0.25,
+      "rho": 0.5,
+      "weak_crossblock_effect": -0.0018313547477479715,
+      "unrestricted_effect": 0.4034535955404181,
+      "difference_in_differences": 0.4052849502881661,
+      "weak_anti_recovery": 0.023549898869026958,
+      "unrestricted_anti_recovery": 0.581793649961133,
+      "weak_sync_recovery": 0.02538125361677493,
+      "unrestricted_sync_recovery": 0.17834005442071493
+    },
+    {
+      "c": 1,
+      "d": 0.75,
+      "rho": 0,
+      "weak_crossblock_effect": 0.09755883357627107,
+      "unrestricted_effect": 0.3814808232746917,
+      "difference_in_differences": 0.28392198969842064,
+      "weak_anti_recovery": 0.2906659318123846,
+      "unrestricted_anti_recovery": 0.9830884066124775,
+      "weak_sync_recovery": 0.19310709823611352,
+      "unrestricted_sync_recovery": 0.6016075833377859
+    },
+    {
+      "c": 1,
+      "d": 0.75,
+      "rho": 0.5,
+      "weak_crossblock_effect": 0.11176478343833415,
+      "unrestricted_effect": 0.36484441303278925,
+      "difference_in_differences": 0.25307962959445507,
+      "weak_anti_recovery": 0.27397591719685715,
+      "unrestricted_anti_recovery": 0.9672166174936283,
+      "weak_sync_recovery": 0.162211133758523,
+      "unrestricted_sync_recovery": 0.6023722044608391
+    }
+  ],
+  "difference_in_differences_signs": {
+    "positive": 8
+  },
+  "persistence_signs_at_r09": {
+    "-1.0": {
+      "initial_low": {
+        "negative": 8,
+        "positive": 8
+      },
+      "initial_high": {
+        "positive": 16
+      },
+      "stationary": {
+        "positive": 15,
+        "negative": 1
+      }
+    },
+    "0.0": {
+      "initial_low": {
+        "negative": 16
+      },
+      "initial_high": {
+        "positive": 16
+      },
+      "stationary": {
+        "positive": 11,
+        "negative": 5
+      }
+    },
+    "1.0": {
+      "initial_low": {
+        "positive": 1,
+        "negative": 15
+      },
+      "initial_high": {
+        "positive": 16
+      },
+      "stationary": {
+        "positive": 11,
+        "negative": 5
+      }
+    }
+  },
+  "primary_rows": [
+    {
+      "beta": 0.1,
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.12316656060207419,
+          "exposed": 0.04755169814965254,
+          "delta": -0.07561486245242166
+        },
+        "initial_low": {
+          "baseline": 0.015715181697701346,
+          "exposed": 0.010358835583420104,
+          "delta": -0.005356346114281242
+        },
+        "initial_high": {
+          "baseline": 0.23061793950644704,
+          "exposed": 0.08474456071588497,
+          "delta": -0.14587337879056206
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.7149580541640784,
+          "exposed": 0.7319753199847565,
+          "delta": 0.017017265820678085
+        },
+        "initial_low": {
+          "baseline": 0.9569282161634454,
+          "exposed": 0.952394864257913,
+          "delta": -0.00453335190553239
+        },
+        "initial_high": {
+          "baseline": 0.4729878921647115,
+          "exposed": 0.5115557757116002,
+          "delta": 0.03856788354688867
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.25943950824719114,
+          "exposed": 0.2638948075327956,
+          "delta": 0.004455299285604453
+        },
+        "initial_low": {
+          "baseline": 0.040266450234115875,
+          "exposed": 0.04513881193086273,
+          "delta": 0.004872361696746853
+        },
+        "initial_high": {
+          "baseline": 0.4786125662602664,
+          "exposed": 0.4826508031347284,
+          "delta": 0.004038236874462031
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7971707254581271,
+          "exposed": 0.789529893619197,
+          "delta": -0.007640831838930051
+        },
+        "initial_low": {
+          "baseline": 0.9885688159774023,
+          "exposed": 0.7895298936191966,
+          "delta": -0.19903892235820575
+        },
+        "initial_high": {
+          "baseline": 0.6057726349388517,
+          "exposed": 0.7895298936191976,
+          "delta": 0.18375725868034587
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.0977066816016268,
+          "exposed": 0.04825834150139242,
+          "delta": -0.04944834010023438
+        },
+        "initial_low": {
+          "baseline": 0.013744058613640196,
+          "exposed": 0.01202665078278882,
+          "delta": -0.0017174078308513762
+        },
+        "initial_high": {
+          "baseline": 0.1816693045896134,
+          "exposed": 0.08449003221999601,
+          "delta": -0.09717927236961738
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.8009157802563125,
+          "exposed": 0.8198477407875546,
+          "delta": 0.01893196053124213
+        },
+        "initial_low": {
+          "baseline": 0.969303675908608,
+          "exposed": 0.9648899762126056,
+          "delta": -0.00441369969600236
+        },
+        "initial_high": {
+          "baseline": 0.6325278846040171,
+          "exposed": 0.6748055053625035,
+          "delta": 0.0422776207584864
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.16844318036133568,
+          "exposed": 0.1668638374471878,
+          "delta": -0.0015793429141478799
+        },
+        "initial_low": {
+          "baseline": 0.02613865817310005,
+          "exposed": 0.030008994868260697,
+          "delta": 0.0038703366951606463
+        },
+        "initial_high": {
+          "baseline": 0.3107477025495713,
+          "exposed": 0.3037186800261149,
+          "delta": -0.007029022523456385
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.9003009505744424,
+          "exposed": 0.9846402555331519,
+          "delta": 0.08433930495870956
+        },
+        "initial_low": {
+          "baseline": 0.9942635382236553,
+          "exposed": 0.984640255533152,
+          "delta": -0.009623282690503276
+        },
+        "initial_high": {
+          "baseline": 0.8063383629252293,
+          "exposed": 0.9846402555331519,
+          "delta": 0.17830189260792262
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.435292686491217,
+          "exposed": 0.328778701497689,
+          "delta": -0.10651398499352799
+        },
+        "initial_low": {
+          "baseline": 0.08350761758676205,
+          "exposed": 0.12581977162630079,
+          "delta": 0.04231215403953874
+        },
+        "initial_high": {
+          "baseline": 0.7870777553956719,
+          "exposed": 0.5317376313690773,
+          "delta": -0.2553401240265947
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.5556256556953344,
+          "exposed": 0.5803976271680731,
+          "delta": 0.024771971472738685
+        },
+        "initial_low": {
+          "baseline": 0.9134441200715688,
+          "exposed": 0.8515225380111868,
+          "delta": -0.06192158206038201
+        },
+        "initial_high": {
+          "baseline": 0.19780719131910005,
+          "exposed": 0.30927271632495923,
+          "delta": 0.11146552500585918
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.2817283011358111,
+          "exposed": 0.3281131106951631,
+          "delta": 0.04638480955935198
+        },
+        "initial_low": {
+          "baseline": 0.04940884100320373,
+          "exposed": 0.09591239026163233,
+          "delta": 0.046503549258428596
+        },
+        "initial_high": {
+          "baseline": 0.5140477612684184,
+          "exposed": 0.5603138311286938,
+          "delta": 0.04626606986027537
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7812534837265596,
+          "exposed": 0.700772046977606,
+          "delta": -0.08048143674895358
+        },
+        "initial_low": {
+          "baseline": 0.9858269237746462,
+          "exposed": 0.7007720469776062,
+          "delta": -0.28505487679704
+        },
+        "initial_high": {
+          "baseline": 0.5766800436784729,
+          "exposed": 0.7007720469776059,
+          "delta": 0.12409200329913295
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.4207072462153586,
+          "exposed": 0.35703214679098183,
+          "delta": -0.06367509942437677
+        },
+        "initial_low": {
+          "baseline": 0.09819997535408538,
+          "exposed": 0.15462868097784124,
+          "delta": 0.05642870562375586
+        },
+        "initial_high": {
+          "baseline": 0.7432145170766318,
+          "exposed": 0.5594356126041224,
+          "delta": -0.18377890447250933
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.5713344609008948,
+          "exposed": 0.5874266329853894,
+          "delta": 0.01609217208449465
+        },
+        "initial_low": {
+          "baseline": 0.8987888467599225,
+          "exposed": 0.8270662032062891,
+          "delta": -0.07172264355363345
+        },
+        "initial_high": {
+          "baseline": 0.24388007504186712,
+          "exposed": 0.34778706276448984,
+          "delta": 0.10390698772262272
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.2590288361094173,
+          "exposed": 0.2919989241191027,
+          "delta": 0.03297008800968543
+        },
+        "initial_low": {
+          "baseline": 0.051510304825144626,
+          "exposed": 0.10849197991753909,
+          "delta": 0.05698167509239446
+        },
+        "initial_high": {
+          "baseline": 0.46654736739369,
+          "exposed": 0.4755058683206664,
+          "delta": 0.008958500926976365
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.8359522535667026,
+          "exposed": 0.9556684177149177,
+          "delta": 0.11971616414821518
+        },
+        "initial_low": {
+          "baseline": 0.9874519012829627,
+          "exposed": 0.9556684177149181,
+          "delta": -0.03178348356804461
+        },
+        "initial_high": {
+          "baseline": 0.6844526058504425,
+          "exposed": 0.9556684177149174,
+          "delta": 0.27121581186447485
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 1,
+      "d": 0.25,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.1695511570202127,
+          "exposed": 0.07508992992075855,
+          "delta": -0.09446122709945415
+        },
+        "initial_low": {
+          "baseline": 0.0398633497818834,
+          "exposed": 0.029080904614741377,
+          "delta": -0.01078244516714202
+        },
+        "initial_high": {
+          "baseline": 0.299238964258542,
+          "exposed": 0.12109895522677572,
+          "delta": -0.1781400090317663
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.6379163946377193,
+          "exposed": 0.6477761985054606,
+          "delta": 0.009859803867741324
+        },
+        "initial_low": {
+          "baseline": 0.8965221775194168,
+          "exposed": 0.8834898812002504,
+          "delta": -0.013032296319166359
+        },
+        "initial_high": {
+          "baseline": 0.37931061175602176,
+          "exposed": 0.4120625158106708,
+          "delta": 0.03275190405464906
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.33992564101940875,
+          "exposed": 0.35236418510988987,
+          "delta": 0.012438544090481118
+        },
+        "initial_low": {
+          "baseline": 0.09965267012407548,
+          "exposed": 0.11519862357162618,
+          "delta": 0.015545953447550692
+        },
+        "initial_high": {
+          "baseline": 0.580198611914742,
+          "exposed": 0.5895297466481536,
+          "delta": 0.009331134733411628
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7142120873212049,
+          "exposed": 0.4964952664941859,
+          "delta": -0.217716820827019
+        },
+        "initial_low": {
+          "baseline": 0.9368296775107305,
+          "exposed": 0.49649526649418574,
+          "delta": -0.4403344110165448
+        },
+        "initial_high": {
+          "baseline": 0.4915944971316793,
+          "exposed": 0.49649526649418607,
+          "delta": 0.004900769362506774
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 1,
+      "d": 0.25,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.1380980171674434,
+          "exposed": 0.07313854859165621,
+          "delta": -0.0649594685757872
+        },
+        "initial_low": {
+          "baseline": 0.02538125361677493,
+          "exposed": 0.023549898869026958,
+          "delta": -0.0018313547477479715
+        },
+        "initial_high": {
+          "baseline": 0.25081478071811186,
+          "exposed": 0.12272719831428545,
+          "delta": -0.1280875824038264
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.7431785256664626,
+          "exposed": 0.760251800559756,
+          "delta": 0.017073274893293466
+        },
+        "initial_low": {
+          "baseline": 0.9481587249357436,
+          "exposed": 0.9375315943464584,
+          "delta": -0.010627130589285216
+        },
+        "initial_high": {
+          "baseline": 0.5381983263971816,
+          "exposed": 0.5829720067730537,
+          "delta": 0.04477368037587215
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.22147605401953793,
+          "exposed": 0.2246517889926444,
+          "delta": 0.00317573497310647
+        },
+        "initial_low": {
+          "baseline": 0.04486136888226138,
+          "exposed": 0.0556268709357197,
+          "delta": 0.010765502053458317
+        },
+        "initial_high": {
+          "baseline": 0.3980907391568145,
+          "exposed": 0.3936767070495691,
+          "delta": -0.004414032107245391
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.828919239626045,
+          "exposed": 0.9607981291742135,
+          "delta": 0.1318788895481685
+        },
+        "initial_low": {
+          "baseline": 0.9801808469765549,
+          "exposed": 0.9607981291742134,
+          "delta": -0.019382717802341576
+        },
+        "initial_high": {
+          "baseline": 0.6776576322755351,
+          "exposed": 0.9607981291742136,
+          "delta": 0.2831404968986785
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 1,
+      "d": 0.75,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.5189939376993998,
+          "exposed": 0.47029557503183705,
+          "delta": -0.04869836266756278
+        },
+        "initial_low": {
+          "baseline": 0.19310709823611352,
+          "exposed": 0.2906659318123846,
+          "delta": 0.09755883357627107
+        },
+        "initial_high": {
+          "baseline": 0.8448807771626862,
+          "exposed": 0.6499252182512895,
+          "delta": -0.1949555589113967
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.46734790257802267,
+          "exposed": 0.4286209500703719,
+          "delta": -0.03872695250765079
+        },
+        "initial_low": {
+          "baseline": 0.7940072364479007,
+          "exposed": 0.6602980848593425,
+          "delta": -0.13370915158855823
+        },
+        "initial_high": {
+          "baseline": 0.14068856870814458,
+          "exposed": 0.19694381528140129,
+          "delta": 0.0562552465732567
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.40086828684394704,
+          "exposed": 0.5289883608288085,
+          "delta": 0.12812007398486147
+        },
+        "initial_low": {
+          "baseline": 0.1484268126304303,
+          "exposed": 0.3088236765615773,
+          "delta": 0.16039686393114697
+        },
+        "initial_high": {
+          "baseline": 0.6533097610574637,
+          "exposed": 0.7491530450960397,
+          "delta": 0.095843284038576
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.6923777306633286,
+          "exposed": 0.32453558277354244,
+          "delta": -0.3678421478897862
+        },
+        "initial_low": {
+          "baseline": 0.9186776785714045,
+          "exposed": 0.3245355827735425,
+          "delta": -0.594142095797862
+        },
+        "initial_high": {
+          "baseline": 0.4660777827552528,
+          "exposed": 0.32453558277354233,
+          "delta": -0.14154219998171047
+        }
+      }
+    },
+    {
+      "beta": 0.1,
+      "c": 1,
+      "d": 0.75,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.4881978660456852,
+          "exposed": 0.47389964853045397,
+          "delta": -0.014298217515231249
+        },
+        "initial_low": {
+          "baseline": 0.162211133758523,
+          "exposed": 0.27397591719685715,
+          "delta": 0.11176478343833415
+        },
+        "initial_high": {
+          "baseline": 0.8141845983328474,
+          "exposed": 0.6738233798640508,
+          "delta": -0.14036121846879657
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.504625317095557,
+          "exposed": 0.46968998686339886,
+          "delta": -0.03493533023215817
+        },
+        "initial_low": {
+          "baseline": 0.8326291604287746,
+          "exposed": 0.6991831437075008,
+          "delta": -0.13344601672127376
+        },
+        "initial_high": {
+          "baseline": 0.1766214737623395,
+          "exposed": 0.2401968300192969,
+          "delta": 0.0635753562569574
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.3268571215698441,
+          "exposed": 0.4397879535092274,
+          "delta": 0.1129308319393833
+        },
+        "initial_low": {
+          "baseline": 0.09603424130978129,
+          "exposed": 0.24335683371726885,
+          "delta": 0.14732259240748757
+        },
+        "initial_high": {
+          "baseline": 0.5576800018299068,
+          "exposed": 0.636219073301186,
+          "delta": 0.07853907147127914
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.772786425234563,
+          "exposed": 0.871074216064563,
+          "delta": 0.09828779083000005
+        },
+        "initial_low": {
+          "baseline": 0.9623951340931747,
+          "exposed": 0.8710742160645634,
+          "delta": -0.09132091802861131
+        },
+        "initial_high": {
+          "baseline": 0.5831777163759513,
+          "exposed": 0.8710742160645627,
+          "delta": 0.2878964996886114
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.4895868509508636,
+          "exposed": 0.5704874155525339,
+          "delta": 0.08090056460167033
+        },
+        "initial_low": {
+          "baseline": 0.09111142340436688,
+          "exposed": 0.3833565939478253,
+          "delta": 0.2922451705434584
+        },
+        "initial_high": {
+          "baseline": 0.8880622784973603,
+          "exposed": 0.7576182371572426,
+          "delta": -0.13044404134011767
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.5102458117098496,
+          "exposed": 0.40985907564316837,
+          "delta": -0.10038673606668125
+        },
+        "initial_low": {
+          "baseline": 0.9087709419369989,
+          "exposed": 0.6020932877727138,
+          "delta": -0.30667765416428516
+        },
+        "initial_high": {
+          "baseline": 0.11172068148270031,
+          "exposed": 0.217624863513623,
+          "delta": 0.1059041820309227
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.27156263548887294,
+          "exposed": 0.48219999411818615,
+          "delta": 0.2106373586293132
+        },
+        "initial_low": {
+          "baseline": 0.03794570474876703,
+          "exposed": 0.3103987995212166,
+          "delta": 0.27245309477244956
+        },
+        "initial_high": {
+          "baseline": 0.5051795662289789,
+          "exposed": 0.6540011887151558,
+          "delta": 0.14882162248617692
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7873707651116638,
+          "exposed": 0.7441736105349986,
+          "delta": -0.043197154576665175
+        },
+        "initial_low": {
+          "baseline": 0.9873915057712495,
+          "exposed": 0.7441736105349982,
+          "delta": -0.24321789523625126
+        },
+        "initial_high": {
+          "baseline": 0.5873500244520782,
+          "exposed": 0.7441736105349991,
+          "delta": 0.1568235860829209
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.4639909985685175,
+          "exposed": 0.5114622708557195,
+          "delta": 0.04747127228720199
+        },
+        "initial_low": {
+          "baseline": 0.11338283220593258,
+          "exposed": 0.3797558988056743,
+          "delta": 0.2663730665997417
+        },
+        "initial_high": {
+          "baseline": 0.8145991649311024,
+          "exposed": 0.6431686429057646,
+          "delta": -0.17143052202533782
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.5358805432744975,
+          "exposed": 0.48185543552282745,
+          "delta": -0.054025107751670076
+        },
+        "initial_low": {
+          "baseline": 0.8865353203705512,
+          "exposed": 0.614756895016524,
+          "delta": -0.2717784253540272
+        },
+        "initial_high": {
+          "baseline": 0.18522576617844388,
+          "exposed": 0.3489539760291309,
+          "delta": 0.16372820985068703
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.23346809114637915,
+          "exposed": 0.3009646593919653,
+          "delta": 0.06749656824558617
+        },
+        "initial_low": {
+          "baseline": 0.03534541996745657,
+          "exposed": 0.21863696758659223,
+          "delta": 0.18329154761913566
+        },
+        "initial_high": {
+          "baseline": 0.43159076232530175,
+          "exposed": 0.3832923511973384,
+          "delta": -0.04829841112796335
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.8351811822487858,
+          "exposed": 0.9432872856750434,
+          "delta": 0.1081061034262576
+        },
+        "initial_low": {
+          "baseline": 0.9878689188037844,
+          "exposed": 0.9432872856750432,
+          "delta": -0.044581633128741194
+        },
+        "initial_high": {
+          "baseline": 0.6824934456937873,
+          "exposed": 0.9432872856750435,
+          "delta": 0.26079383998125616
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.6954462455861775,
+          "exposed": 0.9157227316775695,
+          "delta": 0.22027648609139194
+        },
+        "initial_low": {
+          "baseline": 0.39647395777951044,
+          "exposed": 0.8877053261462029,
+          "delta": 0.49123136836669246
+        },
+        "initial_high": {
+          "baseline": 0.9944185333928446,
+          "exposed": 0.943740137208936,
+          "delta": -0.05067839618390857
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.3045536571933715,
+          "exposed": 0.08426995290427125,
+          "delta": -0.22028370428910027
+        },
+        "initial_low": {
+          "baseline": 0.6035258599459558,
+          "exposed": 0.11228645942868369,
+          "delta": -0.49123940051727205
+        },
+        "initial_high": {
+          "baseline": 0.005581454440787255,
+          "exposed": 0.0562534463798588,
+          "delta": 0.05067199193907155
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.2852605797516063,
+          "exposed": 0.7214042617545613,
+          "delta": 0.436143682002955
+        },
+        "initial_low": {
+          "baseline": 0.04564174005688025,
+          "exposed": 0.6817343294705533,
+          "delta": 0.6360925894136731
+        },
+        "initial_high": {
+          "baseline": 0.5248794194463323,
+          "exposed": 0.7610741940385691,
+          "delta": 0.2361947745922368
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.772833829651062,
+          "exposed": 0.5923150999264399,
+          "delta": -0.18051872972462202
+        },
+        "initial_low": {
+          "baseline": 0.9841745587184955,
+          "exposed": 0.5923150999264402,
+          "delta": -0.3918594587920553
+        },
+        "initial_high": {
+          "baseline": 0.5614931005836286,
+          "exposed": 0.5923150999264398,
+          "delta": 0.030821999342811268
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.7077075470482777,
+          "exposed": 0.8973414128465087,
+          "delta": 0.18963386579823105
+        },
+        "initial_low": {
+          "baseline": 0.4291001618537411,
+          "exposed": 0.8735514885821118,
+          "delta": 0.44445132672837073
+        },
+        "initial_high": {
+          "baseline": 0.9863149322428143,
+          "exposed": 0.9211313371109056,
+          "delta": -0.06518359513190874
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.2922914754037666,
+          "exposed": 0.10264960171009048,
+          "delta": -0.18964187369367613
+        },
+        "initial_low": {
+          "baseline": 0.5708979705967807,
+          "exposed": 0.12643850635787762,
+          "delta": -0.4444594642389031
+        },
+        "initial_high": {
+          "baseline": 0.013684980210752432,
+          "exposed": 0.07886069706230334,
+          "delta": 0.06517571685155091
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.3125863757285609,
+          "exposed": 0.6608271687201768,
+          "delta": 0.34824079299161587
+        },
+        "initial_low": {
+          "baseline": 0.07628054137303568,
+          "exposed": 0.6377500829711309,
+          "delta": 0.5614695415980953
+        },
+        "initial_high": {
+          "baseline": 0.5488922100840862,
+          "exposed": 0.6839042544692225,
+          "delta": 0.13501204438513636
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7849756022753249,
+          "exposed": 0.7639242541356157,
+          "delta": -0.021051348139709214
+        },
+        "initial_low": {
+          "baseline": 0.9774809286079794,
+          "exposed": 0.7639242541356158,
+          "delta": -0.2135566744723636
+        },
+        "initial_high": {
+          "baseline": 0.5924702759426704,
+          "exposed": 0.7639242541356157,
+          "delta": 0.17145397819294528
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 1,
+      "d": 0.25,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.5692345028025958,
+          "exposed": 0.8093901511942521,
+          "delta": 0.24015564839165626
+        },
+        "initial_low": {
+          "baseline": 0.19587600582390882,
+          "exposed": 0.6803680970170523,
+          "delta": 0.4844920911931434
+        },
+        "initial_high": {
+          "baseline": 0.9425929997812827,
+          "exposed": 0.9384122053714519,
+          "delta": -0.004180794409830879
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.43031917516249335,
+          "exposed": 0.1852366547714992,
+          "delta": -0.24508252039099415
+        },
+        "initial_low": {
+          "baseline": 0.8033861788781873,
+          "exposed": 0.31435385682732236,
+          "delta": -0.48903232205086494
+        },
+        "initial_high": {
+          "baseline": 0.05725217144679941,
+          "exposed": 0.056119452715676026,
+          "delta": -0.001132718731123382
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.36926866517717866,
+          "exposed": 0.7980384461182546,
+          "delta": 0.42876978094107593
+        },
+        "initial_low": {
+          "baseline": 0.10521591347524062,
+          "exposed": 0.6705351934340892,
+          "delta": 0.5653192799588486
+        },
+        "initial_high": {
+          "baseline": 0.6333214168791167,
+          "exposed": 0.9255416988024201,
+          "delta": 0.2922202819233034
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7060546548935038,
+          "exposed": 0.15505481142818717,
+          "delta": -0.5509998434653167
+        },
+        "initial_low": {
+          "baseline": 0.9296272360571642,
+          "exposed": 0.15505481142818717,
+          "delta": -0.7745724246289771
+        },
+        "initial_high": {
+          "baseline": 0.4824820737298433,
+          "exposed": 0.15505481142818717,
+          "delta": -0.32742726230165614
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 1,
+      "d": 0.25,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.5339074063724876,
+          "exposed": 0.6899443266077765,
+          "delta": 0.15603692023528892
+        },
+        "initial_low": {
+          "baseline": 0.17834005442071493,
+          "exposed": 0.581793649961133,
+          "delta": 0.4034535955404181
+        },
+        "initial_high": {
+          "baseline": 0.8894747583242603,
+          "exposed": 0.7980950032544198,
+          "delta": -0.09137975506984042
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.46598493518870415,
+          "exposed": 0.3064900697938674,
+          "delta": -0.15949486539483676
+        },
+        "initial_low": {
+          "baseline": 0.8215031669489179,
+          "exposed": 0.41488049681590117,
+          "delta": -0.40662267013301673
+        },
+        "initial_high": {
+          "baseline": 0.11046670342849042,
+          "exposed": 0.19809964277183362,
+          "delta": 0.0876329393433432
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.29307397513320926,
+          "exposed": 0.5485042044337582,
+          "delta": 0.255430229300549
+        },
+        "initial_low": {
+          "baseline": 0.06620297044210555,
+          "exposed": 0.46225724203985274,
+          "delta": 0.3960542715977472
+        },
+        "initial_high": {
+          "baseline": 0.519944979824313,
+          "exposed": 0.6347511668276639,
+          "delta": 0.11480618700335088
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7766040790832356,
+          "exposed": 0.8036735174860554,
+          "delta": 0.027069438402819834
+        },
+        "initial_low": {
+          "baseline": 0.9658669504291871,
+          "exposed": 0.8036735174860551,
+          "delta": -0.16219343294313204
+        },
+        "initial_high": {
+          "baseline": 0.5873412077372842,
+          "exposed": 0.8036735174860558,
+          "delta": 0.2163323097487716
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 1,
+      "d": 0.75,
+      "rho": 0,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.800064701663797,
+          "exposed": 0.9890100010286718,
+          "delta": 0.1889452993648748
+        },
+        "initial_low": {
+          "baseline": 0.6016075833377859,
+          "exposed": 0.9830884066124775,
+          "delta": 0.3814808232746917
+        },
+        "initial_high": {
+          "baseline": 0.9985218199898082,
+          "exposed": 0.9949315954448659,
+          "delta": -0.0035902245449422887
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.19992247106102443,
+          "exposed": 0.01098994424249394,
+          "delta": -0.18893252681853048
+        },
+        "initial_low": {
+          "baseline": 0.3983669189051397,
+          "exposed": 0.016911522538141294,
+          "delta": -0.38145539636699843
+        },
+        "initial_high": {
+          "baseline": 0.0014780232169091698,
+          "exposed": 0.005068365946846586,
+          "delta": 0.0035903427299374168
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.44808774883299995,
+          "exposed": 0.9868758713083627,
+          "delta": 0.5387881224753628
+        },
+        "initial_low": {
+          "baseline": 0.20168794169017135,
+          "exposed": 0.9807294419291044,
+          "delta": 0.779041500238933
+        },
+        "initial_high": {
+          "baseline": 0.6944875559758286,
+          "exposed": 0.9930223006876211,
+          "delta": 0.29853474471179253
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.6595655853161311,
+          "exposed": 0.03686485948585448,
+          "delta": -0.6227007258302766
+        },
+        "initial_low": {
+          "baseline": 0.8885359403311529,
+          "exposed": 0.036864859485854475,
+          "delta": -0.8516710808452984
+        },
+        "initial_high": {
+          "baseline": 0.43059523030110924,
+          "exposed": 0.036864859485854495,
+          "delta": -0.39373037081525475
+        }
+      }
+    },
+    {
+      "beta": 1,
+      "c": 1,
+      "d": 0.75,
+      "rho": 0.5,
+      "recovery": {
+        "stationary": {
+          "baseline": 0.7989090766387024,
+          "exposed": 0.973596370264547,
+          "delta": 0.17468729362584468
+        },
+        "initial_low": {
+          "baseline": 0.6023722044608391,
+          "exposed": 0.9672166174936283,
+          "delta": 0.36484441303278925
+        },
+        "initial_high": {
+          "baseline": 0.9954459488165657,
+          "exposed": 0.9799761230354658,
+          "delta": -0.0154698257810999
+        }
+      },
+      "zero": {
+        "stationary": {
+          "baseline": 0.2010543778492444,
+          "exposed": 0.026403234436698397,
+          "delta": -0.174651143412546
+        },
+        "initial_low": {
+          "baseline": 0.39755574258320214,
+          "exposed": 0.032782939839815624,
+          "delta": -0.3647728027433865
+        },
+        "initial_high": {
+          "baseline": 0.004553013115286641,
+          "exposed": 0.02002352903358117,
+          "delta": 0.01547051591829453
+        }
+      },
+      "nonextinct_L": {
+        "stationary": {
+          "baseline": 0.4358955587304974,
+          "exposed": 0.9203480781893361,
+          "delta": 0.48445251945883866
+        },
+        "initial_low": {
+          "baseline": 0.20907352549220762,
+          "exposed": 0.9140448970470696,
+          "delta": 0.704971371554862
+        },
+        "initial_high": {
+          "baseline": 0.6627175919687872,
+          "exposed": 0.9266512593316024,
+          "delta": 0.2639336673628152
+        }
+      },
+      "loss": {
+        "stationary": {
+          "baseline": 0.7336262181610814,
+          "exposed": 0.5263245249800945,
+          "delta": -0.2073016931809869
+        },
+        "initial_low": {
+          "baseline": 0.939678455464427,
+          "exposed": 0.5263245249800943,
+          "delta": -0.41335393048433267
+        },
+        "initial_high": {
+          "baseline": 0.5275739808577359,
+          "exposed": 0.5263245249800946,
+          "delta": -0.0012494558776412479
+        }
+      }
+    }
+  ],
+  "verified_run": 47472165181,
+  "artifact_id": 15912700208,
+  "artifact_digest": "sha256:e98775256f0dcad100b8d627390f6f77d76f422f93a5ac28800dd85f96055126",
+  "descriptive_by_crossblock_mixing": {
+    "1": {
+      "initial_low": {
+        "positive": 8,
+        "negative": 0,
+        "min": 0.2663730665997417,
+        "max": 0.49123136836669246
+      },
+      "initial_high": {
+        "positive": 0,
+        "negative": 8,
+        "min": -0.17143052202533782,
+        "max": -0.0035902245449422887
+      },
+      "stationary": {
+        "positive": 8,
+        "negative": 0,
+        "min": 0.04747127228720199,
+        "max": 0.24015564839165626
+      }
+    },
+    "0.1": {
+      "initial_low": {
+        "positive": 4,
+        "negative": 4,
+        "min": -0.01078244516714202,
+        "max": 0.11176478343833415
+      },
+      "initial_high": {
+        "positive": 0,
+        "negative": 8,
+        "min": -0.2553401240265947,
+        "max": -0.09717927236961738
+      },
+      "stationary": {
+        "positive": 0,
+        "negative": 8,
+        "min": -0.10651398499352799,
+        "max": -0.014298217515231249
+      }
+    }
+  }
+}
