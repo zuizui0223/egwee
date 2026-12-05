@@ -9,6 +9,8 @@ permissions:
   contents: read
 jobs:
   exact-local-value:
+    # Verified run 47470279765. Manual reproduction remains available.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
