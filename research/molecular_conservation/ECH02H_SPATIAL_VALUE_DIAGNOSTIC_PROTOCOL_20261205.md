@@ -1,0 +1,25 @@
+# ECH02H — fixed short-horizon spatial value diagnostics (2026-12-05)
+
+Separate theoretical follow-up to the seen ECH02G results. This is a retrospective construction motivated by G failures, followed by an outcome-unseen kernel-family transfer test; no empirical fitting or independent field validation. The uploaded proposal about directional mutation remains a separate programme. Keep A–G, parent theory and mutation-direction companion unchanged.
+
+## Fixed proxies
+
+Reuse exact ECH02G ordered transition kernel, four patches, six slots, R=4, c=.15,.5,1, d=.25,.75, within-patch shared risk rho=0,.5. g(x)=1(N>0), V_t=T^t g. Target: sign of delta V20, NOT used to calculate weights. Define u_i(n)=V5(n e_i), n=0..6, all other patches empty. Compute from the same known future kernel; u_i(0)=u_i(1)=0 because the model's solitary adults are sterile; u_i is nondecreasing. This is a five-generation value in this hypothetical landscape, not a measured reproductive-value or demographic parameter. No coefficients fitted, no horizon tuned. Define:
+1. Fixed baseline E[N1] and P(N1>0).
+2. Linear patch-value weighted next adults: w_i=u_i(2)/mean_j u_j(2); S_w(x)=E[sum_i w_i X1_i | x].
+3. **Primary new rule:** J(x)=E[1-prod_i(1-u_i(X1_i)) | x]. This bounded, nonlinear union proxy is motivated by local mate limitation and spatial future value. It ignores interactions among descendants of different starting patches (competition, complementary mating, shared dispersal); not the true probability of nonextinction. The expectation is computed under the full one-step kernel. Exact equality of product form using conditional patch marginals checked in representative kernels.
+4. Short-horizon oracle comparison V6(x)=E[V5(X1)|x]. This requires propagating the full state and is not a simple field indicator. It may predict V20 poorly; no theoretical guarantee.
+All indicators evaluated as sign diagnostics; no selected alternative is called prospectively validated after observing results. For comparisons that satisfy G's coordinatewise pressure certificate, all the increasing proxies must preserve weak ordering. Equal singleton or isolated-pair values may lose information.
+
+## Fixed grid
+Retrospective reconstruction: all 72 previously evaluated G kernels, 1104 ordered concentration transfers per kernel (K=8,16; 552 each), four matched-initial-budget carryovers per kernel. Reproduce G nonzero/appreciable denominators, raw next-adult and one-step nonextinction diagnostic counts EXACTLY for both edge and carryover. Reproduce the two archived strongest G failures to absolute 1e-10. Report their new proxy deltas regardless of sign.
+
+New, locked before outcomes: 72 distinct kernels = 2 directed dispersal matrices x 3 fixed spatial survival profiles x3 c x2 d x2 rho. Column-stochastic H; W=(1-d)I+dH. 
+- Directed chain: each source sends .45 to the next patch to its right when present, .05 to the left when present; unused mass remains local.
+- Hub network: source patch 0 sends .15 to each other patch; each other source sends .40 to patch 0; remaining mass stays local. No leaf-leaf links.
+- Survival profiles: gradient (.35,.55,.75,.95); first patch high (.95,.55,.55,.55); first patch low (.35,.75,.75,.75). All mean .65. Fixed site differences, independent temporal redraws of beta risk; NOT temporally autocorrelated shocks. Future heterogeneity is not used in the initial equal-budget recruitment law, as in G.
+- All ordered states and source/destination identities preserved. 79,488 transfers and 288 distribution carryovers per domain. Use original G edges and initial laws unchanged; no new empirical data. Report all scenarios even if diagnostics fail.
+
+For all nonzero |delta V20|>1e-10 and fixed appreciable |delta V20|>.01, report correct/wrong/abstain for each rule, denominators, differences vs next-adult baseline, by domain, new landscape/profile and K. No thresholds or model parameters selected. Primary transfer success criterion for J on NEW appreciable subset: strictly fewer incorrect-or-abstain than E[N1] in both local-transfer and carryover comparisons. Report whether this holds; no independent-sample p-values. Count corrections of baseline mistakes and new mistakes introduced. Retain largest wrong-direction J example (by abs truth), and largest linear-weight example, including initial and final occupancy, all proxy deltas, and endpoint values. For carryovers include K,rho_i,baseline and exposed expectation, not artificial state IDs. Report one-generation posterior next-patch contribution u_i(2) and expected next counts for the largest G edge failure. Report counterexample even if J succeeds elsewhere.
+
+Archive all per-kernel counts, boundary checks, exact aggregate receipt and reproducible code. This is one fixed stress test, not a search for a perfect score; stop after execution. Do not infer a universal scalar warning index, causal field effect, true genetic compatibility, adult recruitment from Echinacea, or indefinite persistence. Parent theory/companion and main branch unchanged.
