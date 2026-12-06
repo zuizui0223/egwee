@@ -1,0 +1,55 @@
+name: Render functional accessibility manuscript figures
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/render_functional_accessibility_figures.py'
+      - 'research/molecular_conservation/FIGURE_CAPTIONS_V0_2_20261206.md'
+      - '.github/workflows/functional-accessibility-figures.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned vector-figure renderer
+        run: python -m pip install matplotlib==3.10.1 numpy==2.2.6 pillow==11.2.1 pypdf==5.9.0
+      - name: Render archived aggregate figures only
+        run: |
+          python research/molecular_conservation/render_functional_accessibility_figures.py figure_exports
+          cp research/molecular_conservation/FIGURE_CAPTIONS_V0_2_20261206.md figure_exports/
+      - name: Inspect vector exports and prepare visual review
+        run: |
+          python - <<'PY'
+          import base64, json, pathlib, xml.etree.ElementTree as ET
+          from PIL import Image
+          from pypdf import PdfReader
+          root=pathlib.Path('figure_exports')
+          manifest=json.loads((root/'render_manifest.json').read_text())
+          assert manifest['status']=='FIGURES_RENDERED' and not manifest['analysis_rerun']
+          assert len(PdfReader(root/'Figures_1-4.pdf').pages)==4
+          for k in range(1,5):
+              svg=root/f'Figure_{k}.svg'
+              doc=ET.parse(svg)
+              assert doc.getroot().tag.endswith('svg')
+              assert len(PdfReader(root/f'Figure_{k}.pdf').pages)==1
+              im=Image.open(root/f'Figure_{k}.png').convert('RGB')
+              assert min(im.size)>1000
+              im.thumbnail((900,1050))
+              from io import BytesIO
+              f=BytesIO(); im.save(f,format='JPEG',quality=80,optimize=True)
+              data=base64.b64encode(f.getvalue()).decode()
+              for i in range(0,len(data),18000):
+                  print(f'VISUAL_REVIEW_F{k}_CHUNK_{i//18000:03d} {data[i:i+18000]}')
+          print('FIGURE_VECTOR_VALIDATION_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: functional-accessibility-figures-v0-2
+          path: figure_exports/
+          retention-days: 90
