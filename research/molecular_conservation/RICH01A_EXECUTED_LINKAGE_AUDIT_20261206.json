@@ -1,0 +1,78 @@
+{
+  "status": "RICH01A_LINKAGE_AUDIT_COMPLETE",
+  "no_model_fitted": true,
+  "raw_records_exported": false,
+  "exact_candidate_only": true,
+  "outcome_concentration_recomputed": false,
+  "new_csv_sha256": "cf5da5fe88e5319742484b80e2c1b9f1f8e4652765e0038cb9012ad4b464c20a",
+  "source_code_pdf_sha256": "52fb47cb71373cd1f5c6eb5e175334759e2e22dde4cac77dd466309412594f27",
+  "author_code_tokens": {
+    "distMat1_occurrences": 35,
+    "log_distMat1_occurrences": 19,
+    "lwd_occurrences": 11,
+    "max_fl_occurrences": 6,
+    "slingCd_occurrences": 13,
+    "newLD_occurrences": 2,
+    "maternal_distance_words_near_distMat1": false
+  },
+  "source_counts": {
+    "old_linked": 914,
+    "new": 886,
+    "common": 883,
+    "old_only": 31,
+    "new_only": 3
+  },
+  "all_source_age8": {
+    "legacy": {
+      "alive": 98,
+      "dead": 816
+    },
+    "richardson": {
+      "alive": 99,
+      "dead": 787
+    }
+  },
+  "legacy_unmatched_age8_status_counts": {
+    "0": 30,
+    "1": 1
+  },
+  "cohort_mismatches": 0,
+  "shared_individual_year_records": 10915,
+  "annual_status_pair_counts": {
+    "11": 2763,
+    "00": 8147,
+    "01": 5
+  },
+  "age0_status_pairs": {
+    "1->1": 695,
+    "0->0": 188
+  },
+  "age8_status_pairs": {
+    "1->1": 97,
+    "0->0": 785,
+    "0->1": 1
+  },
+  "age8_complete_matched": 883,
+  "age8_disagreement": 1,
+  "matched_legacy_circles": 294,
+  "matched_site_year_count": 66,
+  "source_site_mapping": {
+    "legacy_sites_represented": 14,
+    "richardson_sites_represented": 14,
+    "legacy_sites_with_multiple_new_labels": 0,
+    "new_labels_with_multiple_legacy_sites": 0,
+    "ambiguous_individual_site_rows": 0
+  },
+  "distance_candidate_counts": {
+    "constant_nonnegative": 883,
+    "positive": 883
+  },
+  "distance_candidate_numeric_range": [
+    2,
+    68
+  ],
+  "distance_adjusted_model_authorized": false,
+  "verified_run": 47631140276,
+  "artifact_id": 15979777272,
+  "artifact_digest": "sha256:e4f66f3954088dfd6cb13da9630a50e8773e60f75aa16d3fc203d2fa96eb17e3"
+}
