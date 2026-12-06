@@ -117,7 +117,7 @@ for y,desc,left,right,sub in [
                 arrowprops=dict(arrowstyle="->",color=GRAY,lw=1.3))
     ax.text(.52,y-.03,sub,ha="center",transform=ax.transAxes,fontsize=8,color="#53616D")
 ax.text(.99,.96,"1,278 sampled circles\n14 sites · 7 mating years",transform=ax.transAxes,ha="right",va="top",fontsize=8.2)
-ax=fig.add_subplot(gs[1,:]);panel(ax,"B","Occupied circle-years: observed and conditional reference")
+ax=fig.add_subplot(gs[1,:]);ax.set_title("B   Survivor-positive circle-years",loc="left",y=1.17,pad=4)
 y=np.arange(5)[::-1]
 lab=["Full cohort · uniform","Matched legacy · uniform","Matched legacy · distance odds",
      "Matched Richardson · uniform","Matched Richardson · distance odds"]
@@ -132,7 +132,7 @@ ax.set_yticks(y,lab);ax.set_xlim(50,82);ax.set_ylim(-.65,4.65);ax.set_xlabel("Nu
 ax.spines.left.set_visible(False);ax.tick_params(axis="y",length=0);group_axes(ax)
 ax.legend(handles=[Line2D([0],[0],marker="D",color="none",markerfacecolor=DARK,markeredgecolor=DARK,label="Observed",markersize=5),
                    Line2D([0],[0],marker="o",color=BLUE,label="Reference mean / central 95% range",markersize=5)],
-          loc="lower center",bbox_to_anchor=(.5,1.015),ncol=2,frameon=False,fontsize=7.6)
+          loc="lower center",bbox_to_anchor=(.5,1.005),ncol=2,frameon=False,fontsize=7.4)
 # Move wide forest panel right enough to avoid clipping long labels.
 pos=ax.get_position();ax.set_position([.33,pos.y0,.63,pos.height])
 ax=fig.add_subplot(gs[2,0]);panel(ax,"C","Within-circle survivor pairs")
@@ -144,8 +144,8 @@ x=np.arange(3);w=.24
 ax.bar(x-w,obs,w,color=DARK,label="Observed")
 ax.bar(x,uniform,w,color=BLUE,label="Uniform")
 ax.bar(x+w,weighted,w,color=ORANGE,label="Distance odds")
-ax.set_xticks(x,labels);ax.set_ylim(0,105);ax.set_ylabel("Pair count");ax.yaxis.set_major_locator(MaxNLocator(5));ax.grid(axis="y",color=LIGHT);ax.set_axisbelow(True)
-ax.legend(loc="upper center",bbox_to_anchor=(.5,1.02),frameon=False,ncol=1,fontsize=7.1)
+ax.set_xticks(x,labels);ax.set_ylim(0,125);ax.set_ylabel("Pair count");ax.yaxis.set_major_locator(MaxNLocator(5));ax.grid(axis="y",color=LIGHT);ax.set_axisbelow(True)
+ax.legend(loc="upper center",bbox_to_anchor=(.5,1.005),frameon=False,ncol=2,fontsize=7.1,columnspacing=.8,handlelength=1.3)
 ax=fig.add_subplot(gs[2,1]);panel(ax,"D","Held-site-out prediction")
 yy=np.arange(2)[::-1];vals=[100*z["relative_gain"] for z in stage]
 ax.barh(yy,vals,color=[BLUE,ORANGE],height=.44)
@@ -178,7 +178,7 @@ keys=["initial_only","renewal_only","interaction","total"]
 for off,key,col in zip(offsets,keys,cols):
     ax.bar(xx+off,[100*r[key] for r in rows],.17,color=col,label={"initial_only":"Initial","renewal_only":"Renewed","interaction":"Interaction","total":"Total"}[key])
 ax.axhline(0,lw=.85,color=GRAY);ax.grid(axis="y",color=LIGHT);ax.set_axisbelow(True)
-ax.set_xticks(xx,["K=8","K=16","K=8","K=16"]);ax.set_ylim(-83,18)
+ax.set_xticks(xx,["K=8","K=16","K=8","K=16"]);ax.set_ylim(-83,34)
 ax.set_ylabel("Change in 20-generation\nnonextinction (percentage points)")
 ax.text(.5,-.14,"c=.5, d=1",transform=ax.get_xaxis_transform(),ha="center",fontsize=7.6)
 ax.text(2.5,-.14,"c=1, d=0",transform=ax.get_xaxis_transform(),ha="center",fontsize=7.6)
@@ -220,7 +220,7 @@ handles=[Line2D([0],[0],marker=m,color="none",markerfacecolor=c,markeredgecolor=
 ax.legend(handles=handles,loc="lower center",bbox_to_anchor=(.5,1.075),ncol=2,frameon=False,fontsize=7.4)
 ax=fig.add_subplot(gs[0,1]);panel(ax,"B","Census and function diverge")
 keys=["loss","recovery","zero_before_recovery","low_start_nonextinct"]
-labs=["Loss\n(H start)","Recovery\n(L start)","Zero before\nrecovery","Alive at t=20\n(L start)"]
+labs=["Loss\n(H start)","Recovery\n(L start)","Zero before\nrec.","Alive t=20\n(L start)"]
 x=np.arange(4);wid=.35
 for k,lab,col,shift in [("baseline","r=0",GRAY,-wid/2),("exposed","r=.9",BLUE,wid/2)]:
     ax.bar(x+shift,[100*example[q][k] for q in keys],wid,label=lab,color=col)
@@ -252,7 +252,7 @@ for ax,letter,field,title in [(fig.add_subplot(gs[0,0]),"A","initial_low","Initi
     if letter in ("A","C"):
         ax.text(-.05,1.015,r"$c$     $d$     $\rho$",transform=ax.transAxes,ha="right",fontsize=7.3)
     ax.set_xlabel("Anti-phase − synchronous recovery (pp)")
-ax=fig.add_subplot(gs[1,1]);panel(ax,"D","Connectivity × refuge interaction")
+ax=fig.add_subplot(gs[1,1]);panel(ax,"D","Connectivity interaction")
 for yy,z in zip(y,order):
     v=100*z["difference_in_differences"]
     ax.plot([0,v],[yy,yy],color=LIGHT,lw=2)
@@ -261,7 +261,7 @@ ax.set_xlim(-30,55);ax.set_ylim(-.5,7.5);ax.set_yticks([]);marks(ax)
 ax.set_xlabel("Difference in differences (pp)")
 fig.legend(handles=[Line2D([0],[0],marker="s",color=ORANGE,lw=0,markersize=5,label=r"Restricted cross-block mixing ($\beta=.1$)"),
                     Line2D([0],[0],marker="o",color=BLUE,lw=0,markersize=5,label=r"Unrestricted cross-block mixing ($\beta=1$)")],
-           loc="upper center",bbox_to_anchor=(.52,.875),frameon=False,ncol=2,fontsize=8)
+           loc="upper center",bbox_to_anchor=(.52,.902),frameon=False,ncol=2,fontsize=8)
 foot(fig,"r=.9; s=−1 vs +1; per-block mean survival .65. Positive change denotes improved first recovery.\nCross-block offspring fraction = dβ/2. D compares A's two mixing effects within each of the eight kernels.")
 finish(fig,4)
 
