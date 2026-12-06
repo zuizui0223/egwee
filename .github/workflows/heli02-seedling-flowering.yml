@@ -1,0 +1,42 @@
+name: Heliconia five-year seedling to flowering audit
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_heli02_seedling_to_flowering.py'
+      - '.github/workflows/heli02-seedling-flowering.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixed-cohort-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute fixed observed developmental-cohort audit
+        run: python research/molecular_conservation/run_heli02_seedling_to_flowering.py
+      - name: Verify developmental accounting and descriptive boundary
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/heli02.json'))
+          assert d['status']=='HELI02_DESCRIPTIVE_COMPLETE'
+          assert d['original_HELI01A_stop_preserved'] and not d['model_fitted']
+          assert not d['raw_records_exported'] and not d['independent_field_collection']
+          assert d['cohort_horizon_years']==5
+          assert d['totals']['initial']==sum(d['age5_status_counts'].values())
+          assert d['totals']['ever_flowered']==sum(d['first_recorded_flowering_age_counts'].values())
+          assert d['totals']['age5_flowerers']<=d['totals']['measured']
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: heli02-five-year-cohort-audit
+          path: source_receipt/heli02.json
+          retention-days: 90
