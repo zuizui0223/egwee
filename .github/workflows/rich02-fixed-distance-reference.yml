@@ -1,0 +1,45 @@
+name: Richardson fixed distance-odds reference
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_rich02_fixed_distance_reference.py'
+      - '.github/workflows/rich02-fixed-distance-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-distance-reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Run frozen matched-budget reference
+        run: python research/molecular_conservation/run_rich02_fixed_distance_reference.py
+      - name: Validate matched denominators and both endpoint references
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/rich02.json'))
+          assert d['status']=='RICH02_FIXED_DISTANCE_REFERENCE_COMPLETE'
+          assert d['matched_seedlings']==883 and d['matched_circles']==294 and d['site_year_strata']==66
+          assert d['age8_source_disagreements']==1
+          assert d['legacy']['observed_survivors']==97 and d['richardson']['observed_survivors']==98
+          assert d['no_fitted_distance_effect'] and d['posthoc_sensitivity']
+          assert not d['raw_records_exported']
+          for k in ('legacy','richardson'):
+              r=d[k]['references']
+              assert set(r)=={'uniform','fixed_distance_odds'}
+              assert abs(r['fixed_distance_odds']['odds_ratio_per_doubling']-2.1)<1e-12
+              assert all(abs(v['probability_mass_sum']-1)<1e-10 for v in r.values())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rich02-fixed-distance-reference
+          path: source_receipt/rich02.json
+          retention-days: 90
