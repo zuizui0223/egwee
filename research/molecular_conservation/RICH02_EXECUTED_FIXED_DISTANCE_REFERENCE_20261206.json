@@ -1,0 +1,105 @@
+{
+  "status": "RICH02_FIXED_DISTANCE_REFERENCE_COMPLETE",
+  "matched_seedlings": 883,
+  "matched_circles": 294,
+  "site_year_strata": 66,
+  "age8_source_disagreements": 1,
+  "no_fitted_distance_effect": true,
+  "posthoc_sensitivity": true,
+  "source_field_direct_glossary_unverified": true,
+  "raw_records_exported": false,
+  "legacy": {
+    "observed_survivors": 97,
+    "observed_positive_circles": 55,
+    "observed_pairs": 81,
+    "references": {
+      "uniform": {
+        "expected_positive_circles": 70.05733053921831,
+        "positive_circles_q025_median_q975": [
+          64,
+          70,
+          76
+        ],
+        "prob_positive_circles_le_observed": 0.0000011987674628904385,
+        "positive_circle_support": [
+          33,
+          89
+        ],
+        "probability_mass_sum": 0.9999999999999993,
+        "beta": 0,
+        "odds_ratio_per_doubling": 1,
+        "expected_pairs": 37.126593738087216,
+        "observed_minus_expected_U": -15.057330539218313,
+        "observed_below_central95": true
+      },
+      "fixed_distance_odds": {
+        "expected_positive_circles": 70.01367696374486,
+        "positive_circles_q025_median_q975": [
+          64,
+          70,
+          76
+        ],
+        "prob_positive_circles_le_observed": 0.000001119936935134811,
+        "positive_circle_support": [
+          33,
+          89
+        ],
+        "probability_mass_sum": 1.0000000000000002,
+        "beta": 1.070389327891398,
+        "odds_ratio_per_doubling": 2.1,
+        "expected_pairs": 37.93811413697554,
+        "observed_minus_expected_U": -15.013676963744857,
+        "observed_below_central95": true
+      }
+    }
+  },
+  "richardson": {
+    "observed_survivors": 98,
+    "observed_positive_circles": 55,
+    "observed_pairs": 86,
+    "references": {
+      "uniform": {
+        "expected_positive_circles": 70.31394818627717,
+        "positive_circles_q025_median_q975": [
+          64,
+          70,
+          76
+        ],
+        "prob_positive_circles_le_observed": 8.669010491159329e-7,
+        "positive_circle_support": [
+          33,
+          90
+        ],
+        "probability_mass_sum": 0.999999999999999,
+        "beta": 0,
+        "odds_ratio_per_doubling": 1,
+        "expected_pairs": 38.626593738087216,
+        "observed_minus_expected_U": -15.313948186277173,
+        "observed_below_central95": true
+      },
+      "fixed_distance_odds": {
+        "expected_positive_circles": 70.24877828302118,
+        "positive_circles_q025_median_q975": [
+          64,
+          70,
+          76
+        ],
+        "prob_positive_circles_le_observed": 8.25360337596685e-7,
+        "positive_circle_support": [
+          33,
+          90
+        ],
+        "probability_mass_sum": 1.0000000000000002,
+        "beta": 1.070389327891398,
+        "odds_ratio_per_doubling": 2.1,
+        "expected_pairs": 39.540108170687816,
+        "observed_minus_expected_U": -15.248778283021181,
+        "observed_below_central95": true
+      }
+    }
+  },
+  "analysis_design_commit": "5ffb6762adb67bfbeb601473c059941aba443b13",
+  "verified_run": 47631483002,
+  "artifact_id": 15979688490,
+  "artifact_digest": "sha256:afdda50d150f3dbfd4f1e6bf02d115e2e7d8e3bcf778844e80fa8799f5abca0a"
+}
