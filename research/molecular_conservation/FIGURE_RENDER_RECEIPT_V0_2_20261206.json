@@ -1,0 +1,126 @@
+{
+  "status": "FIGURES_RENDERED",
+  "source_commit": "0da3b3530a69c41e1a86f8fc739069d6b9e3a7af",
+  "source_manifest": {
+    "A": {
+      "file": "ECH02A_EXECUTED_STAGE_TRANSFER_20261202.json",
+      "git_blob_sha": "5e6fb0142df2414c81e14096e826e0dacb070982",
+      "sha256": "6ade8b142564706db0327272e2b62352e5eba9b2ff490f6bb2a9e2aeb3ef4ca7",
+      "verified_run": 46843013760
+    },
+    "B": {
+      "file": "ECH02B_EXECUTED_THINNING_REFERENCE_20261202.json",
+      "git_blob_sha": "700914bf0400b0eba4fcfbb0b97b7feb10272e6e",
+      "sha256": "0f3a7c844f506b5022effadd6c90124e1603386bda8b7e7b6918ba9d0843f076",
+      "verified_run": 46857451220
+    },
+    "C": {
+      "file": "ECH02C_EXECUTED_COVERAGE_20261202.json",
+      "git_blob_sha": "01208072b4edacae8e2d0f177942e2a8fee9d09d",
+      "sha256": "59c2d7744b439fc1ddf300cd014d6eae05e629e55311079ca6331376d33d209f",
+      "verified_run": 46893443141
+    },
+    "R": {
+      "file": "RICH02_EXECUTED_FIXED_DISTANCE_REFERENCE_20261206.json",
+      "git_blob_sha": "f663c42869cfbbe9212b97a974500c66cdef61cb",
+      "sha256": "d6c036bf04ac986f1afac2d6bc3db687dd5c1031100ab802d9ce5b6e3a7e9029",
+      "verified_run": 47631483002
+    },
+    "E": {
+      "file": "ECH02E_EXECUTED_MATCHED_BUDGET_CARRYOVER_20261202.json",
+      "git_blob_sha": "dce9d488570db0c9af63ef24c9f4f7f8f172d9bf",
+      "sha256": "ccb84f3c274e9048716461a02d8fb96e4eee48d6635bb07df77ece8f6b40b823",
+      "verified_run": 46896220635
+    },
+    "I": {
+      "file": "ECH02I_EXECUTED_TEMPORAL_ENVIRONMENT_20261205.json",
+      "git_blob_sha": "10f6a8cbf44bfea4393cdd1319f0ea5f29cc1826",
+      "sha256": "780dd55aeddd5878204d8fd949b4271f08a58021f771cf18db8cbc76ce8b4bb7",
+      "verified_run": 47471334316
+    },
+    "J": {
+      "file": "ECH02J_EXECUTED_ASYNCHRONOUS_REFUGE_20261205.json",
+      "git_blob_sha": "715593cd87b74c9e9458ae25d491503cfaa7d6fd",
+      "sha256": "99c4f86057e96acf2d8f32b0f67c67d0e4b502bbb9fa95cffbec02505fccdd60",
+      "verified_run": 47472165181
+    }
+  },
+  "matplotlib": "3.10.1",
+  "analysis_rerun": false,
+  "artifacts": {
+    "Figure_1.pdf": {
+      "bytes": 36303,
+      "sha256": "033d9924cc0b7627fd52f1d4fc3a364db09634d448cf752d8b08cbae30d419ef"
+    },
+    "Figure_1.png": {
+      "bytes": 333524,
+      "sha256": "1700caef72f862304eef975388712fe863c0609b9ed812dfeb890e59ff96a86f"
+    },
+    "Figure_1.svg": {
+      "bytes": 36297,
+      "sha256": "b94e927200fefef6dbb31430b4e69585ed5da388cd7c49a0bebcb6ff1f506c42"
+    },
+    "Figure_2.pdf": {
+      "bytes": 41381,
+      "sha256": "0a494136d7967f6b8f74ebf3df90f6cedf04834eaf6f5198db1cfa70a626507b"
+    },
+    "Figure_2.png": {
+      "bytes": 288289,
+      "sha256": "83a3509ff62e68582ded8dfd5e9c20b9b7f8c9273a9e0085eb4639c14e2aaac0"
+    },
+    "Figure_2.svg": {
+      "bytes": 52064,
+      "sha256": "a1485ae8c792450063c9c4c96de812a53825680cc18cd03944e61452873cef78"
+    },
+    "Figure_3.pdf": {
+      "bytes": 39780,
+      "sha256": "ccc45ddea13cb9f68638388d30685d3a801e09cff8e9785c1a083dfaf9ca144d"
+    },
+    "Figure_3.png": {
+      "bytes": 182677,
+      "sha256": "763dcaeb8cca98460ce531141775be9c83d91a4ba169b7b6343939dacf54f950"
+    },
+    "Figure_3.svg": {
+      "bytes": 29847,
+      "sha256": "0221e79be58cf102a1987a2f1bd0a5b3a1ef318f5ddbd2652ba6f013b7dc07d6"
+    },
+    "Figure_4.pdf": {
+      "bytes": 44127,
+      "sha256": "8f437f90cd0090eb01ad6551e0b4590dc246dc8a07a2c6b48688bb3704e74a32"
+    },
+    "Figure_4.png": {
+      "bytes": 231275,
+      "sha256": "a2102737dce82dc02aa3badb513fe9f64daabbbe976823aa9b0d3228aa800ad3"
+    },
+    "Figure_4.svg": {
+      "bytes": 58355,
+      "sha256": "50424f2ff603f1113e58be79a686e3ffb1f7f79d1b1250304043dadf02501401"
+    },
+    "Figures_1-4.pdf": {
+      "bytes": 69549,
+      "sha256": "51ac18d6828ae21f66fa30f954ddbe6042a6ad4c15ba734b2e16fa1b2dc51090"
+    },
+    "figure_data.json": {
+      "bytes": 81553,
+      "sha256": "abe88f39bae793923b1215aaae56d366f569fd3abf93341e8bc940e9ba7540b9"
+    }
+  },
+  "render_code_commit": "941ac8ae4635786dde6e5347d5c381edd0bc3272",
+  "verified_run": 47640305659,
+  "artifact_id": 15984170269,
+  "artifact_digest": "sha256:f5ccd4a5735cb92be9326964547c590a1647d3e6c0f1c12220659b820b3eed48",
+  "review": {
+    "initial_layout_collisions_repaired": true,
+    "final_all_four_pngs_visually_reviewed": true,
+    "downloaded_zip_digest_verified": true,
+    "archive_crc_passed": true,
+    "all_14_manifest_file_digests_verified": true,
+    "individual_pdf_svg_validation_passed": true,
+    "combined_pdf_pages": 4,
+    "combined_pdf_poppler_render_reviewed": true,
+    "raw_data_or_analysis_rerun": false,
+    "figure_exports_stored_in_actions_artifact": true,
+    "caption_path": "research/molecular_conservation/FIGURE_CAPTIONS_V0_2_20261206.md",
+    "artifact_retention_days": 90
+  }
+}
