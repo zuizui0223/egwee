@@ -1,0 +1,46 @@
+name: Independent Heliconia recruitment coverage test
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_heli01_conditional_recruitment_coverage.py'
+      - '.github/workflows/heli01-conditional-recruitment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixed-coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute locked source-bound test
+        run: python research/molecular_conservation/run_heli01_conditional_recruitment_coverage.py
+      - name: Validate decision and provenance
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/heli01.json'))
+          assert not d['raw_records_exported'] and not d['mating_compatibility_measured']
+          assert d['conditional_on_next_recruit_count']
+          if d['status']=='HELI01_EXECUTED':
+              assert d['model_fitted'] and d['source_profile']['plants']==8586
+              assert len(d['folds'])==d['plot_folds']
+              assert abs(d['M0_MSE']-d['M1_MSE']-d['gain'])<1e-12
+              passed=d['gain']>1e-10 and d['positive_plot_folds']/d['plot_folds']>=.7 and d['positive_coefficient_folds']/d['plot_folds']>=.7
+              assert (d['decision']=='SUPPORTED_CONDITIONAL_COVERAGE_INCREMENT')==passed
+          else:
+              assert d['status'] in ('HELI01_STOP','HELI01_TECHNICAL_STOP') and not d['model_fitted']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: heli01-fixed-coverage-receipt
+          path: source_receipt/heli01.json
+          retention-days: 90
