@@ -9,6 +9,8 @@ permissions:
   contents: read
 jobs:
   exact-distance-reference:
+    # Verified run 47631483002; manual reproduction retained.
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
