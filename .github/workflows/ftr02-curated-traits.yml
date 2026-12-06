@@ -1,0 +1,44 @@
+name: FTR02 measured flower trait verification and insect inventory
+on:
+  push:
+    branches: [analysis/euppollnet-guild-replacement-bound-20261202]
+    paths:
+      - research/euppollnet_flower_supply/run_ftr02_curated_traits.py
+      - research/euppollnet_flower_supply/audit_ftr02_insect_traits.py
+      - .github/workflows/ftr02-curated-traits.yml
+  workflow_dispatch:
+jobs:
+  curated-flower:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 openpyxl==3.1.5
+      - run: python research/euppollnet_flower_supply/run_ftr02_curated_traits.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ftr02-curated-aggregate
+          path: ftr02_aggregate.json
+          retention-days: 14
+  insect-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 openpyxl==3.1.5
+      - run: python research/euppollnet_flower_supply/audit_ftr02_insect_traits.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ftr02-insect-inventory
+          path: ftr02_insect_inventory.json
+          retention-days: 14
