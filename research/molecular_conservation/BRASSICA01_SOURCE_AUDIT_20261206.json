@@ -1,0 +1,106 @@
+{
+  "audit_id": "BRASSICA01",
+  "date": "2026-12-06",
+  "status": "PENDING_SOURCE_AND_NOVELTY",
+  "primary_result_eligible_now": false,
+  "analysis_performed": {
+    "source_metadata_read": true,
+    "archive_downloaded": false,
+    "archive_digest_verified": false,
+    "raw_schema_verified": false,
+    "raw_join_verified": false,
+    "association_model_fitted": false,
+    "paternity_reassigned": false,
+    "genotype_only_reconstruction_run": false,
+    "new_effect_estimated": false
+  },
+  "dataset": {
+    "doi": "10.5061/dryad.tdz08kqdr",
+    "id": 181457,
+    "version": 463639,
+    "version_number": 8,
+    "publication_date": "2026-09-15",
+    "license": "https://spdx.org/licenses/CC0-1.0.html"
+  },
+  "metadata_urls": [
+    "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.tdz08kqdr",
+    "https://datadryad.org/api/v2/versions/463639/files"
+  ],
+  "files": [
+    {
+      "path": "Leventhal_et_al_2026.zip",
+      "file_id": 4959416,
+      "advertised_size": 1670300,
+      "repository_reported_digest": "ab6403ba81dab6411686641f4f209431be02ad289ce07187ddd16faecaa025fa",
+      "digest_algorithm": "sha-256",
+      "downloaded_bytes": false,
+      "digest_verified": false,
+      "api_download_http_status": 401,
+      "public_file_stream_http_status": 403,
+      "api_download_url": "https://datadryad.org/api/v2/files/4959416/download",
+      "public_download_url": "https://datadryad.org/downloads/file_stream/4959416"
+    },
+    {
+      "path": "README.md",
+      "file_id": 4959427,
+      "advertised_size": 61733,
+      "repository_reported_digest": "caf0f7d61320292eae454c46cfc6463b20467a3be2e3ff48652f9c95ee5e50ce",
+      "digest_algorithm": "sha-256",
+      "downloaded_bytes": false,
+      "digest_verified": false,
+      "api_download_http_status": 401,
+      "public_file_stream_http_status": 403,
+      "api_download_url": "https://datadryad.org/api/v2/files/4959427/download",
+      "public_download_url": "https://datadryad.org/downloads/file_stream/4959427"
+    }
+  ],
+  "source_reported_not_recomputed": {
+    "donors": 854,
+    "maternal_traps_readme": 180,
+    "offspring_genotyped": 1970,
+    "arrays": 4,
+    "layouts": [
+      "uniform",
+      "clumped"
+    ],
+    "runs": 2,
+    "layout_replicates_per_run": 1,
+    "trap_positions_per_array": 6,
+    "nominal_donors_uniform_preprint": 211,
+    "nominal_donors_clumped_preprint": 216,
+    "maternal_traps_preprint": 264,
+    "maternal_count_note": "264 in preprint versus 180 in current README; different included batch sets may explain this, raw audit required."
+  },
+  "key_gaps": [
+    "current_raw_files_unavailable",
+    "current_pedigree_csv_provenance_unverified",
+    "paternity_pipeline_spatial_trait_dependency_risk",
+    "all_deployed_zero_success_trap_denominator_unverified",
+    "late_run_genetic_developmental_manipulation",
+    "whole_plot_layout_random_assignment_unverified",
+    "same_2011_experiment_overlap_not_independent_of_2017",
+    "prior_art_already_covers_distance_decay_within_hexagon_mating_unique_sires"
+  ],
+  "current_pedigree_inference_note": "Primary preprint and old author code establish joint genotype/non-genetic inference. Exact lineage of current deposited pedigree CSV not verified; circular validation is a risk, not an adjudicated finding of invalid original analysis.",
+  "old_author_code": {
+    "repository": "lleventhal/Slices-in-time",
+    "path": "all_brass_Dec16.R",
+    "blob_sha": "3e5416d13899c3159a582ca3cdad55104851badc",
+    "current_dryad_equivalence_verified": false
+  },
+  "source_urls": {
+    "current_dataset": "https://datadryad.org/dataset/doi:10.5061/dryad.tdz08kqdr",
+    "paper": "https://doi.org/10.1093/evolut/qpag047",
+    "primary_preprint": "https://doi.org/10.1101/2025.04.30.651553",
+    "readable_primary_preprint": "https://www.researchgate.net/publication/391525155_Longitudinal_and_cross-sectional_selection_on_flowering_traits_in_a_self-incompatible_annual",
+    "prior_paper": "https://onlinelibrary.wiley.com/doi/full/10.3732/ajb.1700210",
+    "prior_dataset": "https://datadryad.org/dataset/doi:10.5061/dryad.cn1c3"
+  },
+  "forbidden_interpretations": [
+    "independent_new_field_experiment",
+    "exact_fixed_abundance_layout_experiment",
+    "many_independent_sites_from_trap_or_offspring_count",
+    "observed_total_seed_production_from_sampled_offspring",
+    "validated_recovery_or_survivor_spatial_effect"
+  ]
+}
