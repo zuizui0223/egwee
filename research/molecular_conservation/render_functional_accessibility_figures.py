@@ -191,7 +191,7 @@ im=ax.imshow(mat,cmap=cmap,norm=TwoSlopeNorm(vmin=-80,vcenter=0,vmax=80),aspect=
 for i in range(6):
     for j in range(4):
         v=mat[i,j]
-        ax.text(j,i,("<0.1" if 0<abs(v)<.05 else f"{v:+.1f}" if abs(v)>=.05 else "0.0"),ha="center",va="center",fontsize=7.5,color="white" if abs(v)>42 else DARK)
+        ax.text(j,i,("~0" if abs(v)<.05 else f"{v:+.1f}"),ha="center",va="center",fontsize=7.5,color="white" if abs(v)>42 else DARK)
 ax.set_xticks(range(4),["0",".25",".75","1"]);ax.set_yticks(range(6),[f"K={K}, c={c:g}" for K,c in rowkeys]);ax.set_xlabel("Global mixing, d")
 ax.tick_params(length=0);ax.axhline(2.5,color="white",lw=2)
 cb=fig.colorbar(im,ax=ax,fraction=.048,pad=.035,shrink=.84);cb.set_label("Total change (pp)",fontsize=7.7);cb.ax.tick_params(labelsize=7)
