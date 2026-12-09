@@ -1,0 +1,55 @@
+name: FA01 separate pollen and offspring routes
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_fa01_pollen_offspring_route.js'
+      - '.github/workflows/fa01-pollen-offspring-route.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-structural-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify design and source blobs
+        run: |
+          git merge-base --is-ancestor fefa5ba64a3e3df80122bf1bf05ff5b7df9e3798 HEAD
+          test "$(git hash-object research/molecular_conservation/run_fa01_pollen_offspring_route.js)" = "60f1300ffb2da27b8521db3f4ddf017c6bc7526b"
+          test "$(git hash-object research/molecular_conservation/ECH02J_EXECUTED_ASYNCHRONOUS_REFUGE_20261205.json)" = "715593cd87b74c9e9458ae25d491503cfaa7d6fd"
+      - name: Execute frozen exact structural test
+        run: |
+          mkdir -p source_receipt
+          node research/molecular_conservation/run_fa01_pollen_offspring_route.js > source_receipt/fa01.json
+          node -e 'const d=require("./source_receipt/fa01.json"); console.log(JSON.stringify(d))'
+      - name: Validate fixed grid and claim boundaries
+        run: |
+          node <<'JS'
+          const d=require('./source_receipt/fa01.json'), assert=require('assert');
+          assert(d.status==='FA01_EXACT_STRUCTURAL_TEST_COMPLETE');
+          assert(d.hypothetical_not_fitted&&!d.independent_field_validation);
+          assert(d.states===784&&d.rows===32&&d.environment_cells===64);
+          assert(d.full_rows.length===32&&d.dids.length===8&&d.factorial.length===4);
+          assert(d.checks.benchmarkChecks===192&&d.checks.benchmarkErr<1e-10);
+          assert(d.checks.monotone_state_checks===50176);
+          assert(d.checks.oldEqualityErr<1e-10);
+          assert(d.checks.minimumMonotone>=-1e-10&&d.checks.minimumNaiveGap>=-1e-10);
+          for (const row of d.full_rows) for(const s of ['anti','sync']) for(const z of Object.values(row[s])) {
+            assert(z.recovery>=-1e-10&&z.recovery<=1+1e-10);
+            assert(z.recovery+z.true_terminal_failure<=1+1e-10);
+            assert(z.discarded_recovery>=-1e-10);
+          }
+          console.log('FA01_VALIDATION_PASS');
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fa01-exact-pollen-offspring
+          path: source_receipt/fa01.json
+          retention-days: 90
