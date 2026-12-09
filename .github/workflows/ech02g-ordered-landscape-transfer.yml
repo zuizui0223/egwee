@@ -1,0 +1,55 @@
+name: Ordered landscape diagnostic transfer
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02g_ordered_landscape_transfer.py'
+      - '.github/workflows/ech02g-ordered-landscape-transfer.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-landscape:
+    # Verified run 47469598470. Manual reproduction remains available.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute frozen ordered landscape transfer audit
+        run: python research/molecular_conservation/run_ech02g_ordered_landscape_transfer.py
+      - name: Verify complete audit and claim boundaries
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02g.json'))
+          assert d['protocol']=='93eac287f76a6071083b77a410d834c1d90db5bd'
+          assert d['status']=='ECH02G_ORDERED_LANDSCAPE_TRANSFER_COMPLETE'
+          assert d['ordered_states']==2401 and d['benchmark_D_values_reproduced']==168
+          assert (d['new_kernels'],d['edge_comparisons'],d['carryover_comparisons'])==(72,79488,288)
+          assert sum(d['certificate_counts'].values())==79488
+          assert d['certificate_endpoint_checks']==9*(79488-d['certificate_counts']['undecided'])
+          assert d['largest_certificate_violation']<1e-10
+          assert len(d['per_kernel'])==72
+          assert d['hypothetical_not_fitted'] is True and d['molecular_validation'] is False
+          assert d['temporal_random_shock_correlation_tested'] is False
+          for kind in ('edge_diagnostics','carryover_diagnostics'):
+              for subset in ('all','appreciable'):
+                  r=d[kind][subset]
+                  assert all(sum(v.values())==r['eligible'] for v in r['rules'].values())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02g-ordered-landscape-transfer
+          path: source_receipt/ech02g.json
+          retention-days: 90

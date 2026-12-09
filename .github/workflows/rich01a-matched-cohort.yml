@@ -1,0 +1,42 @@
+name: Richardson exact matched cohort and status audit
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/audit_richardson_matched_cohort.py'
+      - '.github/workflows/rich01a-matched-cohort.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-cohort:
+    # Verified run 47631140276; manual reproduction retained.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install searchable code-document parser
+        run: python -m pip install pypdf==5.9.0
+      - name: Audit pinned source correspondence without outcome fitting
+        run: python research/molecular_conservation/audit_richardson_matched_cohort.py
+      - name: Validate source-only scope
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/rich01a.json'))
+          assert d['no_model_fitted'] and not d['raw_records_exported'] and not d['distance_adjusted_model_authorized']
+          assert d['status'] in ('RICH01A_LINKAGE_AUDIT_COMPLETE','RICH01A_SOURCE_OR_KEY_STOP')
+          if d['status']=='RICH01A_LINKAGE_AUDIT_COMPLETE':
+              assert d['source_counts']=={'old_linked':914,'new':886,'common':883,'old_only':31,'new_only':3}
+              assert sum(d['age8_status_pairs'].values())+d['cohort_mismatches']==883
+              assert sum(d['annual_status_pair_counts'].values())==d['shared_individual_year_records']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rich01a-matched-cohort
+          path: source_receipt/rich01a.json
+          retention-days: 90

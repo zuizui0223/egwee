@@ -1,0 +1,695 @@
+{
+  "protocol": "70722987696810daffb72e65353cd424389364af",
+  "status": "ECH02F_EXACT_CERTIFICATE_AUDIT_COMPLETE",
+  "hypothetical_not_fitted": true,
+  "finite_horizon_only": true,
+  "molecular_validation": false,
+  "upstream_D_values_reproduced": 504,
+  "upstream_E_factorial_rows_reproduced": 96,
+  "unique_edges_by_K": {
+    "8": 27,
+    "16": 27
+  },
+  "edge_kernel_comparisons": 1944,
+  "carryover_comparisons": 144,
+  "certificate_counts": {
+    "undecided": 942,
+    "nondecrease": 828,
+    "nonincrease": 96,
+    "equal": 78
+  },
+  "certificate_endpoint_checks": 9018,
+  "largest_certificate_violation": 0,
+  "certificate_coverage_by_d": {
+    "0.0": {
+      "n": 486,
+      "certificate_counts": {
+        "undecided": 324,
+        "nondecrease": 162
+      },
+      "nonzero_truth": 486,
+      "appreciable_truth": 70
+    },
+    "0.25": {
+      "n": 486,
+      "certificate_counts": {
+        "undecided": 324,
+        "nondecrease": 162
+      },
+      "nonzero_truth": 424,
+      "appreciable_truth": 120
+    },
+    "0.75": {
+      "n": 486,
+      "certificate_counts": {
+        "undecided": 294,
+        "nondecrease": 192
+      },
+      "nonzero_truth": 356,
+      "appreciable_truth": 79
+    },
+    "1.0": {
+      "n": 486,
+      "certificate_counts": {
+        "nondecrease": 312,
+        "nonincrease": 96,
+        "equal": 78
+      },
+      "nonzero_truth": 276,
+      "appreciable_truth": 76
+    }
+  },
+  "edge_diagnostics": {
+    "all": {
+      "eligible": 1542,
+      "rules": {
+        "pairs": {
+          "correct": 779,
+          "wrong": 763,
+          "abstain": 0
+        },
+        "occupied": {
+          "correct": 0,
+          "wrong": 540,
+          "abstain": 1002
+        },
+        "f": {
+          "correct": 1163,
+          "wrong": 145,
+          "abstain": 234
+        },
+        "next_adults": {
+          "correct": 1473,
+          "wrong": 69,
+          "abstain": 0
+        },
+        "next_nonextinct": {
+          "correct": 1395,
+          "wrong": 82,
+          "abstain": 65
+        }
+      }
+    },
+    "appreciable": {
+      "eligible": 345,
+      "rules": {
+        "pairs": {
+          "correct": 224,
+          "wrong": 121,
+          "abstain": 0
+        },
+        "occupied": {
+          "correct": 0,
+          "wrong": 199,
+          "abstain": 146
+        },
+        "f": {
+          "correct": 307,
+          "wrong": 28,
+          "abstain": 10
+        },
+        "next_adults": {
+          "correct": 345,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "next_nonextinct": {
+          "correct": 345,
+          "wrong": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "by_d": {
+      "0.0": {
+        "eligible": 486,
+        "rules": {
+          "pairs": {
+            "correct": 237,
+            "wrong": 249,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 162,
+            "abstain": 324
+          },
+          "f": {
+            "correct": 333,
+            "wrong": 75,
+            "abstain": 78
+          },
+          "next_adults": {
+            "correct": 432,
+            "wrong": 54,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 436,
+            "wrong": 46,
+            "abstain": 4
+          }
+        }
+      },
+      "0.25": {
+        "eligible": 424,
+        "rules": {
+          "pairs": {
+            "correct": 191,
+            "wrong": 233,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 142,
+            "abstain": 282
+          },
+          "f": {
+            "correct": 287,
+            "wrong": 59,
+            "abstain": 78
+          },
+          "next_adults": {
+            "correct": 411,
+            "wrong": 13,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 385,
+            "wrong": 31,
+            "abstain": 8
+          }
+        }
+      },
+      "0.75": {
+        "eligible": 356,
+        "rules": {
+          "pairs": {
+            "correct": 171,
+            "wrong": 185,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 119,
+            "abstain": 237
+          },
+          "f": {
+            "correct": 267,
+            "wrong": 11,
+            "abstain": 78
+          },
+          "next_adults": {
+            "correct": 354,
+            "wrong": 2,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 317,
+            "wrong": 5,
+            "abstain": 34
+          }
+        }
+      },
+      "1.0": {
+        "eligible": 276,
+        "rules": {
+          "pairs": {
+            "correct": 180,
+            "wrong": 96,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 117,
+            "abstain": 159
+          },
+          "f": {
+            "correct": 276,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 276,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 257,
+            "wrong": 0,
+            "abstain": 19
+          }
+        }
+      }
+    },
+    "by_budget": {
+      "8": {
+        "eligible": 775,
+        "rules": {
+          "pairs": {
+            "correct": 526,
+            "wrong": 249,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 416,
+            "abstain": 359
+          },
+          "f": {
+            "correct": 658,
+            "wrong": 54,
+            "abstain": 63
+          },
+          "next_adults": {
+            "correct": 749,
+            "wrong": 26,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 742,
+            "wrong": 33,
+            "abstain": 0
+          }
+        }
+      },
+      "16": {
+        "eligible": 767,
+        "rules": {
+          "pairs": {
+            "correct": 253,
+            "wrong": 514,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 0,
+            "wrong": 124,
+            "abstain": 643
+          },
+          "f": {
+            "correct": 505,
+            "wrong": 91,
+            "abstain": 171
+          },
+          "next_adults": {
+            "correct": 724,
+            "wrong": 43,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 653,
+            "wrong": 49,
+            "abstain": 65
+          }
+        }
+      }
+    }
+  },
+  "carryover_diagnostics": {
+    "all": {
+      "eligible": 122,
+      "rules": {
+        "pairs": {
+          "correct": 62,
+          "wrong": 60,
+          "abstain": 0
+        },
+        "occupied": {
+          "correct": 60,
+          "wrong": 62,
+          "abstain": 0
+        },
+        "f": {
+          "correct": 86,
+          "wrong": 36,
+          "abstain": 0
+        },
+        "next_adults": {
+          "correct": 111,
+          "wrong": 11,
+          "abstain": 0
+        },
+        "next_nonextinct": {
+          "correct": 100,
+          "wrong": 15,
+          "abstain": 7
+        }
+      }
+    },
+    "appreciable": {
+      "eligible": 29,
+      "rules": {
+        "pairs": {
+          "correct": 12,
+          "wrong": 17,
+          "abstain": 0
+        },
+        "occupied": {
+          "correct": 17,
+          "wrong": 12,
+          "abstain": 0
+        },
+        "f": {
+          "correct": 16,
+          "wrong": 13,
+          "abstain": 0
+        },
+        "next_adults": {
+          "correct": 29,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "next_nonextinct": {
+          "correct": 29,
+          "wrong": 0,
+          "abstain": 0
+        }
+      }
+    },
+    "by_d": {
+      "0.0": {
+        "eligible": 36,
+        "rules": {
+          "pairs": {
+            "correct": 12,
+            "wrong": 24,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 24,
+            "wrong": 12,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 18,
+            "wrong": 18,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 30,
+            "wrong": 6,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 30,
+            "wrong": 6,
+            "abstain": 0
+          }
+        }
+      },
+      "0.25": {
+        "eligible": 32,
+        "rules": {
+          "pairs": {
+            "correct": 14,
+            "wrong": 18,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 18,
+            "wrong": 14,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 20,
+            "wrong": 12,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 30,
+            "wrong": 2,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 24,
+            "wrong": 8,
+            "abstain": 0
+          }
+        }
+      },
+      "0.75": {
+        "eligible": 27,
+        "rules": {
+          "pairs": {
+            "correct": 15,
+            "wrong": 12,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 12,
+            "wrong": 15,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 21,
+            "wrong": 6,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 24,
+            "wrong": 3,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 23,
+            "wrong": 0,
+            "abstain": 4
+          }
+        }
+      },
+      "1.0": {
+        "eligible": 27,
+        "rules": {
+          "pairs": {
+            "correct": 21,
+            "wrong": 6,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 6,
+            "wrong": 21,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 27,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 27,
+            "wrong": 0,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 23,
+            "wrong": 1,
+            "abstain": 3
+          }
+        }
+      }
+    },
+    "by_budget": {
+      "8": {
+        "eligible": 60,
+        "rules": {
+          "pairs": {
+            "correct": 39,
+            "wrong": 21,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 21,
+            "wrong": 39,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 39,
+            "wrong": 21,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 57,
+            "wrong": 3,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 54,
+            "wrong": 6,
+            "abstain": 0
+          }
+        }
+      },
+      "16": {
+        "eligible": 62,
+        "rules": {
+          "pairs": {
+            "correct": 23,
+            "wrong": 39,
+            "abstain": 0
+          },
+          "occupied": {
+            "correct": 39,
+            "wrong": 23,
+            "abstain": 0
+          },
+          "f": {
+            "correct": 47,
+            "wrong": 15,
+            "abstain": 0
+          },
+          "next_adults": {
+            "correct": 54,
+            "wrong": 8,
+            "abstain": 0
+          },
+          "next_nonextinct": {
+            "correct": 46,
+            "wrong": 9,
+            "abstain": 7
+          }
+        }
+      }
+    }
+  },
+  "edge_counterexamples": {
+    "f": {
+      "K": 8,
+      "c": 0.5,
+      "d": 0.25,
+      "rho_f": 0,
+      "x": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "y": [
+        0,
+        1,
+        1,
+        6
+      ],
+      "donor": 2,
+      "recipient": 5,
+      "L": 1,
+      "G": 1.125,
+      "deltaF": 0.125,
+      "threshold": 0.9696969696969697,
+      "certificate": "undecided",
+      "features": {
+        "pairs": 4,
+        "occupied": 0,
+        "f": 0.125,
+        "next_adults": -1.034882612539609,
+        "next_nonextinct": -0.00013608088041139332
+      },
+      "truth": -0.034563363522366636,
+      "endpoint_deltas": {
+        "1": {
+          "prob_nonextinct": -0.00013608088041139332,
+          "expected_mating_enabled_supply": -0.8043791639344775,
+          "prob_three_mate_capable_patches": -0.13397182566206473
+        },
+        "5": {
+          "prob_nonextinct": -0.0750439862034129,
+          "expected_mating_enabled_supply": -0.7172902309349847,
+          "prob_three_mate_capable_patches": -0.07168501501859656
+        },
+        "20": {
+          "prob_nonextinct": -0.034563363522366636,
+          "expected_mating_enabled_supply": -0.1700249196879311,
+          "prob_three_mate_capable_patches": -0.012412708486912852
+        }
+      }
+    },
+    "next_adults": {
+      "K": 16,
+      "c": 0.5,
+      "d": 0.75,
+      "rho_f": 0.5,
+      "x": [
+        2,
+        4,
+        5,
+        5
+      ],
+      "y": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "donor": 2,
+      "recipient": 4,
+      "L": 1,
+      "G": 1.1875,
+      "deltaF": 0.1875,
+      "threshold": 0.9552238805970149,
+      "certificate": "undecided",
+      "features": {
+        "pairs": 3,
+        "occupied": 0,
+        "f": 0.1875,
+        "next_adults": 0.0011465695126240405,
+        "next_nonextinct": -5.288695682503786e-7
+      },
+      "truth": -0.000026426084024699925,
+      "endpoint_deltas": {
+        "1": {
+          "prob_nonextinct": -5.288695682503786e-7,
+          "expected_mating_enabled_supply": 0.000830450150067108,
+          "prob_three_mate_capable_patches": -0.0004099369411708631
+        },
+        "5": {
+          "prob_nonextinct": -0.000044759349997369746,
+          "expected_mating_enabled_supply": -0.00047991310762185435,
+          "prob_three_mate_capable_patches": -0.00003307549636144547
+        },
+        "20": {
+          "prob_nonextinct": -0.000026426084024699925,
+          "expected_mating_enabled_supply": -0.00023902480712756358,
+          "prob_three_mate_capable_patches": -0.000016410886927720192
+        }
+      }
+    }
+  },
+  "carryover_counterexamples": {
+    "f": {
+      "K": 8,
+      "c": 1,
+      "d": 0,
+      "rho_i": 0.5,
+      "rho_f": 0,
+      "features": {
+        "pairs": 6.277022218587673,
+        "occupied": -1.1838990067884911,
+        "f": 0.43184214697557444,
+        "next_adults": -1.7708617459614286,
+        "next_nonextinct": -0.00029676779538229114
+      },
+      "truth": -0.09836052071611157,
+      "baseline_survival20": 0.607964369174143,
+      "exposed_survival20": 0.5096038484580314
+    },
+    "next_adults": {
+      "K": 8,
+      "c": 1,
+      "d": 0.75,
+      "rho_i": 0.2,
+      "rho_f": 0.5,
+      "features": {
+        "pairs": 2.4354791789078805,
+        "occupied": -0.5001311484540917,
+        "f": 0.09859331347820288,
+        "next_adults": 0.0037191570115551187,
+        "next_nonextinct": -0.000015867369838440393
+      },
+      "truth": -0.00038964892648812866,
+      "baseline_survival20": 0.8299119749810779,
+      "exposed_survival20": 0.8295223260545896
+    }
+  },
+  "verified_run": 47309374673,
+  "artifact_id": 15828296884,
+  "artifact_digest": "sha256:1987a7b60b2bbff47c254a2ff5ba9c6f01997769acdf3cc47d5a37c395c6a7b4"
+}

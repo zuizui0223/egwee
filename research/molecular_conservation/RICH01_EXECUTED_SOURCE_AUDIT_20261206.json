@@ -1,0 +1,265 @@
+{
+  "status": "RICH01_SOURCE_AUDIT_COMPLETE",
+  "doi": "10.6084/m9.figshare.23808870.v1",
+  "raw_records_exported": false,
+  "model_fitted": false,
+  "same_seedling_linkage_confirmed": false,
+  "inspected_files": [
+    {
+      "name": "data.csv",
+      "bytes": 547707,
+      "sha256": "cf5da5fe88e5319742484b80e2c1b9f1f8e4652765e0038cb9012ad4b464c20a"
+    },
+    {
+      "name": "age_model_final.pdf",
+      "bytes": 163058,
+      "sha256": "52fb47cb71373cd1f5c6eb5e175334759e2e22dde4cac77dd466309412594f27"
+    },
+    {
+      "name": "year_model_final.pdf",
+      "bytes": 193511,
+      "sha256": "ef4adabe9f283e210b766ff63b179176305006c5952514b19da62a64cf3c0e5f"
+    },
+    {
+      "name": "finalFigures.pdf",
+      "bytes": 350491,
+      "sha256": "62f4ecfea44b50f2cb19401175aa57cf58a8708cb6b98a6f4a268f0c2677e8b8"
+    },
+    {
+      "name": "data_old.csv",
+      "bytes": 479894,
+      "sha256": "c452a54fcdcf627e087891e38d16656850c5655dea9c703499425f3a00fae85a"
+    },
+    {
+      "name": "supplemental_age_leafcount_model.pdf",
+      "bytes": 165777,
+      "sha256": "bbf6c23a9885a92f22dac1a5eeb24ab491e0ef6896ee361cc291522faa7411ba"
+    },
+    {
+      "name": "supplemental_year_leafcount_model.pdf",
+      "bytes": 126250,
+      "sha256": "b956416e5e7e57f60fc6cd5c6b9422274996d4db5df9ac62fe3f9fd9d497c2d6"
+    }
+  ],
+  "tables": [
+    {
+      "table": "data.csv",
+      "status": "table_inspected",
+      "rows": 10950,
+      "columns": [
+        "slingCd",
+        "newLD",
+        "slingYr",
+        "year",
+        "site",
+        "distMat1",
+        "max.fl",
+        "lwd"
+      ],
+      "nonmissing_counts": {
+        "slingCd": 10950,
+        "newLD": 10950,
+        "slingYr": 10950,
+        "year": 10950,
+        "site": 10950,
+        "distMat1": 10950
+      },
+      "candidate_keys": [
+        {
+          "field": "slingCd",
+          "legacy_field": "slingCd",
+          "new_distinct": 886,
+          "legacy_distinct": 914,
+          "exact_overlap": 883,
+          "new_only": 3,
+          "legacy_only": 31,
+          "matched_rows": 10915,
+          "matched_keys_with_repeated_rows": 883,
+          "semantic_linkage_confirmed": false
+        }
+      ],
+      "numeric_covariates": [
+        {
+          "field": "slingCd",
+          "numeric_rows": 0,
+          "nonmissing_rows": 10950
+        },
+        {
+          "field": "newLD",
+          "numeric_rows": 10950,
+          "nonmissing_rows": 10950
+        },
+        {
+          "field": "slingYr",
+          "numeric_rows": 10950,
+          "nonmissing_rows": 10950
+        },
+        {
+          "field": "year",
+          "numeric_rows": 10950,
+          "nonmissing_rows": 10950
+        },
+        {
+          "field": "site",
+          "numeric_rows": 0,
+          "nonmissing_rows": 10950
+        },
+        {
+          "field": "distMat1",
+          "numeric_rows": 10950,
+          "nonmissing_rows": 10950
+        }
+      ]
+    },
+    {
+      "table": "data_old.csv",
+      "status": "table_inspected",
+      "rows": 9178,
+      "columns": [
+        "slingCd",
+        "newLD",
+        "slingYr",
+        "lfCt.age6",
+        "lfCt.year2019",
+        "year",
+        "site",
+        "distMat1",
+        "max.fl",
+        "lwd"
+      ],
+      "nonmissing_counts": {
+        "slingCd": 9178,
+        "newLD": 9178,
+        "slingYr": 9178,
+        "lfCt.age6": 1376,
+        "lfCt.year2019": 849,
+        "year": 9178,
+        "site": 9178,
+        "distMat1": 9178
+      },
+      "candidate_keys": [
+        {
+          "field": "slingCd",
+          "legacy_field": "slingCd",
+          "new_distinct": 886,
+          "legacy_distinct": 914,
+          "exact_overlap": 883,
+          "new_only": 3,
+          "legacy_only": 31,
+          "matched_rows": 9149,
+          "matched_keys_with_repeated_rows": 883,
+          "semantic_linkage_confirmed": false
+        }
+      ],
+      "numeric_covariates": [
+        {
+          "field": "slingCd",
+          "numeric_rows": 0,
+          "nonmissing_rows": 9178
+        },
+        {
+          "field": "newLD",
+          "numeric_rows": 9178,
+          "nonmissing_rows": 9178
+        },
+        {
+          "field": "slingYr",
+          "numeric_rows": 9178,
+          "nonmissing_rows": 9178
+        },
+        {
+          "field": "lfCt.age6",
+          "numeric_rows": 1376,
+          "nonmissing_rows": 1376
+        },
+        {
+          "field": "lfCt.year2019",
+          "numeric_rows": 849,
+          "nonmissing_rows": 849
+        },
+        {
+          "field": "year",
+          "numeric_rows": 9178,
+          "nonmissing_rows": 9178
+        },
+        {
+          "field": "site",
+          "numeric_rows": 0,
+          "nonmissing_rows": 9178
+        },
+        {
+          "field": "distMat1",
+          "numeric_rows": 9178,
+          "nonmissing_rows": 9178
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "unsupported_tables": [],
+  "downloads": [
+    {
+      "name": "data.csv",
+      "file_id": 41774313,
+      "declared_bytes": 547707,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "cf5da5fe88e5319742484b80e2c1b9f1f8e4652765e0038cb9012ad4b464c20a"
+    },
+    {
+      "name": "age_model_final.pdf",
+      "file_id": 45819411,
+      "declared_bytes": 163058,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "52fb47cb71373cd1f5c6eb5e175334759e2e22dde4cac77dd466309412594f27"
+    },
+    {
+      "name": "year_model_final.pdf",
+      "file_id": 45819417,
+      "declared_bytes": 193511,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "ef4adabe9f283e210b766ff63b179176305006c5952514b19da62a64cf3c0e5f"
+    },
+    {
+      "name": "finalFigures.pdf",
+      "file_id": 45819414,
+      "declared_bytes": 350491,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "62f4ecfea44b50f2cb19401175aa57cf58a8708cb6b98a6f4a268f0c2677e8b8"
+    },
+    {
+      "name": "data_old.csv",
+      "file_id": 41774310,
+      "declared_bytes": 479894,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "c452a54fcdcf627e087891e38d16656850c5655dea9c703499425f3a00fae85a"
+    },
+    {
+      "name": "supplemental_age_leafcount_model.pdf",
+      "file_id": 41774298,
+      "declared_bytes": 165777,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "bbf6c23a9885a92f22dac1a5eeb24ab491e0ef6896ee361cc291522faa7411ba"
+    },
+    {
+      "name": "supplemental_year_leafcount_model.pdf",
+      "file_id": 41774301,
+      "declared_bytes": 126250,
+      "status": "download_verified",
+      "md5_verified": true,
+      "sha256": "b956416e5e7e57f60fc6cd5c6b9422274996d4db5df9ac62fe3f9fd9d497c2d6"
+    }
+  ],
+  "source_title": "Data and analyses for <i>Juvenile survival increases with dispersal distance and varies across years: 15 years of evidence in a prairie perennial</i>",
+  "license": null,
+  "legacy_linked_seedlings": 914,
+  "legacy_positive_circles": 306,
+  "verified_run": 47630722152,
+  "artifact_id": 15979890932,
+  "artifact_digest": "sha256:d968655a93702f8aeb7b02c5943a3d0abd76484e36a977b46e634e0ca66c93a3"
+}

@@ -1,0 +1,1806 @@
+{
+  "protocol": "8770fb1915785bbf17e316798331a4acc08e1af3",
+  "status": "ECH02D_EXACT_GRID_COMPLETE",
+  "state_count": 210,
+  "ordered_state_count": 2401,
+  "finite_horizon_only": true,
+  "hypothetical_not_fitted": true,
+  "molecular_validation": false,
+  "parameters": {
+    "patches": 4,
+    "capacity": 6,
+    "offspring_pressure_per_enabled_adult": 4,
+    "mean_survival": 0.65,
+    "c": [
+      0.15,
+      0.5,
+      1
+    ],
+    "d": [
+      0,
+      0.25,
+      0.75,
+      1
+    ],
+    "rho": [
+      0,
+      0.2,
+      0.5
+    ],
+    "times": [
+      0,
+      1,
+      5,
+      10,
+      20
+    ],
+    "spread": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "clustered": [
+      0,
+      0,
+      4,
+      4
+    ]
+  },
+  "sign_counts": {
+    "0": {
+      "expected_adults": {
+        "zero": 36
+      },
+      "expected_occupied_patches": {
+        "negative": 36
+      },
+      "expected_mate_capable_patches": {
+        "negative": 36
+      },
+      "expected_mating_enabled_supply": {
+        "positive": 24,
+        "zero": 12
+      },
+      "prob_nonextinct": {
+        "zero": 36
+      },
+      "prob_any_mate_capable_patch": {
+        "zero": 36
+      },
+      "prob_three_mate_capable_patches": {
+        "negative": 36
+      }
+    },
+    "1": {
+      "expected_adults": {
+        "positive": 21,
+        "negative": 12,
+        "zero": 3
+      },
+      "expected_occupied_patches": {
+        "negative": 18,
+        "positive": 15,
+        "zero": 3
+      },
+      "expected_mate_capable_patches": {
+        "positive": 18,
+        "negative": 15,
+        "zero": 3
+      },
+      "expected_mating_enabled_supply": {
+        "positive": 24,
+        "negative": 9,
+        "zero": 3
+      },
+      "prob_nonextinct": {
+        "positive": 21,
+        "negative": 12,
+        "zero": 3
+      },
+      "prob_any_mate_capable_patch": {
+        "positive": 23,
+        "negative": 10,
+        "zero": 3
+      },
+      "prob_three_mate_capable_patches": {
+        "negative": 18,
+        "positive": 15,
+        "zero": 3
+      }
+    },
+    "5": {
+      "expected_adults": {
+        "positive": 21,
+        "negative": 12,
+        "zero": 3
+      },
+      "expected_occupied_patches": {
+        "positive": 21,
+        "negative": 12,
+        "zero": 3
+      },
+      "expected_mate_capable_patches": {
+        "positive": 21,
+        "negative": 12,
+        "zero": 3
+      },
+      "expected_mating_enabled_supply": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "prob_nonextinct": {
+        "positive": 23,
+        "negative": 10,
+        "zero": 3
+      },
+      "prob_any_mate_capable_patch": {
+        "positive": 23,
+        "negative": 10,
+        "zero": 3
+      },
+      "prob_three_mate_capable_patches": {
+        "negative": 15,
+        "positive": 18,
+        "zero": 3
+      }
+    },
+    "10": {
+      "expected_adults": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "expected_occupied_patches": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "expected_mate_capable_patches": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "expected_mating_enabled_supply": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "prob_nonextinct": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "prob_any_mate_capable_patch": {
+        "positive": 22,
+        "negative": 11,
+        "zero": 3
+      },
+      "prob_three_mate_capable_patches": {
+        "zero": 6,
+        "positive": 18,
+        "negative": 12
+      }
+    },
+    "20": {
+      "expected_adults": {
+        "positive": 18,
+        "zero": 7,
+        "negative": 11
+      },
+      "expected_occupied_patches": {
+        "positive": 17,
+        "zero": 8,
+        "negative": 11
+      },
+      "expected_mate_capable_patches": {
+        "positive": 16,
+        "zero": 9,
+        "negative": 11
+      },
+      "expected_mating_enabled_supply": {
+        "positive": 15,
+        "zero": 10,
+        "negative": 11
+      },
+      "prob_nonextinct": {
+        "positive": 17,
+        "zero": 8,
+        "negative": 11
+      },
+      "prob_any_mate_capable_patch": {
+        "positive": 15,
+        "zero": 10,
+        "negative": 11
+      },
+      "prob_three_mate_capable_patches": {
+        "zero": 14,
+        "positive": 10,
+        "negative": 12
+      }
+    }
+  },
+  "verified_run": 46894684872,
+  "artifact_id": 15610388097,
+  "artifact_digest": "sha256:3c2fecc7661fbe33dcb41e15f367d247d2e3ef87234ef7fb393b21bcadfe1b30",
+  "grid_t1_t20_aggregate": [
+    {
+      "c": 0.15,
+      "d": 0,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 2.184759408493356,
+        "expected_occupied_patches": -0.19262169946425023,
+        "expected_mate_capable_patches": 0.9826923921862751,
+        "expected_mating_enabled_supply": 1.1443093407002007,
+        "prob_nonextinct": 0.047833729642694944,
+        "prob_any_mate_capable_patch": 0.4769246352387546,
+        "prob_three_mate_capable_patches": -0.012201210870997091
+      },
+      "t20": {
+        "expected_adults": 2.7130962817002424e-8,
+        "expected_occupied_patches": 1.4674443326158573e-8,
+        "expected_mate_capable_patches": 7.662667206196425e-9,
+        "expected_mating_enabled_supply": 5.15595291673358e-9,
+        "prob_nonextinct": 1.4674443261706415e-8,
+        "prob_any_mate_capable_patch": 7.662667188622285e-9,
+        "prob_three_mate_capable_patches": -2.911810659168298e-29
+      },
+      "spread20": {
+        "expected_adults": 2.744814363364957e-9,
+        "expected_occupied_patches": 1.4846000653376363e-9,
+        "expected_mate_capable_patches": 7.752248840465804e-10,
+        "expected_mating_enabled_supply": 5.216228497033368e-10,
+        "prob_nonextinct": 1.4846000645111224e-9,
+        "prob_any_mate_capable_patch": 7.752248838212154e-10,
+        "prob_three_mate_capable_patches": 2.911810659168298e-29
+      },
+      "clustered20": {
+        "expected_adults": 2.987577718036738e-8,
+        "expected_occupied_patches": 1.615904339149621e-8,
+        "expected_mate_capable_patches": 8.437892090243006e-9,
+        "expected_mating_enabled_supply": 5.677575766436917e-9,
+        "prob_nonextinct": 1.6159043326217537e-8,
+        "prob_any_mate_capable_patch": 8.4378920724435e-9,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 2.184759408493357,
+        "expected_occupied_patches": -0.22069080416172793,
+        "expected_mate_capable_patches": 0.8491193990638646,
+        "expected_mating_enabled_supply": 1.2359132222229494,
+        "prob_nonextinct": 0.04892267899476377,
+        "prob_any_mate_capable_patch": 0.4352502577748564,
+        "prob_three_mate_capable_patches": -0.013920806404276181
+      },
+      "t20": {
+        "expected_adults": 3.145819944193802e-7,
+        "expected_occupied_patches": 1.4904715251766693e-7,
+        "expected_mate_capable_patches": 8.749472521768622e-8,
+        "expected_mating_enabled_supply": 7.491811747220529e-8,
+        "prob_nonextinct": 1.490471457860639e-7,
+        "prob_any_mate_capable_patch": 8.749472289797012e-8,
+        "prob_three_mate_capable_patches": -5.422894403503326e-26
+      },
+      "spread20": {
+        "expected_adults": 3.429275631490179e-8,
+        "expected_occupied_patches": 1.624771943133867e-8,
+        "expected_mate_capable_patches": 9.537847562017855e-9,
+        "expected_mating_enabled_supply": 8.166860519067757e-9,
+        "prob_nonextinct": 1.6247719332343026e-8,
+        "prob_any_mate_capable_patch": 9.537847527903904e-9,
+        "prob_three_mate_capable_patches": 5.422894403503326e-26
+      },
+      "clustered20": {
+        "expected_adults": 3.4887475073428196e-7,
+        "expected_occupied_patches": 1.652948719490056e-7,
+        "expected_mate_capable_patches": 9.703257277970407e-8,
+        "expected_mating_enabled_supply": 8.308497799127305e-8,
+        "prob_nonextinct": 1.6529486511840693e-7,
+        "prob_any_mate_capable_patch": 9.703257042587403e-8,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 2.184759408493357,
+        "expected_occupied_patches": -0.30901053054450456,
+        "expected_mate_capable_patches": 0.6907065887648949,
+        "expected_mating_enabled_supply": 1.379956326737852,
+        "prob_nonextinct": 0.03760792008879388,
+        "prob_any_mate_capable_patch": 0.3749330736375849,
+        "prob_three_mate_capable_patches": -0.017328215557298722
+      },
+      "t20": {
+        "expected_adults": 0.000004732088877916479,
+        "expected_occupied_patches": 0.0000018145772547471168,
+        "expected_mate_capable_patches": 0.0000012445079052084564,
+        "expected_mating_enabled_supply": 0.0000014704708812193691,
+        "prob_nonextinct": 0.0000018145762391937853,
+        "prob_any_mate_capable_patch": 0.0000012445074275175175,
+        "prob_three_mate_capable_patches": -2.1068771391591466e-22
+      },
+      "spread20": {
+        "expected_adults": 5.701312109456494e-7,
+        "expected_occupied_patches": 2.186241938760344e-7,
+        "expected_mate_capable_patches": 1.4994076946546897e-7,
+        "expected_mating_enabled_supply": 1.7716484427640763e-7,
+        "prob_nonextinct": 2.1862417595233326e-7,
+        "prob_any_mate_capable_patch": 1.4994076103463132e-7,
+        "prob_three_mate_capable_patches": 2.1068771391591466e-22
+      },
+      "clustered20": {
+        "expected_adults": 0.000005302220088862128,
+        "expected_occupied_patches": 0.000002033201448623151,
+        "expected_mate_capable_patches": 0.0000013944486746739254,
+        "expected_mating_enabled_supply": 0.0000016476357254957766,
+        "prob_nonextinct": 0.0000020332004151461185,
+        "prob_any_mate_capable_patch": 0.0000013944481885521488,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.25,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 2.7435769831170873,
+        "expected_occupied_patches": 0.5529936683679231,
+        "expected_mate_capable_patches": 1.0335342742239007,
+        "expected_mating_enabled_supply": 1.0063098520204403,
+        "prob_nonextinct": 0.048272375085083974,
+        "prob_any_mate_capable_patch": 0.46356518979627026,
+        "prob_three_mate_capable_patches": 0.06947789006193963
+      },
+      "t20": {
+        "expected_adults": 1.1662171226248882e-10,
+        "expected_occupied_patches": 8.028740331081871e-11,
+        "expected_mate_capable_patches": 2.520979528202642e-11,
+        "expected_mating_enabled_supply": 1.4056307837661804e-11,
+        "prob_nonextinct": 6.124985666539304e-11,
+        "prob_any_mate_capable_patch": 2.4091539104511295e-11,
+        "prob_three_mate_capable_patches": 4.126275625032075e-14
+      },
+      "spread20": {
+        "expected_adults": 1.0932965430601638e-11,
+        "expected_occupied_patches": 7.526724522906547e-12,
+        "expected_mate_capable_patches": 2.3633487592898026e-12,
+        "expected_mating_enabled_supply": 1.3177398854753641e-12,
+        "prob_nonextinct": 5.742007558503856e-12,
+        "prob_any_mate_capable_patch": 2.2585155111507503e-12,
+        "prob_three_mate_capable_patches": 3.868254797414148e-15
+      },
+      "clustered20": {
+        "expected_adults": 1.2755467769309047e-10,
+        "expected_occupied_patches": 8.781412783372526e-11,
+        "expected_mate_capable_patches": 2.757314404131622e-11,
+        "expected_mating_enabled_supply": 1.5374047723137167e-11,
+        "prob_nonextinct": 6.69918642238969e-11,
+        "prob_any_mate_capable_patch": 2.6350054615662045e-11,
+        "prob_three_mate_capable_patches": 4.51310110477349e-14
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.25,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 2.743576983117088,
+        "expected_occupied_patches": 0.509382565886169,
+        "expected_mate_capable_patches": 0.9275987240850494,
+        "expected_mating_enabled_supply": 1.0895301039775909,
+        "prob_nonextinct": 0.051936330865207325,
+        "prob_any_mate_capable_patch": 0.42640757827847864,
+        "prob_three_mate_capable_patches": 0.06372901388359878
+      },
+      "t20": {
+        "expected_adults": 3.18731245377894e-9,
+        "expected_occupied_patches": 2.023964317255121e-9,
+        "expected_mate_capable_patches": 7.192385173709791e-10,
+        "expected_mating_enabled_supply": 4.850168099594972e-10,
+        "prob_nonextinct": 1.4669092301243736e-9,
+        "prob_any_mate_capable_patch": 6.701955238090888e-10,
+        "prob_three_mate_capable_patches": 2.6345871949510418e-12
+      },
+      "spread20": {
+        "expected_adults": 3.010171645886085e-10,
+        "expected_occupied_patches": 1.9114796101411663e-10,
+        "expected_mate_capable_patches": 6.792651795690709e-11,
+        "expected_mating_enabled_supply": 4.580606576130258e-11,
+        "prob_nonextinct": 1.3853848875372418e-10,
+        "prob_any_mate_capable_patch": 6.329482467979776e-11,
+        "prob_three_mate_capable_patches": 2.4881153635326166e-13
+      },
+      "clustered20": {
+        "expected_adults": 3.4883296183675488e-9,
+        "expected_occupied_patches": 2.2151122782692375e-9,
+        "expected_mate_capable_patches": 7.871650353278862e-10,
+        "expected_mating_enabled_supply": 5.308228757207998e-10,
+        "prob_nonextinct": 1.6054477188780977e-9,
+        "prob_any_mate_capable_patch": 7.334903484888865e-10,
+        "prob_three_mate_capable_patches": 2.8833987313043034e-12
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.25,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 2.743576983117089,
+        "expected_occupied_patches": 0.40459826056488835,
+        "expected_mate_capable_patches": 0.8088867310046295,
+        "expected_mating_enabled_supply": 1.219636167510981,
+        "prob_nonextinct": 0.053195137356868205,
+        "prob_any_mate_capable_patch": 0.3757802986141797,
+        "prob_three_mate_capable_patches": 0.05877856473537476
+      },
+      "t20": {
+        "expected_adults": 1.3197485788405257e-7,
+        "expected_occupied_patches": 7.434492965703602e-8,
+        "expected_mate_capable_patches": 3.073073560095713e-8,
+        "expected_mating_enabled_supply": 2.6195278437084664e-8,
+        "prob_nonextinct": 5.074355975027332e-8,
+        "prob_any_mate_capable_patch": 2.75414893180279e-8,
+        "prob_three_mate_capable_patches": 2.409900619713397e-10
+      },
+      "spread20": {
+        "expected_adults": 1.2681411849396513e-8,
+        "expected_occupied_patches": 7.14380596606692e-9,
+        "expected_mate_capable_patches": 2.952894974095136e-9,
+        "expected_mating_enabled_supply": 2.517076708320274e-9,
+        "prob_nonextinct": 4.875988209157516e-9,
+        "prob_any_mate_capable_patch": 2.646461635860733e-9,
+        "prob_three_mate_capable_patches": 2.3153022257718232e-11
+      },
+      "clustered20": {
+        "expected_adults": 1.4465626973344908e-7,
+        "expected_occupied_patches": 8.148873562310294e-8,
+        "expected_mate_capable_patches": 3.368363057505226e-8,
+        "expected_mating_enabled_supply": 2.8712355145404938e-8,
+        "prob_nonextinct": 5.5619547959430833e-8,
+        "prob_any_mate_capable_patch": 3.018795095388863e-8,
+        "prob_three_mate_capable_patches": 2.641430842290579e-10
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.75,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 3.3692786137990547,
+        "expected_occupied_patches": 1.17308799778951,
+        "expected_mate_capable_patches": 1.3205234284166514,
+        "expected_mating_enabled_supply": 0.9049713254138791,
+        "prob_nonextinct": 0.04862377550112151,
+        "prob_any_mate_capable_patch": 0.4542929616061715,
+        "prob_three_mate_capable_patches": 0.26464278860342855
+      },
+      "t20": {
+        "expected_adults": 3.3174750615553936e-15,
+        "expected_occupied_patches": 2.766321213782352e-15,
+        "expected_mate_capable_patches": 4.68182199664928e-16,
+        "expected_mating_enabled_supply": 1.8670391696775911e-16,
+        "prob_nonextinct": 1.8213331699329793e-15,
+        "prob_any_mate_capable_patch": 3.9932811611409077e-16,
+        "prob_three_mate_capable_patches": 9.315841209180281e-18
+      },
+      "spread20": {
+        "expected_adults": 1.1298105143258493e-16,
+        "expected_occupied_patches": 9.422430942641525e-17,
+        "expected_mate_capable_patches": 1.5935223959572683e-17,
+        "expected_mating_enabled_supply": 6.3532620079678795e-18,
+        "prob_nonextinct": 6.205235967876107e-17,
+        "prob_any_mate_capable_patch": 1.3594764258359143e-17,
+        "prob_three_mate_capable_patches": 3.1636355503893235e-19
+      },
+      "clustered20": {
+        "expected_adults": 3.4304561129879784e-15,
+        "expected_occupied_patches": 2.860545523208767e-15,
+        "expected_mate_capable_patches": 4.841174236245007e-16,
+        "expected_mating_enabled_supply": 1.93057178975727e-16,
+        "prob_nonextinct": 1.8833855296117404e-15,
+        "prob_any_mate_capable_patch": 4.129228803724499e-16,
+        "prob_three_mate_capable_patches": 9.632204764219214e-18
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.75,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 3.3692786137990556,
+        "expected_occupied_patches": 1.0894977466457503,
+        "expected_mate_capable_patches": 1.2534250011210335,
+        "expected_mating_enabled_supply": 0.9856596356279314,
+        "prob_nonextinct": 0.05378035522226232,
+        "prob_any_mate_capable_patch": 0.4304961997326626,
+        "prob_three_mate_capable_patches": 0.25048528450678925
+      },
+      "t20": {
+        "expected_adults": 1.0542997272296279e-12,
+        "expected_occupied_patches": 8.141601726200549e-13,
+        "expected_mate_capable_patches": 1.868023619055974e-13,
+        "expected_mating_enabled_supply": 8.657696847513554e-14,
+        "prob_nonextinct": 4.966223603744805e-13,
+        "prob_any_mate_capable_patch": 1.4608469797310499e-13,
+        "prob_three_mate_capable_patches": 7.20191583254202e-15
+      },
+      "spread20": {
+        "expected_adults": 2.9920247151203816e-14,
+        "expected_occupied_patches": 2.311166596894981e-14,
+        "expected_mate_capable_patches": 5.297616457697783e-15,
+        "expected_mating_enabled_supply": 2.454287021463929e-15,
+        "prob_nonextinct": 1.4103317960598867e-14,
+        "prob_any_mate_capable_patch": 4.144391059807834e-15,
+        "prob_three_mate_capable_patches": 2.0380941419247436e-16
+      },
+      "clustered20": {
+        "expected_adults": 1.0842199743808317e-12,
+        "expected_occupied_patches": 8.372718385890047e-13,
+        "expected_mate_capable_patches": 1.9209997836329519e-13,
+        "expected_mating_enabled_supply": 8.903125549659947e-14,
+        "prob_nonextinct": 5.107256783350794e-13,
+        "prob_any_mate_capable_patch": 1.5022908903291283e-13,
+        "prob_three_mate_capable_patches": 7.405725246734494e-15
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 0.75,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 3.3692786137990547,
+        "expected_occupied_patches": 0.9322044088230381,
+        "expected_mate_capable_patches": 1.195197258984438,
+        "expected_mating_enabled_supply": 1.110204694050655,
+        "prob_nonextinct": 0.061033185908471954,
+        "prob_any_mate_capable_patch": 0.3986737624751703,
+        "prob_three_mate_capable_patches": 0.245764929406984
+      },
+      "t20": {
+        "expected_adults": 6.437212246326923e-10,
+        "expected_occupied_patches": 4.361981815967928e-10,
+        "expected_mate_capable_patches": 1.4184601390312698e-10,
+        "expected_mating_enabled_supply": 8.142162094768354e-11,
+        "prob_nonextinct": 2.4470923145635384e-10,
+        "prob_any_mate_capable_patch": 9.920919327774138e-11,
+        "prob_three_mate_capable_patches": 9.207606650220703e-12
+      },
+      "spread20": {
+        "expected_adults": 1.6417272764745988e-11,
+        "expected_occupied_patches": 1.1129114550013446e-11,
+        "expected_mate_capable_patches": 3.61571416065555e-12,
+        "expected_mating_enabled_supply": 2.074407260666328e-12,
+        "prob_nonextinct": 6.246249003272723e-12,
+        "prob_any_mate_capable_patch": 2.5299171166155613e-12,
+        "prob_three_mate_capable_patches": 2.343494264436827e-13
+      },
+      "clustered20": {
+        "expected_adults": 6.601384973974383e-10,
+        "expected_occupied_patches": 4.4732729614680624e-10,
+        "expected_mate_capable_patches": 1.4546172806378252e-10,
+        "expected_mating_enabled_supply": 8.349602820834987e-11,
+        "prob_nonextinct": 2.509554804596266e-10,
+        "prob_any_mate_capable_patch": 1.0173911039435694e-10,
+        "prob_three_mate_capable_patches": 9.441956076664385e-12
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 1,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 3.446528802013617,
+        "expected_occupied_patches": 1.236089559281107,
+        "expected_mate_capable_patches": 1.368069603402721,
+        "expected_mating_enabled_supply": 0.8962387468793303,
+        "prob_nonextinct": 0.04865896954373172,
+        "prob_any_mate_capable_patch": 0.45357969828488964,
+        "prob_three_mate_capable_patches": 0.2898290638979187
+      },
+      "t20": {
+        "expected_adults": 8.465107392191053e-16,
+        "expected_occupied_patches": 7.1625918810692875e-16,
+        "expected_mate_capable_patches": 1.125116336772878e-16,
+        "expected_mating_enabled_supply": 4.359694466503212e-17,
+        "prob_nonextinct": 4.640859776732868e-16,
+        "prob_any_mate_capable_patch": 9.402474007924498e-17,
+        "prob_three_mate_capable_patches": 2.811793490033601e-18
+      },
+      "spread20": {
+        "expected_adults": 1.9225308041530622e-17,
+        "expected_occupied_patches": 1.6271059443814815e-17,
+        "expected_mate_capable_patches": 2.5524681437358706e-18,
+        "expected_mating_enabled_supply": 9.88667519062144e-19,
+        "prob_nonextinct": 1.0546935229019818e-17,
+        "prob_any_mate_capable_patch": 2.1338920516580336e-18,
+        "prob_three_mate_capable_patches": 6.358962777221745e-20
+      },
+      "clustered20": {
+        "expected_adults": 8.657360472606359e-16,
+        "expected_occupied_patches": 7.325302475507435e-16,
+        "expected_mate_capable_patches": 1.1506410182102369e-16,
+        "expected_mating_enabled_supply": 4.458561218409426e-17,
+        "prob_nonextinct": 4.746329129023066e-16,
+        "prob_any_mate_capable_patch": 9.615863213090301e-17,
+        "prob_three_mate_capable_patches": 2.8753831178058186e-18
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 1,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 3.446528802013619,
+        "expected_occupied_patches": 1.1466666483140888,
+        "expected_mate_capable_patches": 1.3047679602148228,
+        "expected_mating_enabled_supply": 0.977077855929548,
+        "prob_nonextinct": 0.05393351353018261,
+        "prob_any_mate_capable_patch": 0.43174722573430935,
+        "prob_three_mate_capable_patches": 0.2753254365373349
+      },
+      "t20": {
+        "expected_adults": 4.893465954045068e-13,
+        "expected_occupied_patches": 3.8151218958483074e-13,
+        "expected_mate_capable_patches": 8.491931013796382e-14,
+        "expected_mating_enabled_supply": 3.854417493478232e-14,
+        "prob_nonextinct": 2.273822746719393e-13,
+        "prob_any_mate_capable_patch": 6.430555663618349e-14,
+        "prob_three_mate_capable_patches": 4.000476210015658e-15
+      },
+      "spread20": {
+        "expected_adults": 9.74528418636738e-15,
+        "expected_occupied_patches": 7.599518200698194e-15,
+        "expected_mate_capable_patches": 1.6901100772651744e-15,
+        "expected_mating_enabled_supply": 7.668815601921619e-16,
+        "prob_nonextinct": 4.530833087357934e-15,
+        "prob_any_mate_capable_patch": 1.2802144201195968e-15,
+        "prob_three_mate_capable_patches": 7.950879556806392e-17
+      },
+      "clustered20": {
+        "expected_adults": 4.990918795908742e-13,
+        "expected_occupied_patches": 3.8911170778552896e-13,
+        "expected_mate_capable_patches": 8.6609420215229e-14,
+        "expected_mating_enabled_supply": 3.931105649497448e-14,
+        "prob_nonextinct": 2.3191310775929725e-13,
+        "prob_any_mate_capable_patch": 6.558577105630308e-14,
+        "prob_three_mate_capable_patches": 4.079985005583722e-15
+      }
+    },
+    {
+      "c": 0.15,
+      "d": 1,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 3.446528802013619,
+        "expected_occupied_patches": 0.9814144704984402,
+        "expected_mate_capable_patches": 1.2530697505159212,
+        "expected_mating_enabled_supply": 1.1016193941406358,
+        "prob_nonextinct": 0.06159892915711629,
+        "prob_any_mate_capable_patch": 0.40219590566374697,
+        "prob_three_mate_capable_patches": 0.27141452872739874
+      },
+      "t20": {
+        "expected_adults": 4.4904169064581063e-10,
+        "expected_occupied_patches": 3.0552011154998165e-10,
+        "expected_mate_capable_patches": 9.88918764250696e-11,
+        "expected_mating_enabled_supply": 5.599621380749049e-11,
+        "prob_nonextinct": 1.6702034904398096e-10,
+        "prob_any_mate_capable_patch": 6.656660259524913e-11,
+        "prob_three_mate_capable_patches": 7.465458975231392e-12
+      },
+      "spread20": {
+        "expected_adults": 8.603414594807464e-12,
+        "expected_occupied_patches": 5.855072674222721e-12,
+        "expected_mate_capable_patches": 1.894072213796285e-12,
+        "expected_mating_enabled_supply": 1.0721679091683278e-12,
+        "prob_nonextinct": 3.2017020887441143e-12,
+        "prob_any_mate_capable_patch": 1.2752539593686875e-12,
+        "prob_three_mate_capable_patches": 1.4287623063531972e-13
+      },
+      "clustered20": {
+        "expected_adults": 4.576451052406181e-10,
+        "expected_occupied_patches": 3.113751842242044e-10,
+        "expected_mate_capable_patches": 1.0078594863886588e-10,
+        "expected_mating_enabled_supply": 5.706838171665881e-11,
+        "prob_nonextinct": 1.7022205113272507e-10,
+        "prob_any_mate_capable_patch": 6.784185655461782e-11,
+        "prob_three_mate_capable_patches": 7.608335205866711e-12
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0,
+      "rho": 0,
+      "t1": {
+        "expected_adults": -0.5470742924339111,
+        "expected_occupied_patches": -1.601296055515496,
+        "expected_mate_capable_patches": -0.5517973829734002,
+        "expected_mating_enabled_supply": 1.4228035447376621,
+        "prob_nonextinct": 0.00008426795172367108,
+        "prob_any_mate_capable_patch": 0.01989369719842471,
+        "prob_three_mate_capable_patches": -0.5000485861137959
+      },
+      "t20": {
+        "expected_adults": 0.00013776095245887632,
+        "expected_occupied_patches": 0.0000445109369531238,
+        "expected_mate_capable_patches": 0.00003919120077054694,
+        "expected_mating_enabled_supply": 0.00010620580772435773,
+        "prob_nonextinct": 0.0014698112007624359,
+        "prob_any_mate_capable_patch": 0.0011517446070112292,
+        "prob_three_mate_capable_patches": -0.000055624176446655065
+      },
+      "spread20": {
+        "expected_adults": 0.34018542168882804,
+        "expected_occupied_patches": 0.10991532614026944,
+        "expected_mate_capable_patches": 0.09677849920944696,
+        "expected_mating_enabled_supply": 0.2622628399893213,
+        "prob_nonextinct": 0.10546723443394779,
+        "prob_any_mate_capable_patch": 0.0933225295091141,
+        "prob_three_mate_capable_patches": 0.000055624176446655065
+      },
+      "clustered20": {
+        "expected_adults": 0.3403231826412869,
+        "expected_occupied_patches": 0.10995983707722257,
+        "expected_mate_capable_patches": 0.09681769041021751,
+        "expected_mating_enabled_supply": 0.2623690457970457,
+        "prob_nonextinct": 0.10693704563471022,
+        "prob_any_mate_capable_patch": 0.09447427411612533,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": -0.5470742924339129,
+        "expected_occupied_patches": -1.5017592099929975,
+        "expected_mate_capable_patches": -0.6145946328674334,
+        "expected_mating_enabled_supply": 1.2887160167535816,
+        "prob_nonextinct": -0.0009350477678232716,
+        "prob_any_mate_capable_patch": 0.012278564700850647,
+        "prob_three_mate_capable_patches": -0.45967134184631775
+      },
+      "t20": {
+        "expected_adults": -0.012326962673259556,
+        "expected_occupied_patches": -0.0037231439303115205,
+        "expected_mate_capable_patches": -0.0031913364127922894,
+        "expected_mating_enabled_supply": -0.009856922795197634,
+        "prob_nonextinct": -0.003495906703153015,
+        "prob_any_mate_capable_patch": -0.0030240634693086167,
+        "prob_three_mate_capable_patches": -0.0000018919954169761455
+      },
+      "spread20": {
+        "expected_adults": 0.120618413798905,
+        "expected_occupied_patches": 0.036430686597801167,
+        "expected_mate_capable_patches": 0.031226989617544977,
+        "expected_mating_enabled_supply": 0.09644925727239599,
+        "prob_nonextinct": 0.03593600353380624,
+        "prob_any_mate_capable_patch": 0.030863217211407015,
+        "prob_three_mate_capable_patches": 0.0000018919954169761455
+      },
+      "clustered20": {
+        "expected_adults": 0.10829145112564545,
+        "expected_occupied_patches": 0.032707542667489646,
+        "expected_mate_capable_patches": 0.028035653204752688,
+        "expected_mating_enabled_supply": 0.08659233447719836,
+        "prob_nonextinct": 0.03244009683065323,
+        "prob_any_mate_capable_patch": 0.0278391537420984,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": -0.5470742924339129,
+        "expected_occupied_patches": -1.3869993605363886,
+        "expected_mate_capable_patches": -0.7476464041632971,
+        "expected_mating_enabled_supply": 1.1454304915226006,
+        "prob_nonextinct": -0.01453667064896258,
+        "prob_any_mate_capable_patch": -0.018100753221464094,
+        "prob_three_mate_capable_patches": -0.43070540105528277
+      },
+      "t20": {
+        "expected_adults": -0.0074691755097792065,
+        "expected_occupied_patches": -0.0019302766933120604,
+        "expected_mate_capable_patches": -0.0016750681908447897,
+        "expected_mating_enabled_supply": -0.00639365640334779,
+        "prob_nonextinct": -0.0019140046966963208,
+        "prob_any_mate_capable_patch": -0.0016628106855546354,
+        "prob_three_mate_capable_patches": -2.5067977202857478e-8
+      },
+      "spread20": {
+        "expected_adults": 0.032899326257484006,
+        "expected_occupied_patches": 0.008502250696040149,
+        "expected_mate_capable_patches": 0.007378138969641852,
+        "expected_mating_enabled_supply": 0.02816200901243257,
+        "prob_nonextinct": 0.008475180988851276,
+        "prob_any_mate_capable_patch": 0.007357750210274706,
+        "prob_three_mate_capable_patches": 2.5067977202857478e-8
+      },
+      "clustered20": {
+        "expected_adults": 0.0254301507477048,
+        "expected_occupied_patches": 0.006571974002728088,
+        "expected_mate_capable_patches": 0.005703070778797063,
+        "expected_mating_enabled_supply": 0.02176835260908478,
+        "prob_nonextinct": 0.006561176292154955,
+        "prob_any_mate_capable_patch": 0.005694939524720071,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 1.1700355750146505,
+        "expected_occupied_patches": -0.2854142685266683,
+        "expected_mate_capable_patches": -0.059882563771611164,
+        "expected_mating_enabled_supply": 1.8070561321687393,
+        "prob_nonextinct": 0.00010369127902398745,
+        "prob_any_mate_capable_patch": 0.020200543569922957,
+        "prob_three_mate_capable_patches": -0.09502898386035469
+      },
+      "t20": {
+        "expected_adults": 0.3199230549589285,
+        "expected_occupied_patches": 0.12771599307425624,
+        "expected_mate_capable_patches": 0.08986664189476751,
+        "expected_mating_enabled_supply": 0.21688544886787897,
+        "prob_nonextinct": 0.044421929937160126,
+        "prob_any_mate_capable_patch": 0.04094130847675703,
+        "prob_three_mate_capable_patches": 0.015744997207881757
+      },
+      "spread20": {
+        "expected_adults": 1.1730285852334728,
+        "expected_occupied_patches": 0.47042826256415,
+        "expected_mate_capable_patches": 0.3291998155602376,
+        "expected_mating_enabled_supply": 0.7926510537052026,
+        "prob_nonextinct": 0.16485975575416478,
+        "prob_any_mate_capable_patch": 0.15156436261315515,
+        "prob_three_mate_capable_patches": 0.05687294992368524
+      },
+      "clustered20": {
+        "expected_adults": 1.4929516401924012,
+        "expected_occupied_patches": 0.5981442556384062,
+        "expected_mate_capable_patches": 0.4190664574550051,
+        "expected_mating_enabled_supply": 1.0095365025730816,
+        "prob_nonextinct": 0.2092816856913249,
+        "prob_any_mate_capable_patch": 0.19250567108991218,
+        "prob_three_mate_capable_patches": 0.072617947131567
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 1.1700355750146523,
+        "expected_occupied_patches": -0.2339617706807675,
+        "expected_mate_capable_patches": -0.10850150155684535,
+        "expected_mating_enabled_supply": 1.7335972645495605,
+        "prob_nonextinct": 0.00020499928140726986,
+        "prob_any_mate_capable_patch": 0.01790349362268895,
+        "prob_three_mate_capable_patches": -0.10127261467153054
+      },
+      "t20": {
+        "expected_adults": 0.15978222248425333,
+        "expected_occupied_patches": 0.061594234175727514,
+        "expected_mate_capable_patches": 0.04175458347427871,
+        "expected_mating_enabled_supply": 0.11141643195964201,
+        "prob_nonextinct": 0.02222684559421638,
+        "prob_any_mate_capable_patch": 0.02018895111677796,
+        "prob_three_mate_capable_patches": 0.006667491173940228
+      },
+      "spread20": {
+        "expected_adults": 0.865349158185331,
+        "expected_occupied_patches": 0.33419700523444285,
+        "expected_mate_capable_patches": 0.22609426228228816,
+        "expected_mating_enabled_supply": 0.6026656190749413,
+        "prob_nonextinct": 0.1209181859714016,
+        "prob_any_mate_capable_patch": 0.10972188569546332,
+        "prob_three_mate_capable_patches": 0.03589675918931257
+      },
+      "clustered20": {
+        "expected_adults": 1.0251313806695843,
+        "expected_occupied_patches": 0.39579123941017036,
+        "expected_mate_capable_patches": 0.26784884575656687,
+        "expected_mating_enabled_supply": 0.7140820510345833,
+        "prob_nonextinct": 0.14314503156561798,
+        "prob_any_mate_capable_patch": 0.12991083681224128,
+        "prob_three_mate_capable_patches": 0.0425642503632528
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.25,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 1.1700355750146514,
+        "expected_occupied_patches": -0.19214382290738685,
+        "expected_mate_capable_patches": -0.20568787124264842,
+        "expected_mating_enabled_supply": 1.6777531981731961,
+        "prob_nonextinct": -0.0005646584757960094,
+        "prob_any_mate_capable_patch": 0.004628259184146222,
+        "prob_three_mate_capable_patches": -0.12136432862626872
+      },
+      "t20": {
+        "expected_adults": 0.07558829603941641,
+        "expected_occupied_patches": 0.02623554849142662,
+        "expected_mate_capable_patches": 0.01814174007892,
+        "expected_mating_enabled_supply": 0.056416419966970666,
+        "prob_nonextinct": 0.00990616223110119,
+        "prob_any_mate_capable_patch": 0.008985601515396874,
+        "prob_three_mate_capable_patches": 0.0027462522968094427
+      },
+      "spread20": {
+        "expected_adults": 0.7621099973407347,
+        "expected_occupied_patches": 0.26468898135358965,
+        "expected_mate_capable_patches": 0.18292254008102832,
+        "expected_mating_enabled_supply": 0.5686014532840461,
+        "prob_nonextinct": 0.10001275383678117,
+        "prob_any_mate_capable_patch": 0.09069159063923948,
+        "prob_three_mate_capable_patches": 0.027643311617305162
+      },
+      "clustered20": {
+        "expected_adults": 0.8376982933801511,
+        "expected_occupied_patches": 0.29092452984501627,
+        "expected_mate_capable_patches": 0.20106428015994832,
+        "expected_mating_enabled_supply": 0.6250178732510168,
+        "prob_nonextinct": 0.10991891606788236,
+        "prob_any_mate_capable_patch": 0.09967719215463636,
+        "prob_three_mate_capable_patches": 0.030389563914114605
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 2.9433187716611995,
+        "expected_occupied_patches": 0.2622684765823755,
+        "expected_mate_capable_patches": 0.7871824627547981,
+        "expected_mating_enabled_supply": 3.136376720673895,
+        "prob_nonextinct": 0.00010809113094545353,
+        "prob_any_mate_capable_patch": 0.02125826389691876,
+        "prob_three_mate_capable_patches": 0.34015698484388
+      },
+      "t20": {
+        "expected_adults": 1.752451998551257,
+        "expected_occupied_patches": 0.6091303665882815,
+        "expected_mate_capable_patches": 0.5120745800811852,
+        "expected_mating_enabled_supply": 1.2956346619545709,
+        "prob_nonextinct": 0.16310950225983467,
+        "prob_any_mate_capable_patch": 0.15724946615726082,
+        "prob_three_mate_capable_patches": 0.12686944231234043
+      },
+      "spread20": {
+        "expected_adults": 3.5086823062278287,
+        "expected_occupied_patches": 1.2203157521194306,
+        "expected_mate_capable_patches": 1.025306217930495,
+        "expected_mating_enabled_supply": 2.5931350379997222,
+        "prob_nonextinct": 0.3269068921516437,
+        "prob_any_mate_capable_patch": 0.31505142255630453,
+        "prob_three_mate_capable_patches": 0.2539336968338731
+      },
+      "clustered20": {
+        "expected_adults": 5.261134304779086,
+        "expected_occupied_patches": 1.829446118707712,
+        "expected_mate_capable_patches": 1.5373807980116803,
+        "expected_mating_enabled_supply": 3.888769699954293,
+        "prob_nonextinct": 0.4900163944114784,
+        "prob_any_mate_capable_patch": 0.47230088871356535,
+        "prob_three_mate_capable_patches": 0.38080313914621355
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 2.9433187716612013,
+        "expected_occupied_patches": 0.26377564544569143,
+        "expected_mate_capable_patches": 0.6565708749134376,
+        "expected_mating_enabled_supply": 3.1520090597066615,
+        "prob_nonextinct": 0.0003883304693503842,
+        "prob_any_mate_capable_patch": 0.02487051158528264,
+        "prob_three_mate_capable_patches": 0.2888228291340992
+      },
+      "t20": {
+        "expected_adults": 1.3178146178000527,
+        "expected_occupied_patches": 0.43846678296603825,
+        "expected_mate_capable_patches": 0.35530767153114107,
+        "expected_mating_enabled_supply": 1.0024415748757098,
+        "prob_nonextinct": 0.12250532977468559,
+        "prob_any_mate_capable_patch": 0.11757763759206447,
+        "prob_three_mate_capable_patches": 0.08603799786930563
+      },
+      "spread20": {
+        "expected_adults": 3.466695073141014,
+        "expected_occupied_patches": 1.153776665472734,
+        "expected_mate_capable_patches": 0.9347367385483546,
+        "expected_mating_enabled_supply": 2.6366501521208305,
+        "prob_nonextinct": 0.3224212435375378,
+        "prob_any_mate_capable_patch": 0.3094036313117569,
+        "prob_three_mate_capable_patches": 0.22630309305483406
+      },
+      "clustered20": {
+        "expected_adults": 4.784509690941067,
+        "expected_occupied_patches": 1.5922434484387722,
+        "expected_mate_capable_patches": 1.2900444100794957,
+        "expected_mating_enabled_supply": 3.6390917269965404,
+        "prob_nonextinct": 0.4449265733122234,
+        "prob_any_mate_capable_patch": 0.4269812689038214,
+        "prob_three_mate_capable_patches": 0.3123410909241397
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 0.75,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 2.943318771661197,
+        "expected_occupied_patches": 0.2100456330093925,
+        "expected_mate_capable_patches": 0.48399854298203815,
+        "expected_mating_enabled_supply": 3.242283552298187,
+        "prob_nonextinct": 0.0015291109480856102,
+        "prob_any_mate_capable_patch": 0.024646156640098726,
+        "prob_three_mate_capable_patches": 0.2122657180297709
+      },
+      "t20": {
+        "expected_adults": 1.0511870822252867,
+        "expected_occupied_patches": 0.30896563111006814,
+        "expected_mate_capable_patches": 0.25416326617065865,
+        "expected_mating_enabled_supply": 0.8531733010109468,
+        "prob_nonextinct": 0.09431337175557358,
+        "prob_any_mate_capable_patch": 0.09083416579025377,
+        "prob_three_mate_capable_patches": 0.058576298678228333
+      },
+      "spread20": {
+        "expected_adults": 4.033691347922428,
+        "expected_occupied_patches": 1.1857515185644403,
+        "expected_mate_capable_patches": 0.9753438284178623,
+        "expected_mating_enabled_supply": 3.2736488292933075,
+        "prob_nonextinct": 0.3619844948918171,
+        "prob_any_mate_capable_patch": 0.3486092999494896,
+        "prob_three_mate_capable_patches": 0.22476399188551044
+      },
+      "clustered20": {
+        "expected_adults": 5.084878430147715,
+        "expected_occupied_patches": 1.4947171496745084,
+        "expected_mate_capable_patches": 1.229507094588521,
+        "expected_mating_enabled_supply": 4.126822130304254,
+        "prob_nonextinct": 0.4562978666473907,
+        "prob_any_mate_capable_patch": 0.43944346573974336,
+        "prob_three_mate_capable_patches": 0.2833402905637388
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 1,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 3.151416763840726,
+        "expected_occupied_patches": 0.2949653007302464,
+        "expected_mate_capable_patches": 0.8765376509499831,
+        "expected_mating_enabled_supply": 3.3345113371828914,
+        "prob_nonextinct": 0.0001082649797619073,
+        "prob_any_mate_capable_patch": 0.02136108597935449,
+        "prob_three_mate_capable_patches": 0.3681476787130634
+      },
+      "t20": {
+        "expected_adults": 1.939103925332705,
+        "expected_occupied_patches": 0.665384180661424,
+        "expected_mate_capable_patches": 0.5663403675385064,
+        "expected_mating_enabled_supply": 1.4443801028649554,
+        "prob_nonextinct": 0.17631680761287777,
+        "prob_any_mate_capable_patch": 0.17042133872712256,
+        "prob_three_mate_capable_patches": 0.1415959031727841
+      },
+      "spread20": {
+        "expected_adults": 3.742458796208343,
+        "expected_occupied_patches": 1.2847648043901616,
+        "expected_mate_capable_patches": 1.0930824302777586,
+        "expected_mating_enabled_supply": 2.786920994645084,
+        "prob_nonextinct": 0.3405398125756907,
+        "prob_any_mate_capable_patch": 0.3290666196579166,
+        "prob_three_mate_capable_patches": 0.2732281911627
+      },
+      "clustered20": {
+        "expected_adults": 5.681562721541048,
+        "expected_occupied_patches": 1.9501489850515856,
+        "expected_mate_capable_patches": 1.659422797816265,
+        "expected_mating_enabled_supply": 4.231301097510039,
+        "prob_nonextinct": 0.5168566201885685,
+        "prob_any_mate_capable_patch": 0.4994879583850392,
+        "prob_three_mate_capable_patches": 0.41482409433548406
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 1,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 3.1514167638407242,
+        "expected_occupied_patches": 0.2939099518783972,
+        "expected_mate_capable_patches": 0.7297003778436366,
+        "expected_mating_enabled_supply": 3.358151975900096,
+        "prob_nonextinct": 0.00039427389495150234,
+        "prob_any_mate_capable_patch": 0.02535247035904009,
+        "prob_three_mate_capable_patches": 0.3174218729256483
+      },
+      "t20": {
+        "expected_adults": 1.4911517100279958,
+        "expected_occupied_patches": 0.48897885306720057,
+        "expected_mate_capable_patches": 0.40123020792097663,
+        "expected_mating_enabled_supply": 1.1432939850781456,
+        "prob_nonextinct": 0.13501793767508563,
+        "prob_any_mate_capable_patch": 0.1300010204279844,
+        "prob_three_mate_capable_patches": 0.09856083092932921
+      },
+      "spread20": {
+        "expected_adults": 3.7646798991628527,
+        "expected_occupied_patches": 1.2347894241542146,
+        "expected_mate_capable_patches": 1.0130233985418435,
+        "expected_mating_enabled_supply": 2.886105578530643,
+        "prob_nonextinct": 0.3409999295561545,
+        "prob_any_mate_capable_patch": 0.32828858960792595,
+        "prob_three_mate_capable_patches": 0.2488125903698768
+      },
+      "clustered20": {
+        "expected_adults": 5.255831609190849,
+        "expected_occupied_patches": 1.7237682772214151,
+        "expected_mate_capable_patches": 1.4142536064628202,
+        "expected_mating_enabled_supply": 4.029399563608789,
+        "prob_nonextinct": 0.4760178672312401,
+        "prob_any_mate_capable_patch": 0.45828961003591034,
+        "prob_three_mate_capable_patches": 0.347373421299206
+      }
+    },
+    {
+      "c": 0.5,
+      "d": 1,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 3.1514167638407233,
+        "expected_occupied_patches": 0.2324056200078597,
+        "expected_mate_capable_patches": 0.5397060228829473,
+        "expected_mating_enabled_supply": 3.4634303323150926,
+        "prob_nonextinct": 0.001606148140522401,
+        "prob_any_mate_capable_patch": 0.025768950260419143,
+        "prob_three_mate_capable_patches": 0.23659157108998263
+      },
+      "t20": {
+        "expected_adults": 1.2101352376173873,
+        "expected_occupied_patches": 0.34980719370767654,
+        "expected_mate_capable_patches": 0.29102757710399363,
+        "expected_mating_enabled_supply": 0.9896941638448893,
+        "prob_nonextinct": 0.10564601506312848,
+        "prob_any_mate_capable_patch": 0.10209816072113476,
+        "prob_three_mate_capable_patches": 0.06821663115417603
+      },
+      "spread20": {
+        "expected_adults": 4.446400534960771,
+        "expected_occupied_patches": 1.2854516953229396,
+        "expected_mate_capable_patches": 1.0693718263186318,
+        "expected_mating_enabled_supply": 3.636237910783302,
+        "prob_nonextinct": 0.3882455313387035,
+        "prob_any_mate_capable_patch": 0.3751869701702712,
+        "prob_three_mate_capable_patches": 0.2506423170049802
+      },
+      "clustered20": {
+        "expected_adults": 5.656535772578159,
+        "expected_occupied_patches": 1.6352588890306161,
+        "expected_mate_capable_patches": 1.3603994034226254,
+        "expected_mating_enabled_supply": 4.625932074628191,
+        "prob_nonextinct": 0.49389154640183197,
+        "prob_any_mate_capable_patch": 0.47728513089140595,
+        "prob_three_mate_capable_patches": 0.3188589481591562
+      }
+    },
+    {
+      "c": 1,
+      "d": 0,
+      "rho": 0,
+      "t1": {
+        "expected_adults": -4.229855564932516,
+        "expected_occupied_patches": -1.9273040948884559,
+        "expected_mate_capable_patches": -1.554818222886903,
+        "expected_mating_enabled_supply": -3.8573696929309627,
+        "prob_nonextinct": -0.000014336281990101618,
+        "prob_any_mate_capable_patch": -0.0012119306017722709,
+        "prob_three_mate_capable_patches": -0.9145105680929267
+      },
+      "t20": {
+        "expected_adults": -1.7040898025326805,
+        "expected_occupied_patches": -0.4898936036485042,
+        "expected_mate_capable_patches": -0.4642372236967849,
+        "expected_mating_enabled_supply": -1.6784334225809618,
+        "prob_nonextinct": -0.19796423371530425,
+        "prob_any_mate_capable_patch": -0.19844639309970868,
+        "prob_three_mate_capable_patches": -0.06101594926597179
+      },
+      "spread20": {
+        "expected_adults": 3.923280965843433,
+        "expected_occupied_patches": 1.1278691109037,
+        "expected_mate_capable_patches": 1.0688011046475645,
+        "expected_mating_enabled_supply": 3.864212959587298,
+        "prob_nonextinct": 0.734186554006119,
+        "prob_any_mate_capable_patch": 0.7116359025129212,
+        "prob_three_mate_capable_patches": 0.06101594926597179
+      },
+      "clustered20": {
+        "expected_adults": 2.2191911633107524,
+        "expected_occupied_patches": 0.6379755072551958,
+        "expected_mate_capable_patches": 0.6045638809507796,
+        "expected_mating_enabled_supply": 2.185779537006336,
+        "prob_nonextinct": 0.5362223202908147,
+        "prob_any_mate_capable_patch": 0.5131895094132125,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 1,
+      "d": 0,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": -4.229855564932519,
+        "expected_occupied_patches": -1.8300864915892585,
+        "expected_mate_capable_patches": -1.4446143634848931,
+        "expected_mating_enabled_supply": -3.8443834368281546,
+        "prob_nonextinct": -0.0011577831420448437,
+        "prob_any_mate_capable_patch": -0.012154074817201432,
+        "prob_three_mate_capable_patches": -0.8233256923319456
+      },
+      "t20": {
+        "expected_adults": -0.38349714048179545,
+        "expected_occupied_patches": -0.10540051896720803,
+        "expected_mate_capable_patches": -0.09522426060686479,
+        "expected_mating_enabled_supply": -0.37332088212145226,
+        "prob_nonextinct": -0.0892324779441831,
+        "prob_any_mate_capable_patch": -0.08196177638591962,
+        "prob_three_mate_capable_patches": -0.0006074230271933232
+      },
+      "spread20": {
+        "expected_adults": 0.8713924065362101,
+        "expected_occupied_patches": 0.239493863650753,
+        "expected_mate_capable_patches": 0.21637109863870296,
+        "expected_mating_enabled_supply": 0.8482696415241601,
+        "prob_nonextinct": 0.21883056635562306,
+        "prob_any_mate_capable_patch": 0.19943947532647965,
+        "prob_three_mate_capable_patches": 0.0006074230271933232
+      },
+      "clustered20": {
+        "expected_adults": 0.48789526605441463,
+        "expected_occupied_patches": 0.13409334468354497,
+        "expected_mate_capable_patches": 0.12114683803183818,
+        "expected_mating_enabled_supply": 0.4749487594027078,
+        "prob_nonextinct": 0.12959808841143997,
+        "prob_any_mate_capable_patch": 0.11747769894056004,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 1,
+      "d": 0,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": -4.229855564932514,
+        "expected_occupied_patches": -1.6474476440276016,
+        "expected_mate_capable_patches": -1.3530897499296821,
+        "expected_mating_enabled_supply": -3.935497670834594,
+        "prob_nonextinct": -0.015540225360939575,
+        "prob_any_mate_capable_patch": -0.04310377405078225,
+        "prob_three_mate_capable_patches": -0.7007994836006026
+      },
+      "t20": {
+        "expected_adults": -0.049464701223462894,
+        "expected_occupied_patches": -0.011982608239555992,
+        "expected_mate_capable_patches": -0.010667683604064407,
+        "expected_mating_enabled_supply": -0.048149776587971295,
+        "prob_nonextinct": -0.011777655905985446,
+        "prob_any_mate_capable_patch": -0.010505147833558458,
+        "prob_three_mate_capable_patches": -7.837954426052043e-7
+      },
+      "spread20": {
+        "expected_adults": 0.10788616693584596,
+        "expected_occupied_patches": 0.026134953631265025,
+        "expected_mate_capable_patches": 0.02326700587814262,
+        "expected_mating_enabled_supply": 0.10501821918272354,
+        "prob_nonextinct": 0.025879929077672923,
+        "prob_any_mate_capable_patch": 0.02306478437719515,
+        "prob_three_mate_capable_patches": 7.837954426052043e-7
+      },
+      "clustered20": {
+        "expected_adults": 0.05842146571238307,
+        "expected_occupied_patches": 0.014152345391709033,
+        "expected_mate_capable_patches": 0.012599322274078215,
+        "expected_mating_enabled_supply": 0.056868442594752246,
+        "prob_nonextinct": 0.014102273171687477,
+        "prob_any_mate_capable_patch": 0.012559636543636694,
+        "prob_three_mate_capable_patches": 0
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.25,
+      "rho": 0,
+      "t1": {
+        "expected_adults": -2.233210217212582,
+        "expected_occupied_patches": -0.5189469880433477,
+        "expected_mate_capable_patches": -0.9598708053245657,
+        "expected_mating_enabled_supply": -2.6741340344938003,
+        "prob_nonextinct": -0.000001977707113298699,
+        "prob_any_mate_capable_patch": -0.0007858258212878333,
+        "prob_three_mate_capable_patches": -0.4355892882320181
+      },
+      "t20": {
+        "expected_adults": -0.4853803715260607,
+        "expected_occupied_patches": -0.14565656876400368,
+        "expected_mate_capable_patches": -0.13307961423167836,
+        "expected_mating_enabled_supply": -0.4728034169937345,
+        "prob_nonextinct": -0.03746043484914807,
+        "prob_any_mate_capable_patch": -0.03748718118743932,
+        "prob_three_mate_capable_patches": -0.034749818899780904
+      },
+      "spread20": {
+        "expected_adults": 11.439218964336611,
+        "expected_occupied_patches": 3.529162207241283,
+        "expected_mate_capable_patches": 3.137309475780879,
+        "expected_mating_enabled_supply": 11.047366232876206,
+        "prob_nonextinct": 0.9400104039845151,
+        "prob_any_mate_capable_patch": 0.9364569320308251,
+        "prob_three_mate_capable_patches": 0.7940357675456282
+      },
+      "clustered20": {
+        "expected_adults": 10.95383859281055,
+        "expected_occupied_patches": 3.3835056384772795,
+        "expected_mate_capable_patches": 3.0042298615492005,
+        "expected_mating_enabled_supply": 10.574562815882471,
+        "prob_nonextinct": 0.902549969135367,
+        "prob_any_mate_capable_patch": 0.8989697508433858,
+        "prob_three_mate_capable_patches": 0.7592859486458473
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.25,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": -2.233210217212582,
+        "expected_occupied_patches": -0.47603971224523045,
+        "expected_mate_capable_patches": -0.8400680460614125,
+        "expected_mating_enabled_supply": -2.597238551028763,
+        "prob_nonextinct": -0.000126258435103499,
+        "prob_any_mate_capable_patch": -0.005949095772550761,
+        "prob_three_mate_capable_patches": -0.4006257332415154
+      },
+      "t20": {
+        "expected_adults": -0.5806296383044041,
+        "expected_occupied_patches": -0.18480931062187933,
+        "expected_mate_capable_patches": -0.14756226540812412,
+        "expected_mating_enabled_supply": -0.5433825930906488,
+        "prob_nonextinct": -0.05436767825955646,
+        "prob_any_mate_capable_patch": -0.0533468767554417,
+        "prob_three_mate_capable_patches": -0.03338609359532846
+      },
+      "spread20": {
+        "expected_adults": 7.526033938642208,
+        "expected_occupied_patches": 2.405106241986937,
+        "expected_mate_capable_patches": 1.9129319844164963,
+        "expected_mating_enabled_supply": 7.0338596810717675,
+        "prob_nonextinct": 0.7109684994635804,
+        "prob_any_mate_capable_patch": 0.6968709310039567,
+        "prob_three_mate_capable_patches": 0.42983846795578945
+      },
+      "clustered20": {
+        "expected_adults": 6.945404300337804,
+        "expected_occupied_patches": 2.220296931365058,
+        "expected_mate_capable_patches": 1.7653697190083721,
+        "expected_mating_enabled_supply": 6.490477087981119,
+        "prob_nonextinct": 0.656600821204024,
+        "prob_any_mate_capable_patch": 0.643524054248515,
+        "prob_three_mate_capable_patches": 0.396452374360461
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.25,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": -2.2332102172125765,
+        "expected_occupied_patches": -0.3784959123840421,
+        "expected_mate_capable_patches": -0.7168554553414395,
+        "expected_mating_enabled_supply": -2.5715697601699734,
+        "prob_nonextinct": -0.0016823914771192383,
+        "prob_any_mate_capable_patch": -0.01788525753744652,
+        "prob_three_mate_capable_patches": -0.3390576348618681
+      },
+      "t20": {
+        "expected_adults": -0.3987500199587828,
+        "expected_occupied_patches": -0.12147214189210631,
+        "expected_mate_capable_patches": -0.09217579768068651,
+        "expected_mating_enabled_supply": -0.3694536757473643,
+        "prob_nonextinct": -0.04069872171865413,
+        "prob_any_mate_capable_patch": -0.03897883288402326,
+        "prob_three_mate_capable_patches": -0.01761675882570829
+      },
+      "spread20": {
+        "expected_adults": 4.1549699663857265,
+        "expected_occupied_patches": 1.2661866982621839,
+        "expected_mate_capable_patches": 0.960520376877193,
+        "expected_mating_enabled_supply": 3.8493036450007367,
+        "prob_nonextinct": 0.42436963596618316,
+        "prob_any_mate_capable_patch": 0.40639226424460806,
+        "prob_three_mate_capable_patches": 0.18345423554130058
+      },
+      "clustered20": {
+        "expected_adults": 3.7562199464269437,
+        "expected_occupied_patches": 1.1447145563700776,
+        "expected_mate_capable_patches": 0.8683445791965065,
+        "expected_mating_enabled_supply": 3.4798499692533724,
+        "prob_nonextinct": 0.383670914247529,
+        "prob_any_mate_capable_patch": 0.3674134313605848,
+        "prob_three_mate_capable_patches": 0.1658374767155923
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.75,
+      "rho": 0,
+      "t1": {
+        "expected_adults": -0.2305739886648972,
+        "expected_occupied_patches": -0.025630802010084608,
+        "expected_mate_capable_patches": -0.08251467858200456,
+        "expected_mating_enabled_supply": -0.2874578652368154,
+        "prob_nonextinct": -5.539048530955881e-8,
+        "prob_any_mate_capable_patch": -0.00005481289483011409,
+        "prob_three_mate_capable_patches": -0.021827277222936203
+      },
+      "t20": {
+        "expected_adults": -0.01046584639298409,
+        "expected_occupied_patches": -0.0030327180672582443,
+        "expected_mate_capable_patches": -0.0028661035761921028,
+        "expected_mating_enabled_supply": -0.010299231901919725,
+        "prob_nonextinct": -0.0007647604412369668,
+        "prob_any_mate_capable_patch": -0.0007643942748029042,
+        "prob_three_mate_capable_patches": -0.0007432472414412583
+      },
+      "spread20": {
+        "expected_adults": 13.51833083460735,
+        "expected_occupied_patches": 3.9175197968475124,
+        "expected_mate_capable_patches": 3.7021369503179917,
+        "expected_mating_enabled_supply": 13.302947988077829,
+        "prob_nonextinct": 0.9879002805140499,
+        "prob_any_mate_capable_patch": 0.9874200307881882,
+        "prob_three_mate_capable_patches": 0.9600366145592819
+      },
+      "clustered20": {
+        "expected_adults": 13.507864988214365,
+        "expected_occupied_patches": 3.914487078780254,
+        "expected_mate_capable_patches": 3.6992708467417996,
+        "expected_mating_enabled_supply": 13.29264875617591,
+        "prob_nonextinct": 0.9871355200728129,
+        "prob_any_mate_capable_patch": 0.9866556365133853,
+        "prob_three_mate_capable_patches": 0.9592933673178407
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.75,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": -0.23057398866489187,
+        "expected_occupied_patches": -0.024781016489817453,
+        "expected_mate_capable_patches": -0.06569721705386877,
+        "expected_mating_enabled_supply": -0.27149018922894186,
+        "prob_nonextinct": -0.00000334486449748983,
+        "prob_any_mate_capable_patch": -0.00031535625967271663,
+        "prob_three_mate_capable_patches": -0.023954561640834315
+      },
+      "t20": {
+        "expected_adults": -0.02051722991522098,
+        "expected_occupied_patches": -0.005901628409640924,
+        "expected_mate_capable_patches": -0.005226109160588965,
+        "expected_mating_enabled_supply": -0.01984171066616902,
+        "prob_nonextinct": -0.001551519206072438,
+        "prob_any_mate_capable_patch": -0.0015466384211079154,
+        "prob_three_mate_capable_patches": -0.001354302277127295
+      },
+      "spread20": {
+        "expected_adults": 12.410256625121448,
+        "expected_occupied_patches": 3.5698172657318423,
+        "expected_mate_capable_patches": 3.161154149297049,
+        "expected_mating_enabled_supply": 12.001593508686657,
+        "prob_nonextinct": 0.9385028186350726,
+        "prob_any_mate_capable_patch": 0.9355468433829235,
+        "prob_three_mate_capable_patches": 0.8191766099526399
+      },
+      "clustered20": {
+        "expected_adults": 12.389739395206227,
+        "expected_occupied_patches": 3.5639156373222014,
+        "expected_mate_capable_patches": 3.15592804013646,
+        "expected_mating_enabled_supply": 11.981751798020488,
+        "prob_nonextinct": 0.9369512994290001,
+        "prob_any_mate_capable_patch": 0.9340002049618156,
+        "prob_three_mate_capable_patches": 0.8178223076755126
+      }
+    },
+    {
+      "c": 1,
+      "d": 0.75,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": -0.23057398866489187,
+        "expected_occupied_patches": -0.01867489518601051,
+        "expected_mate_capable_patches": -0.046651492642296066,
+        "expected_mating_enabled_supply": -0.2585505861211761,
+        "prob_nonextinct": -0.000056117650736209335,
+        "prob_any_mate_capable_patch": -0.0007990733407893247,
+        "prob_three_mate_capable_patches": -0.02001118157416515
+      },
+      "t20": {
+        "expected_adults": -0.0248406995805599,
+        "expected_occupied_patches": -0.006596004562676949,
+        "expected_mate_capable_patches": -0.005704503860002319,
+        "expected_mating_enabled_supply": -0.023949198877888378,
+        "prob_nonextinct": -0.0019316671257290086,
+        "prob_any_mate_capable_patch": -0.0019151807490631612,
+        "prob_three_mate_capable_patches": -0.0013869651085166579
+      },
+      "spread20": {
+        "expected_adults": 10.774127250763597,
+        "expected_occupied_patches": 2.860891812638189,
+        "expected_mate_capable_patches": 2.4742148280547704,
+        "expected_mating_enabled_supply": 10.38745026618018,
+        "prob_nonextinct": 0.8378253244200706,
+        "prob_any_mate_capable_patch": 0.830674082272066,
+        "prob_three_mate_capable_patches": 0.6015668771670362
+      },
+      "clustered20": {
+        "expected_adults": 10.749286551183037,
+        "expected_occupied_patches": 2.854295808075512,
+        "expected_mate_capable_patches": 2.468510324194768,
+        "expected_mating_enabled_supply": 10.363501067302291,
+        "prob_nonextinct": 0.8358936572943416,
+        "prob_any_mate_capable_patch": 0.8287589015230028,
+        "prob_three_mate_capable_patches": 0.6001799120585195
+      }
+    },
+    {
+      "c": 1,
+      "d": 1,
+      "rho": 0,
+      "t1": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "t20": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "spread20": {
+        "expected_adults": 13.60707560146382,
+        "expected_occupied_patches": 3.926608552624141,
+        "expected_mate_capable_patches": 3.7209641108698794,
+        "expected_mating_enabled_supply": 13.401431159709556,
+        "prob_nonextinct": 0.989162726247655,
+        "prob_any_mate_capable_patch": 0.98874775753177,
+        "prob_three_mate_capable_patches": 0.9645682372809725
+      },
+      "clustered20": {
+        "expected_adults": 13.60707560146382,
+        "expected_occupied_patches": 3.926608552624141,
+        "expected_mate_capable_patches": 3.7209641108698794,
+        "expected_mating_enabled_supply": 13.401431159709556,
+        "prob_nonextinct": 0.989162726247655,
+        "prob_any_mate_capable_patch": 0.98874775753177,
+        "prob_three_mate_capable_patches": 0.9645682372809725
+      }
+    },
+    {
+      "c": 1,
+      "d": 1,
+      "rho": 0.2,
+      "t1": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "t20": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "spread20": {
+        "expected_adults": 12.65819993120149,
+        "expected_occupied_patches": 3.612488135626321,
+        "expected_mate_capable_patches": 3.2156759786859634,
+        "expected_mating_enabled_supply": 12.261387774261133,
+        "prob_nonextinct": 0.9465950199739306,
+        "prob_any_mate_capable_patch": 0.9440551451404636,
+        "prob_three_mate_capable_patches": 0.8362230805555664
+      },
+      "clustered20": {
+        "expected_adults": 12.65819993120149,
+        "expected_occupied_patches": 3.612488135626321,
+        "expected_mate_capable_patches": 3.2156759786859634,
+        "expected_mating_enabled_supply": 12.261387774261133,
+        "prob_nonextinct": 0.9465950199739306,
+        "prob_any_mate_capable_patch": 0.9440551451404636,
+        "prob_three_mate_capable_patches": 0.8362230805555664
+      }
+    },
+    {
+      "c": 1,
+      "d": 1,
+      "rho": 0.5,
+      "t1": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "t20": {
+        "expected_adults": 0,
+        "expected_occupied_patches": 0,
+        "expected_mate_capable_patches": 0,
+        "expected_mating_enabled_supply": 0,
+        "prob_nonextinct": 0,
+        "prob_any_mate_capable_patch": 0,
+        "prob_three_mate_capable_patches": 0
+      },
+      "spread20": {
+        "expected_adults": 11.232427492354283,
+        "expected_occupied_patches": 2.94773855485352,
+        "expected_mate_capable_patches": 2.5661663875350746,
+        "expected_mating_enabled_supply": 10.850855325035837,
+        "prob_nonextinct": 0.858886347671405,
+        "prob_any_mate_capable_patch": 0.8526271928088023,
+        "prob_three_mate_capable_patches": 0.6292786750464439
+      },
+      "clustered20": {
+        "expected_adults": 11.232427492354283,
+        "expected_occupied_patches": 2.94773855485352,
+        "expected_mate_capable_patches": 2.5661663875350746,
+        "expected_mating_enabled_supply": 10.850855325035837,
+        "prob_nonextinct": 0.858886347671405,
+        "prob_any_mate_capable_patch": 0.8526271928088023,
+        "prob_three_mate_capable_patches": 0.6292786750464439
+      }
+    }
+  ],
+  "additional_descriptive_summary": {
+    "all_t1_coverage_down_supply_up": 9,
+    "all_t20_nonextinct_gain_over_1pp": 8,
+    "all_t20_nonextinct_loss_over_1pp": 6,
+    "all_t20_nonextinct_small_abs_le_1pp": 22,
+    "c015_max_survival20": 0.0000020332004151461185,
+    "sign_reversal_c05_d0": [
+      {
+        "rho": 0,
+        "spread": 0.10546723443394779,
+        "clustered": 0.10693704563471022,
+        "delta": 0.0014698112007624359
+      },
+      {
+        "rho": 0.2,
+        "spread": 0.03593600353380624,
+        "clustered": 0.03244009683065323,
+        "delta": -0.003495906703153015
+      },
+      {
+        "rho": 0.5,
+        "spread": 0.008475180988851276,
+        "clustered": 0.006561176292154955,
+        "delta": -0.0019140046966963208
+      }
+    ],
+    "selected": [
+      {
+        "c": 0.5,
+        "d": 0,
+        "spread": 0.03593600353380624,
+        "clustered": 0.03244009683065323,
+        "delta": -0.003495906703153015,
+        "t1_delta_occ": -1.5017592099929975,
+        "t1_delta_f": 1.2887160167535816
+      },
+      {
+        "c": 0.5,
+        "d": 0.25,
+        "spread": 0.1209181859714016,
+        "clustered": 0.14314503156561798,
+        "delta": 0.02222684559421638,
+        "t1_delta_occ": -0.2339617706807675,
+        "t1_delta_f": 1.7335972645495605
+      },
+      {
+        "c": 0.5,
+        "d": 0.75,
+        "spread": 0.3224212435375378,
+        "clustered": 0.4449265733122234,
+        "delta": 0.12250532977468559,
+        "t1_delta_occ": 0.26377564544569143,
+        "t1_delta_f": 3.1520090597066615
+      },
+      {
+        "c": 0.5,
+        "d": 1,
+        "spread": 0.3409999295561545,
+        "clustered": 0.4760178672312401,
+        "delta": 0.13501793767508563,
+        "t1_delta_occ": 0.2939099518783972,
+        "t1_delta_f": 3.358151975900096
+      },
+      {
+        "c": 1,
+        "d": 0,
+        "spread": 0.21883056635562306,
+        "clustered": 0.12959808841143997,
+        "delta": -0.0892324779441831,
+        "t1_delta_occ": -1.8300864915892585,
+        "t1_delta_f": -3.8443834368281546
+      },
+      {
+        "c": 1,
+        "d": 0.25,
+        "spread": 0.7109684994635804,
+        "clustered": 0.656600821204024,
+        "delta": -0.05436767825955646,
+        "t1_delta_occ": -0.47603971224523045,
+        "t1_delta_f": -2.597238551028763
+      },
+      {
+        "c": 1,
+        "d": 0.75,
+        "spread": 0.9385028186350726,
+        "clustered": 0.9369512994290001,
+        "delta": -0.001551519206072438,
+        "t1_delta_occ": -0.024781016489817453,
+        "t1_delta_f": -0.27149018922894186
+      },
+      {
+        "c": 1,
+        "d": 1,
+        "spread": 0.9465950199739306,
+        "clustered": 0.9465950199739306,
+        "delta": 0,
+        "t1_delta_occ": 0,
+        "t1_delta_f": 0
+      }
+    ]
+  }
+}

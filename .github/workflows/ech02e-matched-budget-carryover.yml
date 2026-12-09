@@ -1,0 +1,52 @@
+name: Matched survivor budget and renewed shared risk
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02e_matched_budget_carryover.py'
+      - '.github/workflows/ech02e-matched-budget-carryover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-factorial:
+    # Frozen result: run 46896220635. Reproduction remains manually dispatchable.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Run locked exact factorial and reference checks
+        run: python research/molecular_conservation/run_ech02e_matched_budget_carryover.py
+      - name: Verify complete cells and factorization
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02e.json'))
+          assert d['protocol']=='86984936725e199c35ed11df6773e5198d87e1a7'
+          assert d['status']=='ECH02E_EXACT_FACTORIAL_COMPLETE'
+          assert d['state_count']==210 and d['upstream_D_metric_checks']==504
+          assert d['cell_count']==216 and d['carryover_contrast_count']==144 and d['factorial_contrast_count']==96
+          assert d['hypothetical_not_fitted'] is True and d['finite_horizon_only'] is True and d['molecular_validation'] is False
+          for r in d['cells']:
+              assert abs(r['trace']['0']['expected_adults']-r['K'])<1e-12
+              assert all(0<=x['prob_nonextinct']<=1+1e-12 for x in r['trace'].values())
+          for r in d['factorial']:
+              for z in r['decomposition'].values():
+                  assert abs(z['initial_only']+z['renewal_only']+z['interaction']-z['total'])<1e-12
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02e-exact-matched-budget-factorial
+          path: source_receipt/ech02e.json
+          retention-days: 90

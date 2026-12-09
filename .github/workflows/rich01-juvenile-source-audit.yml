@@ -1,0 +1,41 @@
+name: Richardson juvenile source linkage audit
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/audit_richardson_juvenile_source.py'
+      - '.github/workflows/rich01-juvenile-source-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-only:
+    # Verified run 47630722152; manual reproduction retained.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install table readers
+        run: python -m pip install pandas==2.2.3 openpyxl==3.1.5 pyreadr==0.5.3
+      - name: Inspect original source tables without fitting
+        run: python research/molecular_conservation/audit_richardson_juvenile_source.py
+      - name: Verify audit boundaries
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/rich01.json'))
+          assert d['doi']=='10.6084/m9.figshare.23808870.v1'
+          assert not d['raw_records_exported'] and not d['model_fitted'] and not d['same_seedling_linkage_confirmed']
+          assert d['status'] in ('RICH01_SOURCE_AUDIT_COMPLETE','RICH01_PARTIAL_SOURCE_STOP','RICH01_SOURCE_STOP')
+          if d['status']=='RICH01_SOURCE_AUDIT_COMPLETE':
+              assert d['legacy_linked_seedlings']==914 and d['legacy_positive_circles']==306
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rich01-source-only-audit
+          path: source_receipt/rich01.json
+          retention-days: 90

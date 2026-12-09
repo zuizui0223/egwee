@@ -1,0 +1,51 @@
+name: Shared survival and local mating feedback
+on:
+  pull_request:
+    paths:
+      - 'research/molecular_conservation/run_ech02d_mating_feedback.py'
+      - '.github/workflows/ech02d-mating-feedback.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-finite-chain:
+    # Frozen result: run 46894684872. Reproduction remains manually dispatchable.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned numerical dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Execute locked exact grid and mathematical checks
+        run: python research/molecular_conservation/run_ech02d_mating_feedback.py
+      - name: Validate finite horizon and grid invariants
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('source_receipt/ech02d.json'))
+          assert d['protocol']=='8770fb1915785bbf17e316798331a4acc08e1af3'
+          assert d['status']=='ECH02D_EXACT_GRID_COMPLETE'
+          assert d['state_count']==210 and d['ordered_state_count']==2401
+          assert len(d['cases'])==36
+          assert d['hypothetical_not_fitted'] is True and d['finite_horizon_only'] is True
+          assert d['molecular_validation'] is False
+          for x in d['cases']:
+              for a in ('spread','clustered'):
+                  assert abs(x[a]['0']['expected_adults']-8)<1e-12
+                  assert all(0<=r['prob_nonextinct']<=1+1e-12 for r in x[a].values())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ech02d-exact-mating-feedback
+          path: source_receipt/ech02d.json
+          retention-days: 90

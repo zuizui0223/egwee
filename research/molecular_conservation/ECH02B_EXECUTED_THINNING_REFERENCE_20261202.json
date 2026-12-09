@@ -1,0 +1,93 @@
+{
+  "protocol": "6e93c2e1f332c9c85f814e48507ec3aa831fa58f",
+  "status": "ECH02B_REFERENCE_COMPLETE",
+  "posthoc_reference": true,
+  "raw_records_exported": false,
+  "new_causal_effect_claimed": false,
+  "molecular_validation": false,
+  "original_conditional_support_stop_preserved": true,
+  "source_circles": 1278,
+  "source_seedlings": 914,
+  "source_age8_alive": 98,
+  "source_site_year_strata": 91,
+  "strata_with_initial_seedlings": 67,
+  "strata_with_survivors": 30,
+  "strata_with_nontrivial_randomization": 30,
+  "original_scores_reproduced": true,
+  "original_MSE": [
+    0.32535998378551284,
+    0.3215491527198385,
+    0.04292642802942376,
+    0.04299867082825558
+  ],
+  "observed_early_relative_gain": 0.01171266060852317,
+  "observed_late_relative_gain": -0.001682944566976356,
+  "observed_early_minus_late": 0.013395605175499526,
+  "observed_survivor_positive_circles": 56,
+  "observed_within_circle_survivor_pairs": 81,
+  "references": {
+    "site_year": {
+      "draws": 1999,
+      "seed": 20261202,
+      "late_gain_q025_median_q975": [
+        -0.0023062668363384043,
+        0.0008430509082687495,
+        0.004740062154582031
+      ],
+      "early_minus_late_q025_median_q975": [
+        0.00697259845394114,
+        0.010869609700254421,
+        0.014018927444861575
+      ],
+      "observed_late_gain_percentile": 0.05052526263131566,
+      "lower_tail_monte_carlo": 0.051,
+      "observed_relation": "WITHIN_REFERENCE",
+      "survivor_positive_circles_q025_median_q975": [
+        65,
+        71,
+        77
+      ],
+      "within_circle_survivor_pairs_q025_median_q975": [
+        27,
+        37,
+        51
+      ]
+    },
+    "global": {
+      "draws": 1999,
+      "seed": 20261203,
+      "late_gain_q025_median_q975": [
+        -0.0009225632411373417,
+        0.004167234096295429,
+        0.011156939008683947
+      ],
+      "early_minus_late_q025_median_q975": [
+        0.0005557215998392231,
+        0.007545426512227742,
+        0.012635223849660511
+      ],
+      "observed_late_gain_percentile": 0.0080040020010005,
+      "lower_tail_monte_carlo": 0.0085,
+      "observed_relation": "BELOW_REFERENCE",
+      "survivor_positive_circles_q025_median_q975": [
+        66,
+        73,
+        81
+      ],
+      "within_circle_survivor_pairs_q025_median_q975": [
+        23,
+        39,
+        68
+      ]
+    }
+  },
+  "source_sha256": {
+    "mating_potential.csv": "495635aa8c822ab8a251f9f6375e9f8d847ef9dc9b017b64d3becebda9a12193",
+    "seedling_demography.csv": "5d305c5742e894b03d9f88a77f0c5095f066a8a1d3612124a6a0e80410a062c6",
+    "readme.txt": "df234c2369cd669a5d1314a9c433f00893dcb040334fee848366cce8a5c0db3b",
+    "aster_analysis.R": "a705ea419a08e37bee863a16b7bf901f877fe87e4251c414a001f34bd738b143"
+  },
+  "verified_run": 46857451220,
+  "artifact_id": 15591476930,
+  "artifact_digest": "sha256:8e0908538cfa5913b621c5bc74f57d2d9abaded29963562f2eeeaa9e7ceb9abb"
+}

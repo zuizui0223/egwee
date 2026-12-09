@@ -1,0 +1,87 @@
+{
+  "status": "HELI01_STOP",
+  "model_fitted": false,
+  "raw_records_exported": false,
+  "conditional_on_next_recruit_count": true,
+  "independent_of_echinacea": true,
+  "mating_compatibility_measured": false,
+  "source_publication": "10.1002/ecy.4174",
+  "data_publication": "10.5061/dryad.stqjq2c8d",
+  "sources": {
+    "HDP_survey.csv": {
+      "git_blob_sha": "f82a6f241493a979a2923d1c5deef6a1be0ff3ed",
+      "sha256": "17a16340a4c6830366c46e51510de16e414be8ad928cc7befea757751843e2d1",
+      "bytes": 3563545
+    },
+    "HDP_plots.csv": {
+      "git_blob_sha": "6fc835fb870d8c43ae4a4fcf04d515f419e6db22",
+      "sha256": "d9459adf8e66b8c0ee45f6f614110fbe3a7d3bb31b9ec6468b3b1d1e8d9e5c6f",
+      "bytes": 407
+    }
+  },
+  "source_profile": {
+    "rows": 66396,
+    "plants": 8586,
+    "plots": 13,
+    "years": [
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009
+    ],
+    "census_status_counts": {
+      "measured": 56935,
+      "missing": 7485,
+      "dead": 1976
+    },
+    "measured_seedling_flags": 3464,
+    "plot_years": 151,
+    "subplot_count_histogram": {
+      "45": 2,
+      "46": 1,
+      "47": 1,
+      "48": 1,
+      "49": 1,
+      "50": 6,
+      "51": 1
+    },
+    "plant_ids_with_multiple_plot_subplots": 0
+  },
+  "source_only_grid_exclusion": {
+    "plots": 1,
+    "rows": 9321,
+    "plant_count": 1221,
+    "plot_years": 12,
+    "no_subplots_remapped": true,
+    "outcomes_seen_before_amendment": false
+  },
+  "support": {
+    "eligible_transitions": 66,
+    "represented_plots": 12,
+    "by_habitat": {
+      "forest": 30,
+      "one": 23,
+      "ten": 13
+    },
+    "exclusions": {
+      "early_or_nonstandard": 36,
+      "nonconsecutive_or_last": 16,
+      "source_grid_exclusion": 12,
+      "fewer_than_two_recorded_flowerers": 19,
+      "fewer_than_two_next_recruits": 2
+    },
+    "next_recruit_count_sum": 1514
+  },
+  "reason": "FIXED_SUPPORT_STOP",
+  "verified_run": 47642549860,
+  "artifact_id": 15984273993,
+  "artifact_digest": "sha256:c73f79d22111c8831aaeab81398dc9990e293edd6dd7f692026fdbcad127c34e"
+}
