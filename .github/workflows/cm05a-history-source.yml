@@ -1,0 +1,23 @@
+name: CM05A genomic history source audit
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/cm05a-history-source.yml]
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/cm05a_history_source.py --output cm05a_source.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cm05a-source-audit
+          path: cm05a_source.json
+          retention-days: 14
