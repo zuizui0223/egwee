@@ -34,7 +34,15 @@ def schema(name,b):
     if ext==".xlsx":
         import openpyxl
         w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
-        return {"worksheets":[{"name":s.title,"rows":s.max_row,"columns":s.max_column,"header":[str(x)[:100] if x is not None else None for x in next(s.values)][:160]} for s in w]}
+        out={"worksheets":[{"name":s.title,"rows":s.max_row,"columns":s.max_column,"header":[str(x)[:100] if x is not None else None for x in next(s.values)][:160]} for s in w]}
+        if "retraction dataset" in w.sheetnames:
+            from collections import Counter,defaultdict
+            s=w["retraction dataset"]
+            rr=list(s.values)[1:]
+            groups=defaultdict(list)
+            for p,t,a,L in rr:groups[str(p)].append((t,a,L))
+            out["retraction_structure_only"]={"row_count":len(rr),"population_count":len(groups),"time_values":sorted(set(str(r[1]) for r in rr)),"column_types":[dict(Counter(type(r[j]).__name__ for r in rr)) for j in range(4)],"missing_counts":[sum(r[j] is None for r in rr) for j in range(4)],"population_time_multiplicity":sorted([sorted(Counter(str(x[0]) for x in v).values()) for v in groups.values()]),"consistent_autonomy_groups":sum(len({x[1] for x in v})==1 for v in groups.values()),"autonomy_unit_check_fraction":sum(isinstance(r[2],(float,int)) and 0<=r[2]<=1 for r in rr),"finite_nonnegative_length_count":sum(isinstance(r[3],(float,int)) and r[3]>=0 for r in rr)}
+        return out
     if ext==".r":
         lines=b.decode("utf-8-sig").splitlines()
         # Original code references only; no execution.
