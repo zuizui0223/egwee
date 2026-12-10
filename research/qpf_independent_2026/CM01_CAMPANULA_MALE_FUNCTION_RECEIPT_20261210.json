@@ -1,0 +1,591 @@
+{
+  "status": "CM01_HISTORICAL_MODERN_DESCRIPTIVE_COMPLETE",
+  "historical": [
+    {
+      "site": "Chiba",
+      "n": 55,
+      "A": 55.2,
+      "G": 67.4,
+      "A_G": 0.8189910979228486,
+      "reported_mean_male_effort": 0.451,
+      "reported_mean_A_G": 0.851,
+      "t": 0.719,
+      "n_t_populations": 4,
+      "phase": {
+        "sunny": {
+          "male": 2.24,
+          "female": 2.55,
+          "male_fraction": 0.4676409185803758
+        }
+      }
+    },
+    {
+      "site": "Shizuoka",
+      "n": 18,
+      "A": 64.9,
+      "G": 84.6,
+      "A_G": 0.7671394799054375,
+      "reported_mean_male_effort": 0.442,
+      "reported_mean_A_G": 0.813,
+      "t": 0.7760000000000001,
+      "n_t_populations": 3,
+      "phase": {}
+    },
+    {
+      "site": "Oshima",
+      "n": 29,
+      "A": 49.3,
+      "G": 81.2,
+      "A_G": 0.6071428571428571,
+      "reported_mean_male_effort": 0.386,
+      "reported_mean_A_G": 0.639,
+      "t": 0.6910000000000001,
+      "n_t_populations": 2,
+      "phase": {
+        "sunny": {
+          "male": 1.84,
+          "female": 2.45,
+          "male_fraction": 0.4289044289044289
+        },
+        "rainy": {
+          "male": 2.66,
+          "female": 2.66,
+          "male_fraction": 0.5
+        },
+        "total": {
+          "male": 2.18,
+          "female": 2.54,
+          "male_fraction": 0.461864406779661
+        }
+      }
+    },
+    {
+      "site": "Toshima",
+      "n": 8,
+      "A": 44.9,
+      "G": 89.1,
+      "A_G": 0.5039281705948373,
+      "reported_mean_male_effort": 0.347,
+      "reported_mean_A_G": 0.535,
+      "t": 0.535,
+      "n_t_populations": 1,
+      "phase": {
+        "sunny": {
+          "male": 2.98,
+          "female": 2.45,
+          "male_fraction": 0.5488029465930019
+        },
+        "total": {
+          "male": 2.98,
+          "female": 2.45,
+          "male_fraction": 0.5488029465930019
+        }
+      }
+    },
+    {
+      "site": "Niijima",
+      "n": 19,
+      "A": 40.7,
+      "G": 92.2,
+      "A_G": 0.4414316702819957,
+      "reported_mean_male_effort": 0.333,
+      "reported_mean_A_G": 0.518,
+      "t": 0.512,
+      "n_t_populations": 2,
+      "phase": {
+        "sunny": {
+          "male": 2.74,
+          "female": 2.73,
+          "male_fraction": 0.5009140767824497
+        },
+        "rainy": {
+          "male": 3.54,
+          "female": 3.3,
+          "male_fraction": 0.5175438596491229
+        },
+        "total": {
+          "male": 3.28,
+          "female": 3.12,
+          "male_fraction": 0.5125
+        }
+      }
+    },
+    {
+      "site": "Kozushima",
+      "n": 11,
+      "A": 33.5,
+      "G": 92.1,
+      "A_G": 0.36373507057546145,
+      "reported_mean_male_effort": 0.28,
+      "reported_mean_A_G": 0.395,
+      "t": 0.366,
+      "n_t_populations": 1,
+      "phase": {}
+    },
+    {
+      "site": "Miyake",
+      "n": 9,
+      "A": 27.3,
+      "G": 69.1,
+      "A_G": 0.39507959479015925,
+      "reported_mean_male_effort": 0.296,
+      "reported_mean_A_G": 0.429,
+      "t": 0.157,
+      "n_t_populations": 1,
+      "phase": {
+        "sunny": {
+          "male": 1.62,
+          "female": 2.72,
+          "male_fraction": 0.3732718894009217
+        },
+        "rainy": {
+          "male": 2.83,
+          "female": 3.02,
+          "male_fraction": 0.4837606837606838
+        },
+        "total": {
+          "male": 2.47,
+          "female": 2.93,
+          "male_fraction": 0.45740740740740743
+        }
+      }
+    },
+    {
+      "site": "Hachijo",
+      "n": 25,
+      "A": 29.2,
+      "G": 71.4,
+      "A_G": 0.4089635854341736,
+      "reported_mean_male_effort": 0.303,
+      "reported_mean_A_G": 0.44,
+      "t": 0.21866666666666668,
+      "n_t_populations": 3,
+      "phase": {
+        "sunny": {
+          "male": 1.82,
+          "female": 2.06,
+          "male_fraction": 0.46907216494845366
+        },
+        "rainy": {
+          "male": 2.69,
+          "female": 3.38,
+          "male_fraction": 0.443163097199341
+        },
+        "total": {
+          "male": 2.22,
+          "female": 2.35,
+          "male_fraction": 0.48577680525164113
+        }
+      }
+    }
+  ],
+  "groups": {
+    "mainland": {
+      "sites": [
+        "Chiba",
+        "Shizuoka"
+      ],
+      "A_geo": 59.85382193310634,
+      "G_geo": 75.51185337415573,
+      "A_G_geo": 0.7926414100384348,
+      "mean_reported_male_effort": 0.4465,
+      "mean_t": 0.7475,
+      "sunny_site_count": 1,
+      "male_sunny": 2.24,
+      "female_sunny": 2.55,
+      "male_sunny_fraction": 0.4676409185803758
+    },
+    "Oshima": {
+      "sites": [
+        "Oshima"
+      ],
+      "A_geo": 49.3,
+      "G_geo": 81.19999999999999,
+      "A_G_geo": 0.6071428571428572,
+      "mean_reported_male_effort": 0.386,
+      "mean_t": 0.6910000000000001,
+      "sunny_site_count": 1,
+      "male_sunny": 1.84,
+      "female_sunny": 2.45,
+      "male_sunny_fraction": 0.4289044289044289
+    },
+    "north": {
+      "sites": [
+        "Toshima",
+        "Niijima"
+      ],
+      "A_geo": 42.748450264307834,
+      "G_geo": 90.63674751446017,
+      "A_G_geo": 0.4716458990045705,
+      "mean_reported_male_effort": 0.33999999999999997,
+      "mean_t": 0.5235000000000001,
+      "sunny_site_count": 2,
+      "male_sunny": 2.8600000000000003,
+      "female_sunny": 2.59,
+      "male_sunny_fraction": 0.5247706422018349
+    },
+    "north_geographic": {
+      "sites": [
+        "Toshima",
+        "Niijima",
+        "Kozushima"
+      ],
+      "A_geo": 39.41200408107465,
+      "G_geo": 91.1218968612538,
+      "A_G_geo": 0.43251957475254377,
+      "mean_reported_male_effort": 0.32,
+      "mean_t": 0.4710000000000001,
+      "sunny_site_count": 2,
+      "male_sunny": 2.8600000000000003,
+      "female_sunny": 2.59,
+      "male_sunny_fraction": 0.5247706422018349
+    },
+    "south": {
+      "sites": [
+        "Miyake",
+        "Hachijo"
+      ],
+      "A_geo": 28.234022030167797,
+      "G_geo": 70.24058655791538,
+      "A_G_geo": 0.4019616494359431,
+      "mean_reported_male_effort": 0.2995,
+      "mean_t": 0.18783333333333335,
+      "sunny_site_count": 2,
+      "male_sunny": 1.7200000000000002,
+      "female_sunny": 2.39,
+      "male_sunny_fraction": 0.41849148418491483
+    }
+  },
+  "contrasts": [
+    {
+      "from": "Oshima",
+      "to": "north",
+      "A_pct": -13.289147536900936,
+      "G_pct": 11.621610239482983,
+      "A_G_pct": -22.317146046306046,
+      "log_A": -0.14259113745026522,
+      "negative_log_G": -0.10994448535202385,
+      "log_ratio": -0.25253562280228914,
+      "reported_male_effort_pp": -4.600000000000004,
+      "male_phase_pct": 55.434782608695656,
+      "female_phase_pct": 5.714285714285694,
+      "male_phase_fraction_pp": 9.586621329740597
+    },
+    {
+      "from": "north",
+      "to": "south",
+      "A_pct": -33.9531097487729,
+      "G_pct": -22.50319160370443,
+      "A_G_pct": -14.77469638041995,
+      "log_A": -0.4148052378658038,
+      "negative_log_G": 0.2549334324600742,
+      "log_ratio": -0.1598718054057295,
+      "reported_male_effort_pp": -4.049999999999998,
+      "male_phase_pct": -39.86013986013987,
+      "female_phase_pct": -7.722007722007717,
+      "male_phase_fraction_pp": -10.627915801692007
+    },
+    {
+      "from": "Oshima",
+      "to": "south",
+      "A_pct": -42.73017843779351,
+      "G_pct": -13.49681458384805,
+      "A_G_pct": -33.79455185760938,
+      "log_A": -0.557396375316069,
+      "negative_log_G": 0.14498894710805046,
+      "log_ratio": -0.41240742820801857,
+      "reported_male_effort_pp": -8.650000000000002,
+      "male_phase_pct": -6.521739130434778,
+      "female_phase_pct": -2.448979591836742,
+      "male_phase_fraction_pp": -1.0412944719514095
+    },
+    {
+      "from": "Oshima",
+      "to": "north_geographic",
+      "A_pct": -20.056786853803953,
+      "G_pct": 12.21908480449978,
+      "A_G_pct": -28.761481805463383,
+      "log_A": -0.22385363903938454,
+      "negative_log_G": -0.11528288893255921,
+      "log_ratio": -0.3391365279719437,
+      "reported_male_effort_pp": -6.6000000000000005,
+      "male_phase_pct": null,
+      "female_phase_pct": null,
+      "male_phase_fraction_pp": null
+    },
+    {
+      "from": "north_geographic",
+      "to": "south",
+      "A_pct": -28.361871748294163,
+      "G_pct": -22.915798532084143,
+      "A_G_pct": -7.06509649513174,
+      "log_A": -0.33354273627668457,
+      "negative_log_G": 0.26027183604060955,
+      "log_ratio": -0.07327090023607484,
+      "reported_male_effort_pp": -2.0500000000000016,
+      "male_phase_pct": null,
+      "female_phase_pct": null,
+      "male_phase_fraction_pp": null
+    },
+    {
+      "from": "mainland",
+      "to": "Oshima",
+      "A_pct": -17.632661695190453,
+      "G_pct": 7.532786405943326,
+      "A_G_pct": -23.402581614627337,
+      "log_A": -0.19398120744790284,
+      "negative_log_G": -0.07262560490241318,
+      "log_ratio": -0.266606812350316,
+      "reported_male_effort_pp": -6.05,
+      "male_phase_pct": null,
+      "female_phase_pct": null,
+      "male_phase_fraction_pp": null
+    }
+  ],
+  "rainy_vs_sunny": [
+    {
+      "site": "Oshima",
+      "male_days_change": 0.8200000000000001,
+      "female_days_change": 0.20999999999999996
+    },
+    {
+      "site": "Niijima",
+      "male_days_change": 0.7999999999999998,
+      "female_days_change": 0.5699999999999998
+    },
+    {
+      "site": "Miyake",
+      "male_days_change": 1.21,
+      "female_days_change": 0.2999999999999998
+    },
+    {
+      "site": "Hachijo",
+      "male_days_change": 0.8699999999999999,
+      "female_days_change": 1.3199999999999998
+    }
+  ],
+  "modern": [
+    {
+      "site": "Oshima",
+      "n": 47,
+      "n_sites": 13,
+      "plant_equal": {
+        "corolla_width_fulleq_mm": 53.08148936170212,
+        "corolla_length_mm": 35.92212765957448,
+        "organ_length_mm": 22.68085106382978
+      },
+      "site_equal": {
+        "corolla_width_fulleq_mm": 52.837032051282044,
+        "corolla_length_mm": 36.25020512820513,
+        "organ_length_mm": 22.810698717948718
+      },
+      "validCounts": {
+        "corolla_width_fulleq_mm": 47,
+        "corolla_length_mm": 47,
+        "organ_length_mm": 47
+      },
+      "reported_rounding_error": {
+        "corolla_width_fulleq_mm": 0.0014893617021201067,
+        "corolla_length_mm": 0.0021276595744765814,
+        "organ_length_mm": 0.0008510638297813955
+      }
+    },
+    {
+      "site": "Toshima",
+      "n": 38,
+      "n_sites": 8,
+      "plant_equal": {
+        "corolla_width_fulleq_mm": 45.44394736842106,
+        "corolla_length_mm": 29.257105263157893,
+        "organ_length_mm": 17.887763157894735
+      },
+      "site_equal": {
+        "corolla_width_fulleq_mm": 46.94289204545454,
+        "corolla_length_mm": 29.817876420454542,
+        "organ_length_mm": 18.659784090909092
+      },
+      "validCounts": {
+        "corolla_width_fulleq_mm": 38,
+        "corolla_length_mm": 38,
+        "organ_length_mm": 38
+      },
+      "reported_rounding_error": {
+        "corolla_width_fulleq_mm": 0.003947368421059139,
+        "corolla_length_mm": 0.002894736842108614,
+        "organ_length_mm": 0.002236842105265424
+      }
+    },
+    {
+      "site": "Niijima",
+      "n": 23,
+      "n_sites": 4,
+      "plant_equal": {
+        "corolla_width_fulleq_mm": 49.92485652173912,
+        "corolla_length_mm": 29.274856521739128,
+        "organ_length_mm": 16.732752173913042
+      },
+      "site_equal": {
+        "corolla_width_fulleq_mm": 46.213237500000005,
+        "corolla_length_mm": 28.248175,
+        "organ_length_mm": 16.5213875
+      },
+      "validCounts": {
+        "corolla_width_fulleq_mm": 23,
+        "corolla_length_mm": 23,
+        "organ_length_mm": 23
+      },
+      "reported_rounding_error": {
+        "corolla_width_fulleq_mm": 0.004856521739121433,
+        "corolla_length_mm": 0.004856521739128539,
+        "organ_length_mm": 0.002752173913041389
+      }
+    },
+    {
+      "site": "Shikinejima",
+      "n": 5,
+      "n_sites": 1,
+      "plant_equal": {
+        "corolla_width_fulleq_mm": 41.908,
+        "corolla_length_mm": 27.924,
+        "organ_length_mm": 16.150000000000002
+      },
+      "site_equal": {
+        "corolla_width_fulleq_mm": 41.908,
+        "corolla_length_mm": 27.924,
+        "organ_length_mm": 16.150000000000002
+      },
+      "validCounts": {
+        "corolla_width_fulleq_mm": 5,
+        "corolla_length_mm": 5,
+        "organ_length_mm": 4
+      },
+      "reported_rounding_error": {
+        "corolla_width_fulleq_mm": 0.001999999999995339,
+        "corolla_length_mm": 0.003999999999997783,
+        "organ_length_mm": 3.552713678800501e-15
+      }
+    },
+    {
+      "site": "Kozushima",
+      "n": 12,
+      "n_sites": 2,
+      "plant_equal": {
+        "corolla_width_fulleq_mm": 34.70458333333333,
+        "corolla_length_mm": 22.875833333333333,
+        "organ_length_mm": 14.070275
+      },
+      "site_equal": {
+        "corolla_width_fulleq_mm": 36.054071428571426,
+        "corolla_length_mm": 23.52857142857143,
+        "organ_length_mm": 14.321615714285713
+      },
+      "validCounts": {
+        "corolla_width_fulleq_mm": 12,
+        "corolla_length_mm": 12,
+        "organ_length_mm": 12
+      },
+      "reported_rounding_error": {
+        "corolla_width_fulleq_mm": 0.004583333333329165,
+        "corolla_length_mm": 0.00416666666666643,
+        "organ_length_mm": 0.00027500000000024727
+      }
+    }
+  ],
+  "shared_region_contrasts": [
+    {
+      "site": "Toshima",
+      "width_pct_plant_equal": -14.388334022126159,
+      "width_pct_site_equal": -11.155320003793602,
+      "historical_A_G_pct": -17.000066019673852,
+      "historical_sunny_male_phase_pct": 61.95652173913042
+    },
+    {
+      "site": "Niijima",
+      "width_pct_plant_equal": -5.946767654640228,
+      "width_pct_site_equal": -12.536272939882732,
+      "historical_A_G_pct": -27.293607247671293,
+      "historical_sunny_male_phase_pct": 48.91304347826087
+    },
+    {
+      "site": "Kozushima",
+      "width_pct_plant_equal": -34.62017786115018,
+      "width_pct_site_equal": -31.76363238272274,
+      "historical_A_G_pct": -40.09069425815929,
+      "historical_sunny_male_phase_pct": null
+    }
+  ],
+  "ranks": {
+    "plant_equal": {
+      "width_vs_A_G": {
+        "n_regions": 4,
+        "concordant": 5,
+        "discordant": 1,
+        "tied": 0
+      },
+      "width_vs_sunny_male_duration": {
+        "n_regions": 3,
+        "concordant": 0,
+        "discordant": 3,
+        "tied": 0
+      }
+    },
+    "site_equal": {
+      "width_vs_A_G": {
+        "n_regions": 4,
+        "concordant": 6,
+        "discordant": 0,
+        "tied": 0
+      },
+      "width_vs_sunny_male_duration": {
+        "n_regions": 3,
+        "concordant": 1,
+        "discordant": 2,
+        "tied": 0
+      }
+    }
+  },
+  "checks": {
+    "historical_regions": 8,
+    "phase_sunny_regions": 6,
+    "modern_plants": 125,
+    "shared_regions": 4,
+    "log_decompositions": 6,
+    "maximum_modern_mean_rounding_error": 0.004856521739128539
+  },
+  "scope": "post hoc, region-level historical and contemporary unpaired summaries; not paternity, SI causation, genomic Ne, or Fst",
+  "sources": [
+    [
+      "allocation",
+      "izu-core",
+      "legacy/pre-model3/data/two_breakpoint_evidence/inoue1990_sex_allocation.csv",
+      "2d9ee7892bd0b3011fb03ed2b6366a98e8a7cf88"
+    ],
+    [
+      "phase",
+      "izu-core",
+      "legacy/pre-model3/data/two_breakpoint_evidence/inoue1990_dichogamy.csv",
+      "322d6f68f8cffec5f1308c7c21eebb75f38f518f"
+    ],
+    [
+      "t",
+      "izu-core",
+      "legacy/pre-model3/data/two_breakpoint_evidence/inoue1990_outcrossing.csv",
+      "4a78f19255165d456096d647515a492a25e9249c"
+    ],
+    [
+      "plants",
+      "shimahotarubukuro",
+      "results_shimask_all/plant_means.csv",
+      "4d40b0406a62280f97cfbd0fbc37d601402fc708"
+    ],
+    [
+      "stats",
+      "shimahotarubukuro",
+      "results_shimask_all/island_analysis_stats.csv",
+      "a689de9c7cf52ecfb468996281931d2dd504831f"
+    ]
+  ],
+  "protocol_commit": "7a4899246bff81287ed770b0cec81b3c2b241625",
+  "code_commit": "fc7c46c722314533b90478f48244ef67fce901e3",
+  "execution": "Direct JavaScript, source blob SHAs checked; same calculation as repaired standalone Node script, no Actions run claimed"
+}
