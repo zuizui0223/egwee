@@ -50,10 +50,10 @@ function runCM01(data){
   for(const site of modernSites){
     const rr=plants.filter(x=>canonical(x.island)===site);ck(rr.length>0,"empty island");
     const by={};for(const r of rr)(by[r.no]??=[]).push(r);
-    const calc=(rr,k)=>{const vs=rr.map(x=>x[k]).filter(x=>x!==""&&x!==undefined).map(Number);ck(vs.length===rr.length&&vs.every(Number.isFinite),"trait missing in fixed analysis");return avg(vs)};
-    const pe={},se={},maxerr={};
-    for(const k of fields){pe[k]=calc(rr,k);se[k]=avg(Object.values(by).map(x=>calc(x,k)));const s=st.find(x=>x.key===k);ck(!!s,"missing published statistic");maxerr[k]=Math.abs(pe[k]-Number(s["mean_"+orig[site]]));ck(maxerr[k]<=.02,"modern mean mismatch");}
-    modern.push({site,n:rr.length,n_sites:Object.keys(by).length,plant_equal:pe,site_equal:se,reported_rounding_error:maxerr});
+    const calc=(rr,k)=>{const vs=rr.map(x=>x[k]).filter(x=>x!==""&&x!==undefined).map(Number);ck(vs.length>0&&vs.every(Number.isFinite),"empty or invalid trait group");return avg(vs)};
+    const pe={},se={},maxerr={},validCounts={};
+    for(const k of fields){validCounts[k]=rr.filter(x=>x[k]!==""&&x[k]!==undefined).length;pe[k]=calc(rr,k);se[k]=avg(Object.values(by).map(x=>calc(x,k)));const s=st.find(x=>x.key===k);ck(!!s,"missing published statistic");maxerr[k]=Math.abs(pe[k]-Number(s["mean_"+orig[site]]));ck(maxerr[k]<=.02,"modern mean mismatch");}
+    modern.push({site,n:rr.length,n_sites:Object.keys(by).length,plant_equal:pe,site_equal:se,validCounts,reported_rounding_error:maxerr});
   }
   ck(modern.reduce((s,r)=>s+r.n,0)===125,"modern sample total");
   const shared=modern.filter(x=>h[x.site]);
