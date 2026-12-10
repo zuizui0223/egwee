@@ -1,0 +1,16 @@
+name: PC03 original source weighting schema gate
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/pc03-weight-source-gate.yml]
+  workflow_dispatch:
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/pc03_weight_source_gate.py
