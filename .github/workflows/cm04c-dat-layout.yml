@@ -1,0 +1,22 @@
+name: CM04C author MLTET input layout
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/cm04c-dat-layout.yml]
+  workflow_dispatch:
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl==3.1.5
+      - run: python research/qpf_independent_2026/cm04c_dat_layout.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cm04c-dat-layout
+          path: cm04c_dat_layout.json
+          retention-days: 14
