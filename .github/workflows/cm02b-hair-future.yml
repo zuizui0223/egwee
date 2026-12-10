@@ -1,0 +1,27 @@
+name: CM02B future pollen-hair structure prediction
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/cm02b-hair-future.yml, research/qpf_independent_2026/cm02b_hair_future.py]
+  workflow_dispatch:
+jobs:
+  original-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl==3.1.5
+      - run: python research/qpf_independent_2026/cm02b_hair_future.py --self-test
+      - run: python research/qpf_independent_2026/cm02b_hair_future.py --output cm02b_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cm02b-aggregate-only
+          path: cm02b_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14
