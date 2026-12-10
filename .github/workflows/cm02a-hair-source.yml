@@ -2,7 +2,7 @@ name: CM02A independent Campanula hair dynamics source gate
 on:
   push:
     branches: [analysis/parental-contribution-20261210]
-    paths: [.github/workflows/cm02a-hair-source.yml]
+    paths: [.github/workflows/cm02a-hair-source.yml, research/qpf_independent_2026/cm02a_hair_source.py]
   workflow_dispatch:
 jobs:
   schema:
