@@ -1,0 +1,31 @@
+name: PC01 sampled paternal contribution audit
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths:
+      - research/qpf_independent_2026/pc01_parental_contribution.py
+      - research/qpf_independent_2026/PC01_PARENTAL_CONTRIBUTION_FREEZE_20261210.md
+      - .github/workflows/pc01-parental-contribution.yml
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify exact concentration and null identities
+        run: python research/qpf_independent_2026/pc01_parental_contribution.py --self-test
+      - name: Compute original-source aggregate only
+        run: python research/qpf_independent_2026/pc01_parental_contribution.py --output pc01_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pc01-aggregate-only
+          path: pc01_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14

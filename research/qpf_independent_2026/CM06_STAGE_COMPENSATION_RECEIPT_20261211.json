@@ -1,0 +1,644 @@
+{
+  "actual_Ne_or_selfing_estimated": false,
+  "actual_population_growth_or_seed_compensation_observed": false,
+  "author_reproduction_status": "REPRODUCTION_PASS",
+  "between_germination_nonpositive_to_late_positive": 7,
+  "between_germination_to_cumulative_sign_reversal": 8,
+  "between_log_ratio_contributions": {
+    "flowers": 0.8823926533744146,
+    "germination": -0.05468591437880875,
+    "survival": 0.17229326100439404
+  },
+  "between_vs_within": {
+    "flowers": {
+      "cumulative": {
+        "SD": 0.20684612326016488,
+        "arithmetic_mean_percentile_95": [
+          1.0330364051546803,
+          1.193089080088855
+        ],
+        "equal_state_arithmetic_mean": 1.1423675056664815,
+        "equal_state_arithmetic_mean_percentile_95": [
+          1.05198654091157,
+          1.2333713578120633
+        ],
+        "equal_state_geometric_mean": 1.1239516908871807,
+        "equal_state_geometric_mean_percentile_95": [
+          1.035446646504487,
+          1.2173670815138085
+        ],
+        "geometric_mean": 1.0913873703758772,
+        "geometric_mean_percentile_95": [
+          1.0171798076359095,
+          1.1746097208228345
+        ],
+        "mean": 1.1097596542123425,
+        "mean_log_percentile_95": [
+          0.017033903440668574,
+          0.16093593993006095
+        ],
+        "mean_log_ratio": 0.08744970375496965,
+        "median": 1.1086988120149428,
+        "n_above_one": 16,
+        "n_below_one": 8,
+        "n_equal_one": 0,
+        "range": [
+          0.7787079670486523,
+          1.5342983865821578
+        ]
+      },
+      "stage": {
+        "SD": 0.20457363740840517,
+        "equal_state_geometric_mean": 1.0983601162982084,
+        "equal_state_geometric_mean_percentile_95": [
+          1.0166787296186064,
+          1.197220255103542
+        ],
+        "geometric_mean": 1.0802202722566354,
+        "geometric_mean_percentile_95": [
+          1.0122703197712357,
+          1.1595833291188453
+        ],
+        "mean": 1.0967211616377246,
+        "mean_log_percentile_95": [
+          0.012195649595028644,
+          0.14806074155536905
+        ],
+        "mean_log_ratio": 0.07716497613315418,
+        "median": 1.0950877775636054,
+        "n_above_one": 15,
+        "n_below_one": 9,
+        "n_equal_one": 0,
+        "range": [
+          0.8341867185172949,
+          1.6502633193473195
+        ]
+      }
+    },
+    "germination": {
+      "cumulative": {
+        "SD": 0.039011201990715935,
+        "arithmetic_mean_percentile_95": [
+          0.9808415723258082,
+          1.0109889251421558
+        ],
+        "equal_state_arithmetic_mean": 0.9973666635773752,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.9810333640682715,
+          1.0126674833398288
+        ],
+        "equal_state_geometric_mean": 0.9966978211390456,
+        "equal_state_geometric_mean_percentile_95": [
+          0.9802493190937774,
+          1.0120146513648447
+        ],
+        "geometric_mean": 0.9952291498201933,
+        "geometric_mean_percentile_95": [
+          0.9802417047926534,
+          1.0103011032924307
+        ],
+        "mean": 0.9959627153286276,
+        "mean_log_percentile_95": [
+          -0.01995610018403444,
+          0.010248408495326818
+        ],
+        "mean_log_ratio": -0.00478226701199646,
+        "median": 0.9948582691511028,
+        "n_above_one": 10,
+        "n_below_one": 13,
+        "n_equal_one": 1,
+        "range": [
+          0.9207317052944676,
+          1.0710784229181256
+        ]
+      },
+      "stage": {
+        "SD": 0.039011201990715935,
+        "equal_state_geometric_mean": 0.9966978211390456,
+        "equal_state_geometric_mean_percentile_95": [
+          0.9802493190937774,
+          1.0120146513648447
+        ],
+        "geometric_mean": 0.9952291498201933,
+        "geometric_mean_percentile_95": [
+          0.9802417047926534,
+          1.0103011032924307
+        ],
+        "mean": 0.9959627153286276,
+        "mean_log_percentile_95": [
+          -0.01995610018403444,
+          0.010248408495326818
+        ],
+        "mean_log_ratio": -0.00478226701199646,
+        "median": 0.9948582691511028,
+        "n_above_one": 10,
+        "n_below_one": 13,
+        "n_equal_one": 1,
+        "range": [
+          0.9207317052944676,
+          1.0710784229181256
+        ]
+      }
+    },
+    "survival": {
+      "cumulative": {
+        "SD": 0.15022346266392014,
+        "arithmetic_mean_percentile_95": [
+          0.9663498459365116,
+          1.0834025131636502
+        ],
+        "equal_state_arithmetic_mean": 1.033041709912234,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.968984261315357,
+          1.0977633088819996
+        ],
+        "equal_state_geometric_mean": 1.0232998032332268,
+        "equal_state_geometric_mean_percentile_95": [
+          0.9606690103200771,
+          1.0883534735250804
+        ],
+        "geometric_mean": 1.0103377972123342,
+        "geometric_mean_percentile_95": [
+          0.9579871727922841,
+          1.070938196573169
+        ],
+        "mean": 1.0204431357849315,
+        "mean_log_percentile_95": [
+          -0.04292089067055849,
+          0.06853508351965223
+        ],
+        "mean_log_ratio": 0.010284727621815471,
+        "median": 1.0182912795737247,
+        "n_above_one": 14,
+        "n_below_one": 10,
+        "n_equal_one": 0,
+        "range": [
+          0.7920398510144372,
+          1.477941183055796
+        ]
+      },
+      "stage": {
+        "SD": 0.1398288037940595,
+        "equal_state_geometric_mean": 1.0266901176364365,
+        "equal_state_geometric_mean_percentile_95": [
+          0.9766261075697745,
+          1.0790637948226711
+        ],
+        "geometric_mean": 1.0151810740218679,
+        "geometric_mean_percentile_95": [
+          0.9693984711861156,
+          1.0714329243292484
+        ],
+        "mean": 1.023474601491927,
+        "mean_log_percentile_95": [
+          -0.03107953264440171,
+          0.06899693418599726
+        ],
+        "mean_log_ratio": 0.015066994633811923,
+        "median": 1,
+        "n_above_one": 11,
+        "n_below_one": 7,
+        "n_equal_one": 6,
+        "range": [
+          0.844444463209877,
+          1.5000000000000002
+        ]
+      }
+    }
+  },
+  "compensation_factors": {
+    "flowers": {
+      "SD": 0.32233848936301396,
+      "count_above_1_2": 17,
+      "equal_state_geometric_mean": 1.343026051791299,
+      "equal_state_geometric_mean_percentile_95": [
+        1.2594177107278042,
+        1.4319170398342278
+      ],
+      "geometric_mean": 1.3647568829810974,
+      "geometric_mean_percentile_95": [
+        1.2740256254225928,
+        1.4811851406880023
+      ],
+      "mean": 1.3922959429618886,
+      "mean_log_percentile_95": [
+        0.2421816710941471,
+        0.39284253806533304
+      ],
+      "mean_log_ratio": 0.3109763050677062,
+      "median": 1.307536282966529,
+      "n_above_one": 24,
+      "n_below_one": 0,
+      "n_equal_one": 0,
+      "range": [
+        1.0305817760993898,
+        2.6434006068495868
+      ]
+    },
+    "germination": {
+      "SD": 0.04895000567608445,
+      "count_above_1_2": 0,
+      "equal_state_geometric_mean": 1.0489821922272138,
+      "equal_state_geometric_mean_percentile_95": [
+        1.0304794816527185,
+        1.0675534397417317
+      ],
+      "geometric_mean": 1.052415026249586,
+      "geometric_mean_percentile_95": [
+        1.033596740631042,
+        1.0712335606665788
+      ],
+      "mean": 1.0535250225951411,
+      "mean_log_percentile_95": [
+        0.03304470062698886,
+        0.06881084487658663
+      ],
+      "mean_log_ratio": 0.05108754816035366,
+      "median": 1.0668212042194742,
+      "n_above_one": 20,
+      "n_below_one": 4,
+      "n_equal_one": 0,
+      "range": [
+        0.9553072625698324,
+        1.127551020763484
+      ]
+    },
+    "seeds": {
+      "SD": 0.49593467551359566,
+      "count_above_1_2": 24,
+      "equal_state_geometric_mean": 1.7740332804679428,
+      "equal_state_geometric_mean_percentile_95": [
+        1.6054369688738606,
+        1.9490303997904534
+      ],
+      "geometric_mean": 1.8129452325629691,
+      "geometric_mean_percentile_95": [
+        1.6535473034441897,
+        2.003981573683602
+      ],
+      "mean": 1.8681978877488095,
+      "mean_log_percentile_95": [
+        0.5029228611007763,
+        0.6951359884116846
+      ],
+      "mean_log_ratio": 0.5949527231327472,
+      "median": 1.8011659806989078,
+      "n_above_one": 24,
+      "n_below_one": 0,
+      "n_equal_one": 0,
+      "range": [
+        1.2228006929174968,
+        3.4020096567442906
+      ]
+    },
+    "survival": {
+      "SD": 0.23524496509777035,
+      "count_above_1_2": 12,
+      "equal_state_geometric_mean": 1.2268228585409244,
+      "equal_state_geometric_mean_percentile_95": [
+        1.1467417133788824,
+        1.313901189928566
+      ],
+      "geometric_mean": 1.2458772489895338,
+      "geometric_mean_percentile_95": [
+        1.1736212334868321,
+        1.3340735018345116
+      ],
+      "mean": 1.2635159199626684,
+      "mean_log_percentile_95": [
+        0.16009404029274069,
+        0.28823704480201784
+      ],
+      "mean_log_ratio": 0.2198398994524715,
+      "median": 1.1965569875552329,
+      "n_above_one": 23,
+      "n_below_one": 1,
+      "n_equal_one": 0,
+      "range": [
+        0.988292064932382,
+        2.094023481326795
+      ]
+    }
+  },
+  "diagnostic_correlations": {
+    "log_BW_flowers_distance": 0.7467372977316526,
+    "log_T4_autonomy": -0.03950820583674847,
+    "log_T4_distance": -0.12292784416735075,
+    "log_T4_thetaW": 0.17486577513250728,
+    "log_cumulative_BW_distance": 0.46040559474500137
+  },
+  "early_le_1_2_late_gt_1_2_count": 24,
+  "early_no_cost_late_cost_count": 4,
+  "final_factor_gt_2_count": 8,
+  "later_stage_extra_factor": {
+    "SD": 0.4696340588314965,
+    "equal_state_geometric_mean": 1.691194849267451,
+    "equal_state_geometric_mean_percentile_95": [
+      1.5375867129612322,
+      1.8528213519957535
+    ],
+    "frozen_support_gate": true,
+    "geometric_mean": 1.7226523637006865,
+    "geometric_mean_percentile_95": [
+      1.5684638592397326,
+      1.904559763695477
+    ],
+    "mean": 1.7754517487172827,
+    "mean_log_percentile_95": [
+      0.45009670677633296,
+      0.6442508866990823
+    ],
+    "mean_log_ratio": 0.5438651749723935,
+    "median": 1.642224277163514,
+    "n_above_one": 24,
+    "n_below_one": 0,
+    "n_equal_one": 0,
+    "range": [
+      1.1810465147275453,
+      3.129745172031664
+    ]
+  },
+  "new_effect_computed": true,
+  "populations": 24,
+  "raw_rows_or_population_ids_exported": false,
+  "reproduced_I_mean": 0.43314041122812313,
+  "reproduced_L_mean": 0.10975965421234245,
+  "reproduced_original_R2": 0.5242335399382776,
+  "self_log_deficit_contributions": {
+    "flowers": 0.15318260102307332,
+    "germination": 0.08586824830610094,
+    "seeds": 0.47730921638571866,
+    "survival": 0.283639934285107
+  },
+  "self_vs_within": {
+    "flowers": {
+      "cumulative": {
+        "SD": 0.1254669942412405,
+        "arithmetic_mean_percentile_95": [
+          0.6937690391092606,
+          0.7924083018210009
+        ],
+        "equal_state_arithmetic_mean": 0.7556873315127438,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.7134439979055741,
+          0.8024550659797188
+        ],
+        "equal_state_geometric_mean": 0.7445871944674652,
+        "equal_state_geometric_mean_percentile_95": [
+          0.6983644807493662,
+          0.7940177365157988
+        ],
+        "geometric_mean": 0.7327312376807047,
+        "geometric_mean_percentile_95": [
+          0.6751350472875427,
+          0.784913568491451
+        ],
+        "mean": 0.7446717462791537,
+        "mean_log_percentile_95": [
+          -0.392842538065333,
+          -0.2421816710941471
+        ],
+        "mean_log_ratio": -0.3109763050677061,
+        "median": 0.7649763240289087,
+        "n_above_one": 0,
+        "n_below_one": 24,
+        "n_equal_one": 0,
+        "range": [
+          0.3783005865281249,
+          0.9703257162035819
+        ]
+      },
+      "stage": {
+        "SD": 0.11769581311823749,
+        "equal_state_geometric_mean": 0.913476590349543,
+        "equal_state_geometric_mean_percentile_95": [
+          0.8756936274587024,
+          0.9533008930586846
+        ],
+        "geometric_mean": 0.9128931786503326,
+        "geometric_mean_percentile_95": [
+          0.8630405964576663,
+          0.9599249337789076
+        ],
+        "mean": 0.9203821222419541,
+        "mean_log_percentile_95": [
+          -0.14729354791858687,
+          -0.0409001915578683
+        ],
+        "mean_log_ratio": -0.09113640561523462,
+        "median": 0.929527710190764,
+        "n_above_one": 5,
+        "n_below_one": 19,
+        "n_equal_one": 0,
+        "range": [
+          0.6192337748385082,
+          1.2106194724548516
+        ]
+      }
+    },
+    "germination": {
+      "cumulative": {
+        "SD": 0.0454744411016772,
+        "arithmetic_mean_percentile_95": [
+          0.9342710116078714,
+          0.9686888029397057
+        ],
+        "equal_state_arithmetic_mean": 0.9542496408858304,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.9373210404562635,
+          0.9713474490797027
+        ],
+        "equal_state_geometric_mean": 0.9533050297801395,
+        "equal_state_geometric_mean_percentile_95": [
+          0.93672125700979,
+          0.9704220392590114
+        ],
+        "geometric_mean": 0.9501954790246834,
+        "geometric_mean_percentile_95": [
+          0.9335032402996659,
+          0.9674953109754098
+        ],
+        "mean": 0.9512169072495749,
+        "mean_log_percentile_95": [
+          -0.0688108448765866,
+          -0.03304470062698886
+        ],
+        "mean_log_ratio": -0.05108754816035366,
+        "median": 0.9373648438526774,
+        "n_above_one": 4,
+        "n_below_one": 20,
+        "n_equal_one": 0,
+        "range": [
+          0.8868778277748203,
+          1.0467836257309941
+        ]
+      },
+      "stage": {
+        "SD": 0.0454744411016772,
+        "equal_state_geometric_mean": 0.9533050297801395,
+        "equal_state_geometric_mean_percentile_95": [
+          0.93672125700979,
+          0.9704220392590114
+        ],
+        "geometric_mean": 0.9501954790246834,
+        "geometric_mean_percentile_95": [
+          0.9335032402996659,
+          0.9674953109754098
+        ],
+        "mean": 0.9512169072495749,
+        "mean_log_percentile_95": [
+          -0.0688108448765866,
+          -0.03304470062698886
+        ],
+        "mean_log_ratio": -0.05108754816035366,
+        "median": 0.9373648438526774,
+        "n_above_one": 4,
+        "n_below_one": 20,
+        "n_equal_one": 0,
+        "range": [
+          0.8868778277748203,
+          1.0467836257309941
+        ]
+      }
+    },
+    "seeds": {
+      "cumulative": {
+        "SD": 0.13035406394357565,
+        "arithmetic_mean_percentile_95": [
+          0.5156991317966253,
+          0.6177026860525362
+        ],
+        "equal_state_arithmetic_mean": 0.5800986317774169,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.527369643752418,
+          0.638647769387884
+        ],
+        "equal_state_geometric_mean": 0.56368728310228,
+        "equal_state_geometric_mean_percentile_95": [
+          0.5130756298657595,
+          0.6228833765435546
+        ],
+        "geometric_mean": 0.551588642634447,
+        "geometric_mean_percentile_95": [
+          0.4990065842580869,
+          0.6047604431497607
+        ],
+        "mean": 0.5668595887718768,
+        "mean_log_percentile_95": [
+          -0.6951359884116846,
+          -0.5029228611007763
+        ],
+        "mean_log_ratio": -0.5949527231327472,
+        "median": 0.555202632656282,
+        "n_above_one": 0,
+        "n_below_one": 24,
+        "n_equal_one": 0,
+        "range": [
+          0.29394390401495685,
+          0.8177947606605345
+        ]
+      },
+      "stage": {
+        "SD": 0.11316666606911531,
+        "equal_state_geometric_mean": 0.7570467062698194,
+        "equal_state_geometric_mean_percentile_95": [
+          0.7055376637248773,
+          0.8078866977055942
+        ],
+        "geometric_mean": 0.7527843966095623,
+        "geometric_mean_percentile_95": [
+          0.7059983509539921,
+          0.7982692963484883
+        ],
+        "mean": 0.7613234759122132,
+        "mean_log_percentile_95": [
+          -0.34814237725084085,
+          -0.22530927436467912
+        ],
+        "mean_log_ratio": -0.283976418065041,
+        "median": 0.7531474820869306,
+        "n_above_one": 0,
+        "n_below_one": 24,
+        "n_equal_one": 0,
+        "range": [
+          0.5058038773416652,
+          0.956369982547993
+        ]
+      }
+    },
+    "survival": {
+      "cumulative": {
+        "SD": 0.12154061261516053,
+        "arithmetic_mean_percentile_95": [
+          0.7632328226828017,
+          0.8580563038270643
+        ],
+        "equal_state_arithmetic_mean": 0.8251563913943099,
+        "equal_state_arithmetic_mean_percentile_95": [
+          0.7729639291711934,
+          0.8787301781147273
+        ],
+        "equal_state_geometric_mean": 0.8151136026184843,
+        "equal_state_geometric_mean_percentile_95": [
+          0.7610922401663764,
+          0.8720359504962046
+        ],
+        "geometric_mean": 0.8026472919471384,
+        "geometric_mean_percentile_95": [
+          0.7495838862138253,
+          0.8520636568827212
+        ],
+        "mean": 0.812460975651476,
+        "mean_log_percentile_95": [
+          -0.28823704480201784,
+          -0.16009404029274063
+        ],
+        "mean_log_ratio": -0.2198398994524715,
+        "median": 0.8357920995007915,
+        "n_above_one": 1,
+        "n_below_one": 23,
+        "n_equal_one": 0,
+        "range": [
+          0.4775495637548389,
+          1.0118466346974253
+        ]
+      },
+      "stage": {
+        "SD": 0.11813822919114059,
+        "equal_state_geometric_mean": 0.8550396537889595,
+        "equal_state_geometric_mean_percentile_95": [
+          0.7991610739123123,
+          0.9094866651915318
+        ],
+        "geometric_mean": 0.8447180708237066,
+        "geometric_mean_percentile_95": [
+          0.7931553040932888,
+          0.8932047832243881
+        ],
+        "mean": 0.8534676773667059,
+        "mean_log_percentile_95": [
+          -0.2317362327727543,
+          -0.1129394038755378
+        ],
+        "mean_log_ratio": -0.16875235129211785,
+        "median": 0.8932133157894737,
+        "n_above_one": 1,
+        "n_below_one": 23,
+        "n_equal_one": 0,
+        "range": [
+          0.5384614980769251,
+          1.0476189977324286
+        ]
+      }
+    }
+  },
+  "source_SHA256": "b9ade95917ae9f17380bbb23152c13a5f053e002e0046eb51514565912f5e806",
+  "states": 14,
+  "status": "CM06_ORIGINAL_SOURCE_COMPLETE",
+  "run_id": 48648378524,
+  "job_id": 149516709950,
+  "head": "4f7fa8bc92449c8b13b91531f2b271a3833a8c13",
+  "artifact_id": 16455458987,
+  "artifact_sha256": "1095dc38e1f5b8dbd3692db5fa73c1222af8e24134de65e07290dc62cfbca8b7",
+  "protocol_commit": "dab0333caf88b69f95b25beceeded4163ac185e2"
+}

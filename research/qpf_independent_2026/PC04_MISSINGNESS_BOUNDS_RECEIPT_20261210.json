@@ -1,0 +1,111 @@
+{
+  "PC03_status_unchanged": "PC03_COVERAGE_STOP",
+  "actual_Ne_or_recruited_cohort_measured": false,
+  "adults": 160,
+  "all_certificates_met": true,
+  "assigned_offspring": 1099,
+  "complete_sessions": 12,
+  "confidence_intervals": false,
+  "diagnostics": {
+    "missing_viable_weight": 2,
+    "positive_weight_no_assignment": 2,
+    "structural_zero_viable_weight": 23
+  },
+  "directions_missingness_only": {
+    "combined_D": "negative",
+    "founder_sharing_independent_draws": "positive",
+    "hypothetical_repeated_law_Ne": "negative",
+    "selfing": "positive"
+  },
+  "group_counts": {
+    "high": 4,
+    "low": 6,
+    "medium": 6
+  },
+  "group_mean_missingness_bounds": {
+    "high": {
+      "combined_D": [
+        5.816649488282115,
+        5.828993871218881
+      ],
+      "founder_sharing_independent_draws": [
+        0.09064789307651773,
+        0.09083218399715615
+      ],
+      "hypothetical_repeated_law_Ne": [
+        5.610130041180739,
+        5.625252440932903
+      ],
+      "selfing": [
+        0.26273080238027324,
+        0.26407089576013815
+      ]
+    },
+    "low": {
+      "combined_D": [
+        5.443118640587861,
+        5.5436888866112275
+      ],
+      "founder_sharing_independent_draws": [
+        0.1014524446181866,
+        0.1044346243189527
+      ],
+      "hypothetical_repeated_law_Ne": [
+        4.913259118941633,
+        5.0242933927889455
+      ],
+      "selfing": [
+        0.3875262349103756,
+        0.4021461179846446
+      ]
+    },
+    "medium": {
+      "combined_D": [
+        5.044781446367011,
+        5.05444926886392
+      ],
+      "founder_sharing_independent_draws": [
+        0.10705722701708141,
+        0.107305015424032
+      ],
+      "hypothetical_repeated_law_Ne": [
+        4.381285378066924,
+        4.3908520504231054
+      ],
+      "selfing": [
+        0.47794945167517233,
+        0.47927983401200214
+      ]
+    }
+  },
+  "low_minus_high_missingness_bounds": {
+    "combined_D": [
+      -0.3858752306310196,
+      -0.27296060167088765
+    ],
+    "founder_sharing_independent_draws": [
+      0.010620260621030456,
+      0.013786731242434971
+    ],
+    "hypothetical_repeated_law_Ne": [
+      -0.7119933219912706,
+      -0.5858366483917932
+    ],
+    "selfing": [
+      0.12345533915023743,
+      0.13941531560437137
+    ]
+  },
+  "max_certificate_gap": 1.000000082740371e-10,
+  "max_vertices": 11,
+  "paternity_sampling_uncertainty_included": false,
+  "sessions": 16,
+  "source_rows_or_ids_exported": false,
+  "status": "PC04_MISSINGNESS_BOUNDS_COMPLETE",
+  "run_id": 48483520662,
+  "job_id": 148936686147,
+  "head": "a15faa30f81deac144291ceb48b0c42dd6633f36",
+  "artifact_id": 16371201664,
+  "artifact_sha256": "8249de96b9df692afc1eb5759d90560db37194ddd72868ee5c739fea9bdfd520",
+  "protocol_commit": "bd2c7d1abb43b65e70122391833b3cb9816d7ca2"
+}

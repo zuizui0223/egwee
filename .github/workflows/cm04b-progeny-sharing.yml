@@ -1,0 +1,27 @@
+name: CM04B tetraploid progeny allele sharing
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/cm04b-progeny-sharing.yml, research/qpf_independent_2026/cm04b_progeny_sharing.py]
+  workflow_dispatch:
+jobs:
+  original-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl==3.1.5
+      - run: python research/qpf_independent_2026/cm04b_progeny_sharing.py --self-test
+      - run: python research/qpf_independent_2026/cm04b_progeny_sharing.py --output cm04b_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cm04b-aggregate-only
+          path: cm04b_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14

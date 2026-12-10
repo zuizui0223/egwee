@@ -1,0 +1,26 @@
+name: PC03 weighted genetic contribution
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/pc03-weighted-contribution.yml, research/qpf_independent_2026/pc03_weighted_contribution.py]
+  workflow_dispatch:
+jobs:
+  original-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/pc03_weighted_contribution.py --self-test
+      - run: python research/qpf_independent_2026/pc03_weighted_contribution.py --output pc03_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pc03-aggregate-only
+          path: pc03_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14

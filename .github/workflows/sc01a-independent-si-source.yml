@@ -1,0 +1,23 @@
+name: SC01A independent SI SC source gate
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/sc01a-independent-si-source.yml]
+  workflow_dispatch:
+jobs:
+  source-schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/sc01a_independent_si_source.py --output sc01a_schema.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sc01a-schema-only
+          path: sc01a_schema.json
+          retention-days: 14

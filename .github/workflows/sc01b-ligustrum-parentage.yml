@@ -1,0 +1,26 @@
+name: SC01B independent Ligustrum parentage concentration
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/sc01b-ligustrum-parentage.yml]
+  workflow_dispatch:
+jobs:
+  original-published-table:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/sc01b_ligustrum_parentage_bounds.py --self-test
+      - run: python research/qpf_independent_2026/sc01b_ligustrum_parentage_bounds.py --output sc01b_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sc01b-aggregate-only
+          path: sc01b_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14

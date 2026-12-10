@@ -1,0 +1,28 @@
+name: PC02 sampled founder-copy sharing
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths:
+      - research/qpf_independent_2026/pc02_founder_copy_sharing.py
+      - .github/workflows/pc02-founder-copy-sharing.yml
+  workflow_dispatch:
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/pc02_founder_copy_sharing.py --self-test
+      - run: python research/qpf_independent_2026/pc02_founder_copy_sharing.py --output pc02_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pc02-aggregate-only
+          path: pc02_aggregate.json
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,22 @@
+name: SC01C Ligustrum relaxed sample bounds
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/sc01c-ligustrum-relaxed-bounds.yml]
+  workflow_dispatch:
+jobs:
+  source-bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/sc01c_relaxed_sample_bounds.py --output sc01c_aggregate.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sc01c-aggregate-only
+          path: sc01c_aggregate.json
+          retention-days: 14

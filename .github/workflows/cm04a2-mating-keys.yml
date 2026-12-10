@@ -1,0 +1,24 @@
+name: CM04A2 published mating key diagnostic
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/cm04a2-mating-keys.yml]
+  workflow_dispatch:
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl==3.1.5
+      - run: python research/qpf_independent_2026/cm04a2_mating_keys.py --output cm04a2_schema.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cm04a2-schema-only
+          path: cm04a2_schema.json
+          retention-days: 14
