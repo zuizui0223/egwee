@@ -1,0 +1,111 @@
+{
+  "SC01B_status_unchanged": "SOURCE_OR_SCHEMA_STOP",
+  "actual_Ne_estimated": false,
+  "confidence_intervals": false,
+  "published_1209_sample_top_sire_upper_D": {
+    "arbitrary_donors": 14.730975056689342,
+    "candidate_123": 13.81863006972816,
+    "known_count": 315,
+    "min_share": 0.26054590570719605
+  },
+  "raw_rows_or_genotype_ids_exported": false,
+  "status": "SC01C_RELAXED_SAMPLE_BOUNDS_COMPLETE",
+  "tables": {
+    "80": {
+      "GA_named_SC_sire_share_bounds_all_assigned": [
+        0.15822784810126583,
+        0.29430379746835444
+      ],
+      "GB_named_SC_sire_share_bounds_all_assigned": [
+        0.32425742574257427,
+        0.5321782178217822
+      ],
+      "SI_all_named_SC_sire_share_bounds_all_assigned": [
+        0.2513888888888889,
+        0.42777777777777776
+      ],
+      "equal_mother": {
+        "combined_D_relaxed_bounds": [
+          7.2857605728203785,
+          10.78317336148082
+        ],
+        "named_SC_paternal_share_lower": 0.26460672690824,
+        "named_SC_paternal_share_upper": 0.4833888295870689,
+        "paternal_D_relaxed_bounds": [
+          4.015804280130394,
+          8.718035800958425
+        ],
+        "paternal_named_mass": 0.7812178973211711,
+        "reported_self_fraction": 0.14037315958388116
+      },
+      "explicit_father_count_sum": 1038,
+      "known_named_father_sum": 884,
+      "reported_assigned_offspring_weighted": {
+        "combined_D_relaxed_bounds": [
+          5.485660171782642,
+          7.248365918517483
+        ],
+        "named_SC_paternal_share_lower": 0.3892100192678227,
+        "named_SC_paternal_share_upper": 0.53757225433526,
+        "paternal_D_relaxed_bounds": [
+          3.538868816921764,
+          5.937316005933065
+        ],
+        "paternal_named_mass": 0.8516377649325627,
+        "reported_self_fraction": 0.21001926782273603
+      },
+      "reported_assigned_total": 1038
+    },
+    "95": {
+      "GA_named_SC_sire_share_bounds_all_assigned": [
+        0.16723549488054607,
+        0.2696245733788396
+      ],
+      "GB_named_SC_sire_share_bounds_all_assigned": [
+        0.4,
+        0.546875
+      ],
+      "SI_all_named_SC_sire_share_bounds_all_assigned": [
+        0.28874388254486133,
+        0.41435562805872755
+      ],
+      "equal_mother": {
+        "combined_D_relaxed_bounds": [
+          7.3619669408196495,
+          10.227613254256495
+        ],
+        "named_SC_paternal_share_lower": 0.28642621209792596,
+        "named_SC_paternal_share_upper": 0.474779757491794,
+        "paternal_D_relaxed_bounds": [
+          4.109593716020821,
+          7.7660225274374355
+        ],
+        "paternal_named_mass": 0.8116464546061319,
+        "reported_self_fraction": 0.12905418838056065
+      },
+      "explicit_father_count_sum": 893,
+      "known_named_father_sum": 817,
+      "reported_assigned_offspring_weighted": {
+        "combined_D_relaxed_bounds": [
+          5.338350393301275,
+          6.334510537137606
+        ],
+        "named_SC_paternal_share_lower": 0.43300110741971204,
+        "named_SC_paternal_share_upper": 0.5282392026578073,
+        "paternal_D_relaxed_bounds": [
+          3.532401651381712,
+          4.815619523238436
+        ],
+        "paternal_named_mass": 0.9047619047619048,
+        "reported_self_fraction": 0.22259136212624586
+      },
+      "reported_assigned_total": 903
+    }
+  },
+  "run_id": 48485186571,
+  "job_id": 148942192272,
+  "head": "dfeb966d71ee087164e68db319a56ca6d1646790",
+  "artifact_id": 16372900957,
+  "artifact_sha256": "14eae5347c9e54d96ecc76671a737c05961f8d5950948e42faf03ec0e69498c2",
+  "protocol_commit": "e2156de7b18bc46c572849f00d4ee943e720672e"
+}
