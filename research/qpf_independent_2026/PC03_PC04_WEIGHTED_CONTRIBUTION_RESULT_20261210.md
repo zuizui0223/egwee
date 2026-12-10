@@ -1,0 +1,21 @@
+# PC03/PC04 — germinable-seed weighted parental contributions: result (2026-12-10)
+
+Original Barbot et al. (2026), DOI 10.1371/journal.pbio.3003579, Zenodo 10.5281/zenodo.21628183. Same one experiment as PC01/PC02, not independent. Raw code and roster verified; source-only run 48482955809 passed after first header mismatch (48482857153: derived poll_treat_factor absent from raw table, repaired to schema-only inspection; author R lines 273–293 define nbGr_viab_sum as germination-weighted female reproductive success). Original groups 1/2/4 bees, 6/6/4 sessions, ten plants/session, 1,099 assigned progeny, 741 outcross and 358 self.
+
+PC03 original full-coverage rule STOP: run 48483199333, artifact 16369594755 (ZIP SHA256 748dbdb79b2df9624db1c48dd54bc783adc5c5541d547bb141c45a810e4c027c). Two missing viable weights, two known positive weights with no assigned progeny, 23 structurally zero viable weights from explicit zero seed supply. No original weighted contrast computed. PC03 remains STOP.
+
+PC04 missingness-only sensitivity locked at bd2c7d1abb43b65e70122391833b3cb9816d7ca2 before inspecting missing output magnitudes or group contrast. Successful [run 48483520662](https://github.com/zuizui0223/egwee/actions/runs/48483520662) at a15faa30f81deac144291ceb48b0c42dd6633f36; artifact 16371201664, SHA256 8249de96b9df692afc1eb5759d90560db37194ddd72868ee5c739fea9bdfd520; aggregate receipt 1870b3b43a9e3cbd4b1180e15452c500492e2bfc. Synthetic grid passed, all 16 sessions retained, 12 fully identified, max 11 vertices/session, max convex tangent certificate gap 1.000000082740371e-10. No source IDs or rows published.
+
+## Group mean missingness bounds
+
+| Bees | Sessions | Combined parental D | Weighted selfing | Independent gene-draw same-founder copy probability | Hypothetical repeated-law eig-Ne |
+|---|---:|---:|---:|---:|---:|
+| 1 | 6 | 5.443119–5.543689 | .387526–.402146 | .101452–.104435 | 4.913259–5.024293 |
+| 2 | 6 | 5.044781–5.054449 | .477949–.479280 | .107057–.107305 | 4.381285–4.390852 |
+| 4 | 4 | 5.816649–5.828994 | .262731–.264071 | .090648–.090832 | 5.610130–5.625252 |
+| 1 minus 4 | — | −.385875 to −.272961 | +.123455 to +.139415 | +.010620 to +.013787 | −.711993 to −.585837 |
+
+Within the declared missingness set, the low-high contrast direction is identified for all four summaries. The intermediate treatment is not monotonic: it has lowest D and highest selfing of the three. No treatment significance or monotonic dose response established. These intervals are **not confidence intervals**, only missingness bounds conditional on estimated germinable seed weights and observed within-mother paternity proportions. Group means are session equal. Father distributions for positive weights lacking assignment are unconstrained among ten adults; missing viable seed weights can range from zero to raw seed number. The projected eig-Ne is from CP02's hypothetical repeated neutral parent law, not a temporal, genomic or recruited-cohort estimate. No actual long-term genetic drift observed. Plug-in paternity proportions and germination estimates carry unquantified sampling uncertainty; lack of randomized treatment assignment verification and small groups 6/6/4 limit inference. Original authors already reported no clear effect on selfing, genetic mate numbers or reproductive success; the new aggregate directional contrast does not contradict their statistical inference. Not an independent causal test of SI/SC or the Campanula compensation condition.
+
+## Ecological next inference boundary
+This is evidence that parental contribution and selfing can be measured jointly from matched seed production and parentage rather than treated as hypothetical separate inputs. It is not evidence that self-compatibility causes conservation benefits; in this one dataset both descriptive low-vs-high changes point toward stronger predicted drift rather than compensation. Preserve PC03 STOP and previous source-study results. Next priority: independently matched field reproductive output and genotype/parentage in Campanula, or an independent randomized SI/SC study with maternal seed output and progeny paternity. Do not add new variants on the same 16 sessions merely to obtain a significant direction. No merge or parent-repo changes.
