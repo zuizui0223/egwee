@@ -1,0 +1,16 @@
+name: SC01B source count reconciliation
+on:
+  push:
+    branches: [analysis/parental-contribution-20261210]
+    paths: [.github/workflows/sc01b-count-reconciliation.yml]
+  workflow_dispatch:
+jobs:
+  source-diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/qpf_independent_2026/sc01b_count_reconciliation.py
