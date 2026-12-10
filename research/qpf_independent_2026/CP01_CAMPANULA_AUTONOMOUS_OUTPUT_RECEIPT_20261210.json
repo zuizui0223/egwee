@@ -1,0 +1,276 @@
+{
+  "status": "CP01_PUBLISHED_SUMMARY_DESCRIPTIVE_COMPLETE",
+  "date": "2026-12-10",
+  "execution": "Direct JavaScript first pass plus independent input reread / CV calculation; no Actions run claimed",
+  "source_blobs": {
+    "inoue1988_bagging.csv": "55bb936ccce01cca57ae7229928c4e2f0c75aa6b",
+    "inoue1988_bagged_plant_distribution.csv": "381b09e8da2e3f22e963b240eff922add012fe26",
+    "inoue1990_outcrossing.csv": "4a78f19255165d456096d647515a492a25e9249c"
+  },
+  "source_primary_pdf": "10.1111/j.1442-1984.1988.tb00178.x",
+  "source_visual_page_verification": false,
+  "total_plants": 251,
+  "outcross_population_rows_matched_by_region": 14,
+  "outcross_population_rows_total": 17,
+  "rows": [
+    {
+      "site": "Chiba",
+      "n": 46,
+      "seed_positive": 0.2391304347826087,
+      "seed_ge10": 0.06521739130434782,
+      "seed_ge100": 0.043478260869565216,
+      "capsule_fraction": 0.0547945205479452,
+      "mean_seeds": 10,
+      "seed_output_effective_fraction_sample_sd": 0.05428510062805499,
+      "seed_output_effective_fraction_range": [
+        0.05254728472743775,
+        0.054922429455874465
+      ],
+      "seed_output_equivalent_count_range": [
+        2.4171750974621364,
+        2.5264317549702255
+      ],
+      "t_estimates": [
+        0.644,
+        0.733,
+        0.742,
+        0.757
+      ],
+      "t_region_mean": 0.719,
+      "ideal_Ne_N": 0.8594999999999999
+    },
+    {
+      "site": "Oshima",
+      "n": 39,
+      "seed_positive": 0.23076923076923078,
+      "seed_ge10": 0.10256410256410256,
+      "seed_ge100": 0.02564102564102564,
+      "capsule_fraction": 0.1125,
+      "mean_seeds": 8,
+      "seed_output_effective_fraction_sample_sd": 0.09863468415957005,
+      "seed_output_effective_fraction_range": [
+        0.09491218717384613,
+        0.10011560267737107
+      ],
+      "seed_output_equivalent_count_range": [
+        3.701575299779999,
+        3.904508504417472
+      ],
+      "t_estimates": [
+        0.624,
+        0.758
+      ],
+      "t_region_mean": 0.6910000000000001,
+      "ideal_Ne_N": 0.8455
+    },
+    {
+      "site": "Toshima",
+      "n": 20,
+      "seed_positive": 1,
+      "seed_ge10": 1,
+      "seed_ge100": 1,
+      "capsule_fraction": 1,
+      "mean_seeds": 649.6,
+      "seed_output_effective_fraction_sample_sd": 0.8555994187798036,
+      "seed_output_effective_fraction_range": [
+        0.8490793712189066,
+        0.8556635534094431
+      ],
+      "seed_output_equivalent_count_range": [
+        16.981587424378134,
+        17.113271068188862
+      ],
+      "t_estimates": [
+        0.535
+      ],
+      "t_region_mean": 0.535,
+      "ideal_Ne_N": 0.7675000000000001
+    },
+    {
+      "site": "Niijima",
+      "n": 39,
+      "seed_positive": 1,
+      "seed_ge10": 1,
+      "seed_ge100": 0.9487179487179487,
+      "capsule_fraction": 1,
+      "mean_seeds": 588.7,
+      "seed_output_effective_fraction_sample_sd": 0.6531596010824862,
+      "seed_output_effective_fraction_range": [
+        0.6471605656651924,
+        0.6532502052428452
+      ],
+      "seed_output_equivalent_count_range": [
+        25.239262060942504,
+        25.476758004470963
+      ],
+      "t_estimates": [
+        0.458,
+        0.566
+      ],
+      "t_region_mean": 0.512,
+      "ideal_Ne_N": 0.756
+    },
+    {
+      "site": "Kozushima",
+      "n": 24,
+      "seed_positive": 1,
+      "seed_ge10": 1,
+      "seed_ge100": 0.9583333333333334,
+      "capsule_fraction": 0.9782608695652174,
+      "mean_seeds": 368.6,
+      "seed_output_effective_fraction_sample_sd": 0.7102386785306388,
+      "seed_output_effective_fraction_range": [
+        0.7012582720614571,
+        0.7103800676092737
+      ],
+      "seed_output_equivalent_count_range": [
+        16.83019852947497,
+        17.04912162262257
+      ],
+      "t_estimates": [
+        0.366
+      ],
+      "t_region_mean": 0.366,
+      "ideal_Ne_N": 0.683
+    },
+    {
+      "site": "Miyake",
+      "n": 46,
+      "seed_positive": 0.8695652173913043,
+      "seed_ge10": 0.8478260869565217,
+      "seed_ge100": 0.5652173913043478,
+      "capsule_fraction": 0.9064748201438849,
+      "mean_seeds": 136.7,
+      "seed_output_effective_fraction_sample_sd": 0.575507467868663,
+      "seed_output_effective_fraction_range": [
+        0.5697435543818211,
+        0.575891956090965
+      ],
+      "seed_output_equivalent_count_range": [
+        26.208203501563773,
+        26.49102998018439
+      ],
+      "t_estimates": [
+        0.157
+      ],
+      "t_region_mean": 0.157,
+      "ideal_Ne_N": 0.5785
+    },
+    {
+      "site": "Hachijo",
+      "n": 37,
+      "seed_positive": 1,
+      "seed_ge10": 0.972972972972973,
+      "seed_ge100": 0.8648648648648649,
+      "capsule_fraction": 0.9696969696969697,
+      "mean_seeds": 210.2,
+      "seed_output_effective_fraction_sample_sd": 0.7190621604784369,
+      "seed_output_effective_fraction_range": [
+        0.7117089216260823,
+        0.7193098759715291
+      ],
+      "seed_output_equivalent_count_range": [
+        26.333230100165046,
+        26.614465410946575
+      ],
+      "t_estimates": [
+        0.169,
+        0.236,
+        0.251
+      ],
+      "t_region_mean": 0.21866666666666668,
+      "ideal_Ne_N": 0.6093333333333333
+    }
+  ],
+  "groups": {
+    "SI_majority": {
+      "n_sites": 2,
+      "plants": 85,
+      "plant_positive_range": [
+        0.23076923076923078,
+        0.2391304347826087
+      ],
+      "ge10_range": [
+        0.06521739130434782,
+        0.10256410256410256
+      ],
+      "ge100_range": [
+        0.02564102564102564,
+        0.043478260869565216
+      ],
+      "effective_fraction_range": [
+        0.05254728472743775,
+        0.10011560267737107
+      ],
+      "site_equal_effective_fraction": 0.07645989239381253
+    },
+    "SC_five": {
+      "n_sites": 5,
+      "plants": 166,
+      "plant_positive_range": [
+        0.8695652173913043,
+        1
+      ],
+      "ge10_range": [
+        0.8478260869565217,
+        1
+      ],
+      "ge100_range": [
+        0.5652173913043478,
+        1
+      ],
+      "effective_fraction_range": [
+        0.5697435543818211,
+        0.8556635534094431
+      ],
+      "site_equal_effective_fraction": 0.7027134653480057
+    },
+    "SC_north": {
+      "n_sites": 3,
+      "plants": 83,
+      "plant_positive_range": [
+        1,
+        1
+      ],
+      "ge10_range": [
+        1,
+        1
+      ],
+      "ge100_range": [
+        0.9487179487179487,
+        1
+      ],
+      "effective_fraction_range": [
+        0.6471605656651924,
+        0.8556635534094431
+      ],
+      "site_equal_effective_fraction": 0.7396658994643096
+    },
+    "SC_south": {
+      "n_sites": 2,
+      "plants": 83,
+      "plant_positive_range": [
+        0.8695652173913043,
+        1
+      ],
+      "ge10_range": [
+        0.8478260869565217,
+        0.972972972972973
+      ],
+      "ge100_range": [
+        0.5652173913043478,
+        0.8648648648648649
+      ],
+      "effective_fraction_range": [
+        0.5697435543818211,
+        0.7193098759715291
+      ],
+      "site_equal_effective_fraction": 0.6472848141735499
+    }
+  },
+  "source_boundary": "historical aggregate seed/capsule and fixation-index t; not individual Ne or cohort parentage",
+  "source_discrepancy": "Hachijo bagged SD 133.2 indexed primary text vs 133.7 existing izu-core transcription; bounds cover both; Kozushima nonbagged SD discrepancy unused",
+  "new_data_collected": false,
+  "actual_Ne_estimated": false,
+  "confidence_intervals": false
+}
