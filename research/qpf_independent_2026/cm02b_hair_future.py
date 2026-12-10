@@ -67,7 +67,8 @@ def main():
         it=iter(w["retraction dataset"].values);assert next(it)==("pop","actualtime","autonomy","mod.length.pixels")
         by={};n=0
         for pop,t,aut,L in it:
-            assert isinstance(pop,str) and pop.strip() and isinstance(t,(int,float)) and t in TIMES
+            assert isinstance(pop,str) and pop.strip() and t in ("0","6","9","21")
+            t=int(t)
             assert isinstance(aut,(int,float)) and 0<=aut<=1 and isinstance(L,(int,float)) and math.isfinite(L) and L>=0
             q=by.setdefault(pop,{"autonomy":aut,"v":{}})
             assert abs(q["autonomy"]-aut)<1e-10 and t not in q["v"]
